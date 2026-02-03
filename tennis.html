@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tennis - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tennis_Racket_and_Balls.jpg/1280px-Tennis_Racket_and_Balls.jpg');">
+        <div class="container">
+            <h1>Tennis</h1>
+            <p>A racket sport played individually against a single opponent or between two teams of two players each</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Tennis HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">12th Century</div>
+                        <h3 class="timeline-title">Jeu de Paume</h3>
+                        <p class="timeline-description">
+                            Tennis originated in France as “Jeu de Paume” (game of the palm), played by hitting a ball with the hand inside monastery courtyards.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">16th Century</div>
+                        <h3 class="timeline-title">Rackets Introduced</h3>
+                        <p class="timeline-description">
+                            Strung rackets replaced paddles, and enclosed indoor courts became common, establishing “real tennis.”
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1877</div>
+                        <h3 class="timeline-title">First Wimbledon Championship</h3>
+                        <p class="timeline-description">
+                            The inaugural Wimbledon Championships were held in London, becoming the oldest tennis tournament in the world.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1891</div>
+                        <h3 class="timeline-title">French Championships Established</h3>
+                        <p class="timeline-description">
+                            France launched its national championships, later becoming the French Open.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1973</div>
+                        <h3 class="timeline-title">WTA Founded</h3>
+                        <p class="timeline-description">
+                            The Women’s Tennis Association (WTA) was formed, advancing equality and professional opportunities for women players.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2000</div>
+                        <h3 class="timeline-title">Golden Slam Completed</h3>
+                        <p class="timeline-description">
+                            Steffi Graf completed the Golden Slam by winning all four Grand Slams and Olympic gold in the same year.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">COVID-19 Disrupts Tennis</h3>
+                        <p class="timeline-description">
+                            Major tournaments were postponed or canceled, including Wimbledon for the first time since World War II.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Extended Grand Slam Tie-Break Rules</h3>
+                        <p class="timeline-description">
+                            Unified final-set tie-break rules were introduced across all Grand Slam tournaments.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Tennis Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Players:</strong> 1 or 2 per side (singles/doubles)</p>
+                            <p><strong>Team Game:</strong> Individual or doubles</p>
+                            <p><strong>Court Dimensions:</strong> 78ft × 27ft (singles), 78ft × 36ft (doubles)</p>
+                            <p><strong>Scoring:</strong> Points, games, sets, matches</p>
+                            <p><strong>Equipment:</strong> Racket, tennis balls, net</p>
+                            <p><strong>First Played:</strong> 19th century England</p>
+                            <p><strong>Governing Body:</strong> ITF (International Tennis Federation)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTudWeNiuakK0u1_B8BvlSEuVxFf1tFYt9_cw&s" alt="Tennis Match" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Game Strategy</h2>
+                <div class="card">
+                    <p>Tennis strategy involves shot selection, court positioning, and psychological tactics to outmaneuver opponents and win points.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Elements:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Serve Variety:</strong> Using different serves (flat, slice, kick) to gain advantage</li>
+                        <li><strong>Court Positioning:</strong> Controlling the center of the court and moving opponents</li>
+                        <li><strong>Shot Selection:</strong> Choosing between aggressive winners and defensive shots</li>
+                        <li><strong>Net Play:</strong> Approaching the net to finish points with volleys</li>
+                        <li><strong>Mental Game:</strong> Maintaining focus and handling pressure points</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Playing Styles:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Baseliner</h4>
+                            <p>Plays from the baseline, uses groundstrokes</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Serve-and-Volley</h4>
+                            <p>Attacks the net after serving</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>All-Court Player</h4>
+                            <p>Adaptable, comfortable anywhere on court</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Counter-Puncher</h4>
+                            <p>Defensive, retrieves everything, waits for errors</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Rules of the Game</h2>
+                <div class="card">
+                    <h3>Basic Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Points are scored when opponent fails to return ball within bounds</li>
+                        <li>Scoring system: 0 (love), 15, 30, 40, game</li>
+                        <li>Must win by 2 points at deuce (40-40)</li>
+                        <li>Matches are best of 3 or 5 sets</li>
+                        <li>Sets are won by first to 6 games, must lead by 2 games</li>
+                        <li>Tiebreak at 6-6 in games (except final set at some majors)</li>
+                        <li>Ball must bounce once before being returned except on serve</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Scoring System:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Point</h4>
+                            <p>The smallest unit: 15, 30, 40, game</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Game</h4>
+                            <p>Won by first to 4 points with 2-point lead</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Set</h4>
+                            <p>Won by first to 6 games with 2-game lead</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Match</h3>
+                            <p>Best of 3 or 5 sets depending on tournament</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>History & Facts</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Modern tennis originated in Birmingham, England in the late 19th century as "lawn tennis". It has close connections to various field and racket games. The first Wimbledon Championships were held in 1877, making it the oldest tennis tournament in the world.</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>1873:</strong> Major Walter Clopton Wingfield patents lawn tennis</li>
+                        <li><strong>1877:</strong> First Wimbledon Championships held</li>
+                        <li><strong>1881:</strong> First U.S. National Championship (now US Open)</li>
+                        <li><strong>1905:</strong> Australian Open founded</li>
+                        <li><strong>1925:</strong> French Open opens to international players</li>
+                        <li><strong>1968:</strong> Open Era begins, allowing professionals to compete</li>
+                        <li><strong>1973:</strong> ATP rankings introduced</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Grand Slams & Major Tournaments</h2>
+                <div class="card">
+                    <h3>The Grand Slams</h3>
+                    <p>The four Grand Slam tournaments are the most important annual tennis events. Winning all four in a calendar year is called a "Calendar Grand Slam".</p>
+                    
+                    <h3 style="margin-top: 20px;">Grand Slam Tournaments:</h3>
+                    <table>
+                        <tr>
+                            <th>Tournament</th>
+                            <th>Location</th>
+                            <th>Surface</th>
+                            <th>Founded</th>
+                            <th>Most Titles (Men)</th>
+                            <th>Most Titles (Women)</th>
+                        </tr>
+                        <tr>
+                            <td>Australian Open</td>
+                            <td>Melbourne, Australia</td>
+                            <td>Hard Court</td>
+                            <td>1905</td>
+                            <td>Novak Djokovic (10)</td>
+                            <td>Margaret Court (11)</td>
+                        </tr>
+                        <tr>
+                            <td>French Open</td>
+                            <td>Paris, France</td>
+                            <td>Clay</td>
+                            <td>1891</td>
+                            <td>Rafael Nadal (14)</td>
+                            <td>Chris Evert (7)</td>
+                        </tr>
+                        <tr>
+                            <td>Wimbledon</td>
+                            <td>London, UK</td>
+                            <td>Grass</td>
+                            <td>1877</td>
+                            <td>Roger Federer (8)</td>
+                            <td>Martina Navratilova (9)</td>
+                        </tr>
+                        <tr>
+                            <td>US Open</td>
+                            <td>New York, USA</td>
+                            <td>Hard Court</td>
+                            <td>1881</td>
+                            <td>Jimmy Connors (5)</td>
+                            <td>Chris Evert (6)</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Other Major Tournaments:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>ATP Finals</h4>
+                            <p>Year-end championship for top 8 men's singles players</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>WTA Finals</h4>
+                            <p>Year-end championship for top 8 women's singles players</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Davis Cup</h4>
+                            <p>Premier international team event in men's tennis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Statistics & Records</h2>
+                <div class="card">
+                    <h3>All-Time Records:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Most Grand Slam Titles</h4>
+                            <p><strong>Men's Singles:</strong> Novak Djokovic (24)</p>
+                            <p><strong>Women's Singles:</strong> Margaret Court (24)</p>
+                            <p><strong>Men's Doubles:</strong> Mike Bryan (18)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Longest Winning Streaks</h4>
+                            <p><strong>Men:</strong> Novak Djokovic (43 matches, 2010-11)</p>
+                            <p><strong>Women:</strong> Martina Navratilova (74 matches, 1984)</p>
+                            <p><strong>Consecutive Titles:</strong> Rafael Nadal (81 clay matches)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Career Golden Slam</h4>
+                            <p><strong>Steffi Graf:</strong> All 4 Slams + Olympic Gold (1988)</p>
+                            <p><strong>Andre Agassi:</strong> All 4 Slams + Olympic Gold</p>
+                            <p><strong>Rafael Nadal:</strong> All 4 Slams + Olympic Gold</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section" id="players">
+                <h2>Famous Tennis Players</h2>
+                <p>Click on any player to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid"></div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Countries That Play Tennis</h2>
+                <div class="card">
+                    <p>Tennis is played professionally worldwide, with strong traditions in several countries that have produced multiple Grand Slam champions.</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #DA291C; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Most Grand Slams overall</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C8102E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">ESP</span>
+                            </div>
+                            <p><strong>Spain</strong><br>Rafael Nadal, clay court specialists</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C6363C; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">SRB</span>
+                            </div>
+                            <p><strong>Serbia</strong><br>Novak Djokovic</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #FFCC00; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #D52B1E;">SUI</span>
+                            </div>
+                            <p><strong>Switzerland</strong><br>Roger Federer, Martina Hingis</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #00247D; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #CF142B;">AUS</span>
+                            </div>
+                            <p><strong>Australia</strong><br>Rod Laver, Margaret Court</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other strong tennis nations: Russia, Germany, France, Czech Republic, Argentina, Sweden, United Kingdom.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

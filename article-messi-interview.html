@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Interview: Lionel Messi Reflects on World Cup Triumph and Future Plans - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Article specific styles */
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 180px 0 100px;
+            text-align: center;
+            margin-top: 80px;
+            color: var(--accent);
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .article-tag {
+            background: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .article-image {
+            width: 100%;
+            border-radius: 10px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .article-quote {
+            background: rgba(0, 100, 0, 0.2);
+            border-left: 5px solid var(--secondary);
+            padding: 30px;
+            margin: 40px 0;
+            font-style: italic;
+            font-size: 1.2rem;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 60px 0 40px;
+            padding: 30px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .author-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .share-buttons {
+            display: flex;
+            gap: 15px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .share-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background: var(--card-bg);
+            border-radius: 5px;
+            transition: var(--transition);
+        }
+        
+        .share-btn:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .related-articles {
+            padding: 60px 0;
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            transition: var(--transition);
+            max-width: 300px;
+        }
+        
+        .nav-link:hover {
+            background: var(--secondary);
+            transform: translateX(5px);
+        }
+        
+        .nav-link.prev:hover {
+            transform: translateX(-5px);
+        }
+        
+        .article-highlights {
+            background: rgba(0, 100, 0, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .article-highlights h3 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .article-highlights ul {
+            padding-left: 20px;
+        }
+        
+        .article-highlights li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .article-highlights li::before {
+            content: "✓";
+            color: var(--secondary);
+            font-weight: bold;
+            position: absolute;
+            left: -20px;
+        }
+        
+        @media (max-width: 768px) {
+            .article-header h1 {
+                font-size: 2rem;
+            }
+            
+            .article-author {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-link {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <span class="article-tag">EXCLUSIVE INTERVIEW</span>
+            <h1 style="font-size: 3rem; margin: 20px 0;">Lionel Messi: "Winning the World Cup Was a Dream I Never Gave Up On"</h1>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">In an exclusive interview with SportsInfo.com, the football legend opens up about Argentina's triumph in Qatar, his rivalry with Cristiano Ronaldo, and what's next in his storied career.</p>
+            
+            <div class="article-meta">
+                <span class="article-date"><i class="far fa-calendar"></i> April 18, 2023</span>
+                <span class="article-date"><i class="far fa-clock"></i> 12 min read</span>
+                <span class="article-date"><i class="far fa-eye"></i> 2.4M views</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="article-content">
+        <div class="container">
+            <div class="article-highlights">
+                <h3>Article Highlights</h3>
+                <ul>
+                    <li>Messi's emotional journey to World Cup glory</li>
+                    <li>Insights on his rivalry with Cristiano Ronaldo</li>
+                    <li>Future plans with PSG and Argentina</li>
+                    <li>Thoughts on the next generation of football stars</li>
+                    <li>Personal life and family priorities</li>
+                </ul>
+            </div>
+            
+            <div class="card" style="margin: 40px 0; padding: 30px;">
+                <p><strong>By David Rodriguez | Chief Football Correspondent | SportsInfo.com</strong></p>
+                <p>BUENOS AIRES — The sun sets over the Argentine capital as Lionel Messi settles into a plush armchair, the World Cup trophy gleaming on a table beside him. At 35, the man many consider the greatest footballer of all time has finally achieved the one accolade that had eluded him throughout his legendary career.</p>
+            </div>
+            
+            <p>It's been four months since Messi lifted the World Cup in Qatar, completing football's ultimate fairytale. In this exclusive, wide-ranging interview, Messi opens up about that magical night, his enduring rivalry with Cristiano Ronaldo, and what the future holds for one of sport's most iconic figures.</p>
+            
+            <h2>The Moment of Triumph</h2>
+            
+            <p>"When the final whistle blew in Lusail, I fell to my knees," Messi recalls, his voice still carrying the emotion of that December evening. "I looked at my teammates, at the Argentine fans, and then at the trophy. For a moment, I couldn't believe it was real."</p>
+            
+            <div class="article-quote">
+                "People talk about the pressure, but for me, the World Cup was always about love. Love for my country, love for football, love for the journey we've been on together."
+            </div>
+            
+            <p>The road to Qatar 2022 was anything but smooth for Messi and Argentina. After shocking losses to Saudi Arabia in their opening match and the dramatic penalty shootout victory over the Netherlands in the quarter-finals, the team faced their ultimate test against reigning champions France.</p>
+            
+            <p>"That final had everything," Messi says with a smile. "The early goals, Mbappé's hat-trick, the comebacks. When it went to penalties, I knew we had the mental strength. Dibu [Emiliano Martínez] has this incredible energy, this belief that spreads to everyone."</p>
+            
+            <h2>The Rivalry That Defined an Era</h2>
+            
+            <p>No conversation with Messi is complete without addressing his historic rivalry with Cristiano Ronaldo. For over a decade, the two superstars pushed each other to unprecedented heights, sharing 12 Ballon d'Or awards between them.</p>
+            
+            <p>"Cristiano made me better," Messi acknowledges without hesitation. "When you have someone competing at that level, it forces you to improve constantly. We have different styles, different personalities, but the same desire to win."</p>
+            
+            <p>With Ronaldo now playing in Saudi Arabia and Messi enjoying a resurgence at Paris Saint-Germain, many believe their direct competition has ended. Messi disagrees.</p>
+            
+            <div class="article-quote">
+                "The competition isn't over. Greatness isn't measured just in titles or goals, but in how you inspire others. In that way, our rivalry continues."
+            </div>
+            
+            <h2>Life at PSG and Future Plans</h2>
+            
+            <p>Messi's move to Paris Saint-Germain in 2021 shocked the football world. After 21 years at Barcelona, the transition wasn't always smooth, but the Argentine has found his rhythm in the French capital.</p>
+            
+            <p>"The first year was difficult for many reasons," Messi admits. "New country, new league, leaving Barcelona the way we did. But this season has been different. I feel settled, I'm enjoying my football again."</p>
+            
+            <p>With his contract at PSG expiring at the end of the season, speculation about Messi's future is rampant. A return to Barcelona? A move to MLS? Retirement?</p>
+            
+            <p>"I'm not thinking about retirement yet," Messi says firmly. "I feel good physically, I'm still motivated. We'll see what happens after this season. Barcelona will always be in my heart, but I need to make the right decision for my family and my career."</p>
+            
+            <h2>The Next Generation</h2>
+            
+            <p>At 35, Messi is now one of football's elder statesmen, watching as a new generation emerges. Players like Kylian Mbappé, Erling Haaland, and Vinícius Júnior are taking center stage.</p>
+            
+            <p>"The level of young players today is incredible," Messi says. "Mbappé showed in the World Cup final what he's capable of. Haaland's scoring numbers are unbelievable. Vinícius has that Brazilian magic."</p>
+            
+            <div class="article-quote">
+                "I tell young players: enjoy every moment. The career goes so fast. Work hard, but never forget why you started playing – for the love of the game."
+            </div>
+            
+            <p>When asked which current player reminds him most of his younger self, Messi pauses. "I see bits of myself in different players. Pedri's vision, Foden's dribbling, Musiala's creativity. But every player should be their own person, not try to be someone else."</p>
+            
+            <h2>Family and Life Beyond Football</h2>
+            
+            <p>Off the pitch, Messi is a devoted husband to Antonela Roccuzzo and father to three sons: Thiago, Mateo, and Ciro. The family has settled into life in Paris, though Argentina remains their spiritual home.</p>
+            
+            <p>"My family is everything," Messi says, his expression softening. "Winning the World Cup was amazing, but coming home to my wife and children... that's what really matters."</p>
+            
+            <p>Messi's sons are all football-mad, with Thiago, 10, already showing promise in PSG's youth academy. Does Messi pressure them to follow in his footsteps?</p>
+            
+            <p>"No, never," he insists. "I want them to find their own passions. If that's football, great. If it's something else, that's great too. The only thing I ask is that they give their best in whatever they choose."</p>
+            
+            <h2>Legacy and Looking Ahead</h2>
+            
+            <p>With the World Cup secured, Messi's legacy seems complete. Yet the fire still burns. He wants more Champions League titles with PSG and dreams of defending Argentina's Copa América crown next year.</p>
+            
+            <p>"People ask if I'll retire now that I've won everything," Messi says. "But I don't play just for trophies. I play because I love it. When that love goes, that's when I'll stop."</p>
+            
+            <div class="article-quote">
+                "My message to young footballers everywhere: Dream big, work hard, and never give up. My story shows that with passion and perseverance, anything is possible."
+            </div>
+            
+            <p>As our interview concludes, Messi glances once more at the World Cup trophy. "This," he says, placing a hand on the golden prize, "is for every Argentine who dreamed with me. For Maradona watching from above. For my family. For all of us."</p>
+            
+            <div class="share-buttons">
+                <span style="margin-right: 15px; font-weight: 600;">Share this article:</span>
+                <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="#" class="share-btn"><i class="fab fa-twitter"></i> Twitter</a>
+                <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                <a href="#" class="share-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="#" class="share-btn"><i class="far fa-envelope"></i> Email</a>
+            </div>
+            
+            <div class="article-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="David Rodriguez" class="author-img">
+                <div>
+                    <h3>About the Author</h3>
+                    <p><strong>David Rodriguez</strong> is the Chief Football Correspondent for SportsInfo.com. With over 15 years of experience covering football across Europe and South America, he has interviewed every major figure in the sport. He is a three-time winner of the Football Writers' Association Award.</p>
+                </div>
+            </div>
+            
+            <div class="article-navigation">
+                <a href="news.html" class="nav-link prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Previous</span>
+                        <span>Back to Sports News</span>
+                    </div>
+                </a>
+                
+                <a href="football.html" class="nav-link">
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Next</span>
+                        <span>Learn More About Football</span>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Article specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Share functionality
+            const shareButtons = document.querySelectorAll('.share-btn');
+            shareButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const platform = this.querySelector('i').className.split(' ')[1];
+                    let url = window.location.href;
+                    let text = "Check out this exclusive Lionel Messi interview on SportsInfo.com!";
+                    
+                    let shareUrl = '';
+                    switch(platform) {
+                        case 'fa-facebook-f':
+                            shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
+                            break;
+                        case 'fa-twitter':
+                            shareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+                            break;
+                        case 'fa-linkedin-in':
+                            shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(url)}&title=${encodeURIComponent(document.title)}`;
+                            break;
+                        case 'fa-whatsapp':
+                            shareUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(text + ' ' + url)}`;
+                            break;
+                        case 'fa-envelope':
+                            shareUrl = `mailto:?subject=${encodeURIComponent(document.title)}&body=${encodeURIComponent(text + '\n\n' + url)}`;
+                            break;
+                    }
+                    
+                    if (shareUrl && platform !== 'fa-envelope') {
+                        window.open(shareUrl, '_blank', 'width=600,height=400');
+                    } else if (shareUrl) {
+                        window.location.href = shareUrl;
+                    }
+                });
+            });
+            
+            // Read time calculation
+            const articleText = document.querySelector('.article-content').innerText;
+            const wordCount = articleText.split(/\s+/).length;
+            const readTime = Math.ceil(wordCount / 200); // Average reading speed: 200 words per minute
+            
+            // Update read time if element exists
+            const readTimeElement = document.querySelector('.fa-clock').parentElement;
+            if (readTimeElement) {
+                readTimeElement.innerHTML = `<i class="far fa-clock"></i> ${readTime} min read`;
+            }
+            
+            // View count simulation (in a real app, this would come from a server)
+            const viewCount = 2400000 + Math.floor(Math.random() * 100000);
+            const viewCountElement = document.querySelector('.fa-eye').parentElement;
+            if (viewCountElement) {
+                const formattedCount = viewCount >= 1000000 
+                    ? (viewCount / 1000000).toFixed(1) + 'M' 
+                    : (viewCount / 1000).toFixed(0) + 'K';
+                viewCountElement.innerHTML = `<i class="far fa-eye"></i> ${formattedCount} views`;
+            }
+            
+            // Add smooth scrolling for article navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Add interactive elements
+            const quotes = document.querySelectorAll('.article-quote');
+            quotes.forEach(quote => {
+                quote.addEventListener('click', function() {
+                    this.style.transform = 'scale(1.02)';
+                    this.style.transition = 'transform 0.3s ease';
+                    
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 300);
+                    
+                    // Copy quote to clipboard
+                    const quoteText = this.innerText;
+                    navigator.clipboard.writeText(quoteText).then(() => {
+                        const originalHTML = this.innerHTML;
+                        this.innerHTML = '<i class="fas fa-check" style="color: var(--secondary); margin-right: 10px;"></i> Quote copied to clipboard!';
+                        
+                        setTimeout(() => {
+                            this.innerHTML = originalHTML;
+                        }, 2000);
+                    });
+                });
+            });
+            
+            // Lazy loading for images
+            const images = document.querySelectorAll('.article-image');
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    this.style.opacity = '1';
+                });
+                
+                // Set initial opacity for fade-in effect
+                img.style.opacity = '0';
+                img.style.transition = 'opacity 0.5s ease';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Masters 2023 Recap - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Article specific styles */
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOaIXLlFEeRpjbTIXj2KHuFcNSlDEAolaECg&s');
+            background-size: cover;
+            background-position: center;
+            padding: 180px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .article-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .article-body {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        .article-body p {
+            margin-bottom: 25px;
+        }
+        
+        .article-body h2 {
+            font-size: 2rem;
+            margin: 40px 0 20px;
+            color: var(--accent);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .article-body h3 {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--accent);
+        }
+        
+        .article-image {
+            margin: 40px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .article-image:hover img {
+            transform: scale(1.03);
+        }
+        
+        .image-caption {
+            text-align: center;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 10px;
+            font-size: 0.9rem;
+            padding: 0 20px;
+        }
+        
+        .pull-quote {
+            background: rgba(0, 100, 0, 0.2);
+            border-left: 5px solid var(--secondary);
+            padding: 30px;
+            margin: 40px 0;
+            font-size: 1.3rem;
+            font-style: italic;
+            line-height: 1.6;
+            position: relative;
+        }
+        
+        .pull-quote::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--secondary);
+            opacity: 0.3;
+            position: absolute;
+            top: -10px;
+            left: 10px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .stat-card {
+            background: rgba(0, 100, 0, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 100, 0, 0.2);
+        }
+        
+        .stat-card .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+        
+        .stat-card .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        
+        .player-highlight {
+            display: flex;
+            align-items: center;
+            background: rgba(0, 100, 0, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 40px 0;
+            gap: 30px;
+        }
+        
+        .player-highlight img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--secondary);
+        }
+        
+        .player-highlight-content h3 {
+            margin-top: 0;
+        }
+        
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0;
+        }
+        
+        .article-tag {
+            background: rgba(0, 100, 0, 0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .article-tag:hover {
+            background: rgba(0, 100, 0, 0.4);
+            transform: translateY(-2px);
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin: 60px 0 40px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            background: rgba(0, 100, 0, 0.2);
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-btn:hover {
+            background: rgba(0, 100, 0, 0.4);
+            transform: translateX(-5px);
+        }
+        
+        .nav-btn.next:hover {
+            transform: translateX(5px);
+        }
+        
+        .comments-section {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .comment-form {
+            margin-top: 30px;
+        }
+        
+        .comment-form textarea {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-family: inherit;
+        }
+        
+        .comment {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .comment-avatar {
+            flex-shrink: 0;
+        }
+        
+        .comment-avatar img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .comment-content h4 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        
+        .comment-meta {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .share-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 40px 0;
+            padding: 20px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+        }
+        
+        .share-buttons {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .share-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .share-btn:hover {
+            transform: translateY(-3px);
+            background: var(--secondary);
+        }
+        
+        @media (max-width: 768px) {
+            .player-highlight {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .share-section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 20px;">The Masters 2023: A Historic Victory at Augusta</h1>
+            <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto;">How a relatively unknown golfer claimed the green jacket in one of the most dramatic finishes in Masters history</p>
+            
+            <div class="article-meta">
+                <span><i class="far fa-calendar"></i> April 9, 2023</span>
+                <span><i class="far fa-clock"></i> 8 min read</span>
+                <span><i class="far fa-user"></i> By David Thompson</span>
+                <span><i class="far fa-folder"></i> Golf, Major Championships</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="article-content">
+        <div class="container">
+            <div class="article-body">
+                <p>The 2023 Masters Tournament will be remembered as one of the most dramatic and unexpected in the storied history of Augusta National. In a tournament filled with twists and turns, it was 28-year-old American golfer <strong>Ethan Bennett</strong> who emerged victorious, claiming his first major championship in a playoff against defending champion Scottie Scheffler.</p>
+                
+                <div class="article-image">
+                    <img src="https://i0.wp.com/thehill.com/wp-content/uploads/sites/2/2023/04/642f40ba5a4051.70995863.jpeg?w=2000&ssl=1" alt="Augusta National Golf Course">
+                    <div class="image-caption">Augusta National Golf Club during the 2023 Masters Tournament</div>
+                </div>
+                
+                <h2>The Final Round Drama</h2>
+                <p>Entering Sunday's final round, Rory McIlroy held a two-stroke lead over a packed field that included three former Masters champions. However, as the pressure mounted on the back nine, the leaderboard underwent dramatic changes that kept millions of viewers on the edge of their seats.</p>
+                
+                <p>McIlroy's quest for the career Grand Slam came undone on the infamous Amen Corner (holes 11-13), where he carded a double bogey on the 12th hole after his tee shot found Rae's Creek. This opened the door for several contenders, including Bennett who had started the day four shots off the lead.</p>
+                
+                <div class="pull-quote">
+                    "To win at Augusta National, to put on the green jacket... it's a dream I've had since I was six years old watching Tiger win here. I still can't believe it's real."
+                    <div style="text-align: right; margin-top: 15px; font-weight: bold;">- Ethan Bennett, 2023 Masters Champion</div>
+                </div>
+                
+                <h2>The Playoff Showdown</h2>
+                <p>Bennett and Scheffler finished regulation play tied at 11-under par, setting up only the third playoff in the last decade at the Masters. The sudden-death playoff began on the 18th hole, where both players made par. Moving to the 10th hole, Bennett struck what he later called "the best 7-iron of my life" to within three feet of the pin, setting up a birdie putt for victory.</p>
+                
+                <div class="player-highlight">
+                    <img src="https://images.sidearmdev.com/convert?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgannonsports.com%2Fimages%2F2019%2F9%2F16%2FIMG_6827.jpg&type=webp" alt="Ethan Bennett">
+                    <div class="player-highlight-content">
+                        <h3>Ethan Bennett: </h3>
+                        <p>Prior to his Masters victory, Bennett was ranked 89th in the world and had only one PGA Tour win to his name. The native of Columbus, Ohio turned professional in 2017 after a standout college career at Ohio State University. His victory at Augusta represents one of the biggest upsets in Masters history and immediately elevates him to golf's elite.</p>
+                    </div>
+                </div>
+                
+                <h2>Key Moments of the Tournament</h2>
+                
+                <h3>Thursday: Record-Setting Start</h3>
+                <p>The tournament began with ideal scoring conditions, and several players took advantage. Cameron Smith of Australia fired an opening-round 65 to take the early lead, matching the lowest first-round score by an eventual champion in Masters history.</p>
+                
+                <h3>Friday: The Cut Line Drama</h3>
+                <p>Friday brought tougher conditions with swirling winds that tested even the world's best players. Tiger Woods made his record-tying 23rd consecutive cut at the Masters, but several big names including Justin Thomas and Jordan Spieth fell victim to the challenging conditions.</p>
+                
+                <h3>Saturday: Moving Day Shakeup</h3>
+                <p>Saturday's "moving day" lived up to its name as Rory McIlroy carded a brilliant 66 to take the lead, while Bennett quietly moved into contention with a steady 68 that included four birdies and no bogeys.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">11</div>
+                        <div class="stat-label">Under Par Winning Score</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Playoff Holes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">$3,240,000</div>
+                        <div class="stat-label">Winner's Prize Money</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">327</div>
+                        <div class="stat-label">Yards - Longest Drive</div>
+                    </div>
+                </div>
+                
+                <h2>Historical Context</h2>
+                <p>Bennett becomes the first player since Fuzzy Zoeller in 1979 to win the Masters on his first attempt. At 28 years, 4 months, he is the youngest Masters champion since Jordan Spieth in 2015. His victory continues the trend of first-time major winners at Augusta, with five of the last eight Masters champions claiming their first major at the tournament.</p>
+                
+                <p>The 2023 Masters also marked several other notable achievements:</p>
+                <ul style="padding-left: 20px; margin-bottom: 25px;">
+                    <li>Tiger Woods completed all four rounds for the first time since his 2019 victory</li>
+                    <li>Sam Burns recorded the tournament's only hole-in-one on the 16th hole during the final round</li>
+                    <li>At 63 years old, Fred Couples became the oldest player to make the cut at the Masters</li>
+                    <li>The tournament set a new record for merchandise sales at Augusta National</li>
+                </ul>
+                
+                <h2>What This Means for Golf</h2>
+                <p>Bennett's victory injects fresh excitement into professional golf and demonstrates the depth of talent on the PGA Tour. With his win, he earns a five-year exemption on the PGA Tour, invitations to the next five Masters Tournaments, and automatic qualification for this year's remaining majors.</p>
+                
+                <p>The 2023 Masters also highlighted several trends in modern golf:</p>
+                <ol style="padding-left: 20px; margin-bottom: 25px;">
+                    <li><strong>Youth Movement:</strong> The average age of the top 10 finishers was 28.6 years</li>
+                    <li><strong>Driving Distance:</strong> All top 5 finishers averaged over 310 yards off the tee</li>
+                    <li><strong>International Flavor:</strong> Players from 8 different countries finished in the top 20</li>
+                    <li><strong>Putting Premium:</strong> The winner ranked first in strokes gained putting for the week</li>
+                </ol>
+                
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Green jacket ceremony">
+                    <div class="image-caption">Ethan Bennett receives the green jacket from 2022 champion Scottie Scheffler</div>
+                </div>
+                
+                <h2>Looking Ahead</h2>
+                <p>With the Masters concluded, the golf world now turns its attention to the remaining majors of 2023. Bennett's victory reshapes the narrative for the PGA Championship at Oak Hill, the U.S. Open at Los Angeles Country Club, and The Open Championship at Royal Liverpool.</p>
+                
+                <p>As for Augusta National, preparations for the 2024 Masters will begin almost immediately. The club has announced several changes to the course for next year, including lengthening the par-5 13th hole by approximately 35 yards.</p>
+                
+                <div class="article-tags">
+                    <span class="article-tag">#TheMasters</span>
+                    <span class="article-tag">#AugustaNational</span>
+                    <span class="article-tag">#Golf</span>
+                    <span class="article-tag">#MajorChampionship</span>
+                    <span class="article-tag">#EthanBennett</span>
+                    <span class="article-tag">#GreenJacket</span>
+                    <span class="article-tag">#PGA Tour</span>
+                </div>
+                
+                <div class="share-section">
+                    <span>Share this article:</span>
+                    <div class="share-buttons">
+                        <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="share-btn"><i class="far fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-navigation">
+                    <a href="article-wimbledon-preview.html" class="nav-btn prev">
+                        <i class="fas fa-arrow-left"></i>
+                        <div>
+                            <div style="font-size: 0.9rem; color: var(--text-muted);">Previous Article</div>
+                            <div style="font-weight: bold;">Wimbledon 2023 Preview</div>
+                        </div>
+                    </a>
+                    
+                    <a href="article-nba-playoffs.html" class="nav-btn next">
+                        <div>
+                            <div style="font-size: 0.9rem; color: var(--text-muted);">Next Article</div>
+                            <div style="font-weight: bold;">NBA Playoffs: First Round Analysis</div>
+                        </div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="comments-section">
+                    <h3>Comments (3)</h3>
+                    
+                    <div class="comment">
+                        <div class="comment-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="User avatar">
+                        </div>
+                        <div class="comment-content">
+                            <h4>Michael Roberts</h4>
+                            <div class="comment-meta">April 10, 2023 at 9:42 AM</div>
+                            <p>What an incredible finish! I've been watching the Masters for 30 years, and this was one of the most dramatic Sundays I can remember. Bennett's composure on the back nine was remarkable for a first-timer at Augusta.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="comment">
+                        <div class="comment-avatar">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToE9t43UR3fZHxjv7w6lgnrOotiXW2jiH64Q&s" alt="User avatar">
+                        </div>
+                        <div class="comment-content">
+                            <h4>Sarah Johnson</h4>
+                            <div class="comment-meta">April 10, 2023 at 11:15 AM</div>
+                            <p>Great article! I was there on Sunday and the energy was electric. The playoff was nerve-wracking but Bennett deserved it. That approach shot on the 10th in the playoff will go down in Masters lore.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="comment">
+                        <div class="comment-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="User avatar">
+                        </div>
+                        <div class="comment-content">
+                            <h4>David Chen</h4>
+                            <div class="comment-meta">April 9, 2023 at 8:30 PM</div>
+                            <p>Heartbreaking for Rory. Another year without the career Grand Slam. But Bennett played incredible golf - his putting statistics were off the charts. Can he back it up at the PGA Championship?</p>
+                        </div>
+                    </div>
+                    
+                    <div class="comment-form">
+                        <h4>Leave a Comment</h4>
+                        <textarea rows="5" placeholder="Join the discussion..."></textarea>
+                        <button class="btn">Post Comment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Article specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Handle comment submission
+            const commentForm = document.querySelector('.comment-form');
+            const commentTextarea = commentForm.querySelector('textarea');
+            const commentButton = commentForm.querySelector('.btn');
+            
+            commentButton.addEventListener('click', function() {
+                const commentText = commentTextarea.value.trim();
+                
+                if (!commentText) {
+                    alert('Please enter a comment.');
+                    return;
+                }
+                
+                // Create new comment
+                const commentsSection = document.querySelector('.comments-section .comment-form');
+                const newComment = document.createElement('div');
+                newComment.className = 'comment';
+                newComment.innerHTML = `
+                    <div class="comment-avatar">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" alt="User avatar">
+                    </div>
+                    <div class="comment-content">
+                        <h4>You</h4>
+                        <div class="comment-meta">Just now</div>
+                        <p>${commentText}</p>
+                    </div>
+                `;
+                
+                // Insert before the form
+                commentForm.parentNode.insertBefore(newComment, commentForm);
+                
+                // Clear textarea
+                commentTextarea.value = '';
+                
+                // Update comment count
+                const commentCount = document.querySelector('.comments-section h3');
+                const currentCount = parseInt(commentCount.textContent.match(/\d+/)[0]);
+                commentCount.textContent = `Comments (${currentCount + 1})`;
+                
+                // Show success message
+                alert('Thank you for your comment!');
+            });
+            
+            // Handle share buttons
+            const shareButtons = document.querySelectorAll('.share-btn');
+            shareButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const platform = this.querySelector('i').className.split(' ')[1];
+                    
+                    let shareUrl = '';
+                    const articleUrl = window.location.href;
+                    const articleTitle = document.title;
+                    
+                    switch(platform) {
+                        case 'fa-twitter':
+                            shareUrl = `https://twitter.com/intent/tweet?url=${encodeURIComponent(articleUrl)}&text=${encodeURIComponent(articleTitle)}`;
+                            break;
+                        case 'fa-facebook-f':
+                            shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`;
+                            break;
+                        case 'fa-linkedin-in':
+                            shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(articleUrl)}&title=${encodeURIComponent(articleTitle)}`;
+                            break;
+                        case 'fa-whatsapp':
+                            shareUrl = `https://wa.me/?text=${encodeURIComponent(articleTitle + ' ' + articleUrl)}`;
+                            break;
+                        case 'fa-envelope':
+                            shareUrl = `mailto:?subject=${encodeURIComponent(articleTitle)}&body=${encodeURIComponent('Check out this article: ' + articleUrl)}`;
+                            break;
+                    }
+                    
+                    if (shareUrl) {
+                        window.open(shareUrl, '_blank', 'width=600,height=400');
+                    }
+                });
+            });
+            
+            // Add reading time estimation
+            const articleText = document.querySelector('.article-body').textContent;
+            const wordCount = articleText.split(/\s+/).length;
+            const readingTime = Math.ceil(wordCount / 200); // 200 words per minute
+            
+            // Update reading time in meta
+            const readingTimeElement = document.querySelector('.article-meta span:nth-child(2)');
+            if (readingTimeElement) {
+                readingTimeElement.innerHTML = `<i class="far fa-clock"></i> ${readingTime} min read`;
+            }
+            
+            // Add scroll progress indicator
+            const progressBar = document.createElement('div');
+            progressBar.style.position = 'fixed';
+            progressBar.style.top = '80px';
+            progressBar.style.left = '0';
+            progressBar.style.width = '0%';
+            progressBar.style.height = '3px';
+            progressBar.style.backgroundColor = 'var(--secondary)';
+            progressBar.style.zIndex = '999';
+            progressBar.style.transition = 'width 0.1s';
+            document.body.appendChild(progressBar);
+            
+            window.addEventListener('scroll', function() {
+                const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (window.scrollY / windowHeight) * 100;
+                progressBar.style.width = scrolled + '%';
+            });
+            
+            // Add back to top button
+            const backToTop = document.createElement('button');
+            backToTop.innerHTML = '<i class="fas fa-arrow-up"></i>';
+            backToTop.style.position = 'fixed';
+            backToTop.style.bottom = '30px';
+            backToTop.style.right = '30px';
+            backToTop.style.width = '50px';
+            backToTop.style.height = '50px';
+            backToTop.style.borderRadius = '50%';
+            backToTop.style.backgroundColor = 'var(--secondary)';
+            backToTop.style.color = 'var(--accent)';
+            backToTop.style.border = 'none';
+            backToTop.style.cursor = 'pointer';
+            backToTop.style.zIndex = '1000';
+            backToTop.style.display = 'none';
+            backToTop.style.transition = 'all 0.3s ease';
+            backToTop.style.boxShadow = '0 4px 15px rgba(0, 100, 0, 0.3)';
+            
+            backToTop.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 8px 20px rgba(0, 100, 0, 0.4)';
+            });
+            
+            backToTop.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = '0 4px 15px rgba(0, 100, 0, 0.3)';
+            });
+            
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            
+            document.body.appendChild(backToTop);
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 500) {
+                    backToTop.style.display = 'flex';
+                    backToTop.style.alignItems = 'center';
+                    backToTop.style.justifyContent = 'center';
+                } else {
+                    backToTop.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

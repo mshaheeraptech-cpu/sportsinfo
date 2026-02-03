@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athletics - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1617602378661-9da776b6a807?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="container">
+            <h1>Athletics</h1>
+            <p>A collection of sporting events that involve competitive running, jumping, throwing, and walking</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Athletics HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">776 BC</div>
+                        <h3 class="timeline-title">First Ancient Olympic Games</h3>
+                        <p class="timeline-description">
+                            The first recorded Olympic Games were held in Olympia, featuring running events such as the stadion race, marking the formal beginning of athletics.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">18th Century</div>
+                        <h3 class="timeline-title">Modern Athletics Emerges</h3>
+                        <p class="timeline-description">
+                            Athletics re-emerged in England through organized foot races and competitions held in schools and universities.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1896</div>
+                        <h3 class="timeline-title">Athletics at the Modern Olympics</h3>
+                        <p class="timeline-description">
+                            Athletics became a core sport at the first modern Olympic Games in Athens, featuring track and field events.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1928</div>
+                        <h3 class="timeline-title">Women’s Athletics at the Olympics</h3>
+                        <p class="timeline-description">
+                            Women were allowed to compete in Olympic athletics events for the first time.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1968</div>
+                        <h3 class="timeline-title">Synthetic Tracks Introduced</h3>
+                        <p class="timeline-description">
+                            Synthetic all-weather tracks were used at the Mexico City Olympics, improving performance and consistency.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2008</div>
+                        <h3 class="timeline-title">Usain Bolt’s Olympic Dominance</h3>
+                        <p class="timeline-description">
+                            Usain Bolt set world records in the 100m and 200m at the Beijing Olympics, redefining sprinting excellence.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Tokyo Olympics (Held 2021)</h3>
+                        <p class="timeline-description">
+                            Athletics events were held under strict health protocols due to the COVID-19 pandemic.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Technological Advancements in Athletics</h3>
+                        <p class="timeline-description">
+                            Innovations such as advanced spike shoes, biomechanical analysis, and data-driven training reshaped elite performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <!-- Overview Section -->
+            <div class="info-section">
+                <h2>Athletics Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Events:</strong> Track, Field, Road Running, Race Walking</p>
+                            <p><strong>Team Game:</strong> Individual and team events</p>
+                            <p><strong>Venue:</strong> Stadium with track and field facilities</p>
+                            <p><strong>Olympic Sport:</strong> Since first modern Olympics (1896)</p>
+                            <p><strong>Equipment:</strong> Running shoes, spikes, throwing implements</p>
+                            <p><strong>Ancient Origins:</strong> First Olympic Games 776 BC</p>
+                            <p><strong>Governing Body:</strong> World Athletics (formerly IAAF)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQBXe8vcqxi4aJ-IieOw9GjCDisHRC8FwjFg&s" alt="Athletics Competition" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Event Categories -->
+            <div class="info-section">
+                <h2>Event Categories</h2>
+                <div class="card">
+                    <h3>Track Events</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Sprints</h4>
+                            <p>100m, 200m, 400m</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Middle Distance</h4>
+                            <p>800m, 1500m</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Long Distance</h4>
+                            <p>5000m, 10000m</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Hurdles</h4>
+                            <p>110m, 400m hurdles</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Relays</h4>
+                            <p>4x100m, 4x400m</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Field Events</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Jumps</h4>
+                            <p>Long Jump, High Jump, Triple Jump, Pole Vault</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Throws</h4>
+                            <p>Shot Put, Discus, Javelin, Hammer</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Combined Events</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Heptathlon</h4>
+                            <p>7 events over 2 days (Women)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Decathlon</h4>
+                            <p>10 events over 2 days (Men)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Strategy -->
+            <div class="info-section">
+                <h2>Training & Strategy</h2>
+                <div class="card">
+                    <p>Athletics requires specialized training techniques, strategic race planning, and precise technical execution across different event categories.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Elements:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Race Pacing:</strong> Distributing energy throughout a race for optimal performance</li>
+                        <li><strong>Technical Form:</strong> Perfecting running form, jumping technique, or throwing mechanics</li>
+                        <li><strong>Strength Training:</strong> Building specific muscle groups for different events</li>
+                        <li><strong>Nutrition & Recovery:</strong> Fueling the body and allowing adequate recovery</li>
+                        <li><strong>Mental Preparation:</strong> Developing focus, confidence, and competitive mindset</li>
+                        <li><strong>Season Planning:</strong> Peaking at major competitions through periodization</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Training Phases:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Base Building</h4>
+                            <p>Developing aerobic capacity and general strength</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Specific Preparation</h4>
+                            <p>Event-specific technical work and intensity</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Competition Phase</h4>
+                            <p>Peaking for major competitions</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Recovery Phase</h4>
+                            <p>Active recovery and injury prevention</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Rules -->
+            <div class="info-section">
+                <h2>Rules of Athletics</h2>
+                <div class="card">
+                    <h3>Basic Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Races are started by gun or electronic starting system</li>
+                        <li>False starts result in disqualification (one false start rule)</li>
+                        <li>In track events, athletes must stay in their lanes (in lane races)</li>
+                        <li>In field events, athletes get a limited number of attempts</li>
+                        <li>Throwing implements must land within the designated sector</li>
+                        <li>Jump measurements are taken from the takeoff point to nearest mark in landing area</li>
+                        <li>Relay baton must be passed within the exchange zone</li>
+                        <li>Anti-doping regulations are strictly enforced</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Common Violations:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>False Start</h4>
+                            <p>Moving within 0.1 seconds of the start signal</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Lane Violation</h4>
+                            <p>Stepping out of lane in lane races</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Implements Violation</h4>
+                            <p>Throw landing outside sector or foul line</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Relay Violation</h4>
+                            <p>Baton exchange outside zone or dropped baton</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- History -->
+            <div class="info-section">
+                <h2>History & Facts</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Athletics has its roots in human prehistory, with running, jumping and throwing being natural forms of human movement. The first organized athletics competitions can be traced to the Ancient Olympic Games in Greece (776 BC). Modern athletics began developing in the 19th century with the establishment of athletic clubs and standardized rules.</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>776 BC:</strong> First recorded Ancient Olympic Games</li>
+                        <li><strong>1840:</strong> First modern athletic club formed (England)</li>
+                        <li><strong>1896:</strong> Athletics included in first modern Olympics</li>
+                        <li><strong>1912:</strong> International Amateur Athletic Federation (IAAF) founded</li>
+                        <li><strong>1928:</strong> Women's athletics added to Olympics</li>
+                        <li><strong>1968:</strong> First use of synthetic track at Olympics</li>
+                        <li><strong>1983:</strong> First World Athletics Championships</li>
+                        <li><strong>2019:</strong> IAAF rebrands as World Athletics</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Interesting Facts:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Fastest Human</h4>
+                            <p>Usain Bolt holds the 100m world record at 9.58 seconds, reaching speeds of 27.8 mph (44.72 km/h).</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Longest Standing Record</h4>
+                            <p>Jarmila Kratochvílová's 800m world record (1:53.28) from 1983 stood for 38 years.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Most Olympic Golds</h4>
+                            <p>Paavo Nurmi (Finland) holds the record with 9 Olympic gold medals in distance running.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- World Championships & Tournaments -->
+            <div class="info-section">
+                <h2>World Championships & Major Tournaments</h2>
+                <div class="card">
+                    <h3>World Athletics Championships</h3>
+                    <p>The World Athletics Championships is the premier global athletics competition organized by World Athletics. First held in 1983, it now takes place every two years, bringing together the world's best athletes across all disciplines.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major International Tournaments:</h3>
+                    <table>
+                        <tr>
+                            <th>Tournament</th>
+                            <th>Frequency</th>
+                            <th>First Edition</th>
+                            <th>Most Successful Nation</th>
+                        </tr>
+                        <tr>
+                            <td>Olympic Athletics</td>
+                            <td>Every 4 years</td>
+                            <td>1896</td>
+                            <td>United States</td>
+                        </tr>
+                        <tr>
+                            <td>World Athletics Championships</td>
+                            <td>Every 2 years</td>
+                            <td>1983</td>
+                            <td>United States</td>
+                        </tr>
+                        <tr>
+                            <td>World Indoor Championships</td>
+                            <td>Every 2 years</td>
+                            <td>1985</td>
+                            <td>United States</td>
+                        </tr>
+                        <tr>
+                            <td>Diamond League</td>
+                            <td>Annual series</td>
+                            <td>2010</td>
+                            <td>Various nations</td>
+                        </tr>
+                        <tr>
+                            <td>World Athletics Continental Tour</td>
+                            <td>Annual series</td>
+                            <td>2020</td>
+                            <td>Various nations</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Historic Athletics Venues:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Olympic Stadium, Berlin</h4>
+                            <p>Site of 1936 Olympics where Jesse Owens won 4 gold medals, challenging Nazi ideology</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Estadio Olímpico, Mexico City</h4>
+                            <p>1968 Olympics - high altitude led to numerous world records</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>National Stadium, Beijing</h4>
+                            <p>"Bird's Nest" - 2008 Olympics venue with stunning architecture</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics & Records -->
+            <div class="info-section">
+                <h2>Statistics & World Records</h2>
+                <div class="card">
+                    <h3>Current World Records (as of 2023):</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Men's Track Records</h4>
+                            <p><strong>100m:</strong> Usain Bolt (JAM) - 9.58s (2009)</p>
+                            <p><strong>200m:</strong> Usain Bolt (JAM) - 19.19s (2009)</p>
+                            <p><strong>400m:</strong> Wayde van Niekerk (RSA) - 43.03s (2016)</p>
+                            <p><strong>800m:</strong> David Rudisha (KEN) - 1:40.91 (2012)</p>
+                            <p><strong>Marathon:</strong> Eliud Kipchoge (KEN) - 2:01:09 (2022)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Women's Track Records</h4>
+                            <p><strong>100m:</strong> Florence Griffith-Joyner (USA) - 10.49s (1988)</p>
+                            <p><strong>200m:</strong> Florence Griffith-Joyner (USA) - 21.34s (1988)</p>
+                            <p><strong>400m:</strong> Marita Koch (GDR) - 47.60s (1985)</p>
+                            <p><strong>800m:</strong> Jarmila Kratochvílová (TCH) - 1:53.28 (1983)</p>
+                            <p><strong>Marathon:</strong> Brigid Kosgei (KEN) - 2:14:04 (2019)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Field Events Records</h4>
+                            <p><strong>Long Jump (M):</strong> Mike Powell (USA) - 8.95m (1991)</p>
+                            <p><strong>High Jump (M):</strong> Javier Sotomayor (CUB) - 2.45m (1993)</p>
+                            <p><strong>Pole Vault (M):</strong> Armand Duplantis (SWE) - 6.22m (2023)</p>
+                            <p><strong>Javelin (W):</strong> Barbora Špotáková (CZE) - 72.28m (2008)</p>
+                            <p><strong>Shot Put (M):</strong> Ryan Crouser (USA) - 23.56m (2023)</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Most Olympic Medals in Athletics:</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Athlete</th>
+                            <th>Nation</th>
+                            <th>Gold</th>
+                            <th>Silver</th>
+                            <th>Bronze</th>
+                            <th>Total</th>
+                        </tr>
+                        <tr>
+                            <td>Paavo Nurmi</td>
+                            <td>Finland</td>
+                            <td>9</td>
+                            <td>3</td>
+                            <td>0</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Carl Lewis</td>
+                            <td>USA</td>
+                            <td>9</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>Usain Bolt</td>
+                            <td>Jamaica</td>
+                            <td>8</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>Allyson Felix</td>
+                            <td>USA</td>
+                            <td>7</td>
+                            <td>3</td>
+                            <td>1</td>
+                            <td>11</td>
+                        </tr>
+                        <tr>
+                            <td>Merlene Ottey</td>
+                            <td>Jamaica</td>
+                            <td>0</td>
+                            <td>3</td>
+                            <td>6</td>
+                            <td>9</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Famous Athletes -->
+            <div class="info-section" id="players">
+                <h2>Famous Athletics Stars</h2>
+                <p>Click on any athlete to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid">
+                    <!-- Players will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Countries -->
+            <div class="info-section">
+                <h2>Leading Athletics Nations</h2>
+                <div class="card">
+                    <p>Athletics is a truly global sport with strong traditions in many countries. The following nations have been particularly successful in producing world-class athletes and winning medals at major championships.</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #3C3B6E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Most Olympic athletics medals</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #009B3A; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FED100;">JAM</span>
+                            </div>
+                            <p><strong>Jamaica</strong><br>Sprinting powerhouse</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #00247D; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #CF142B;">KEN</span>
+                            </div>
+                            <p><strong>Kenya</strong><br>Distance running dominance</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #D21034; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FCD116;">ETH</span>
+                            </div>
+                            <p><strong>Ethiopia</strong><br>Long-distance running tradition</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0039A6; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #D52B1E;">RUS</span>
+                            </div>
+                            <p><strong>Russia</strong><br>Strong in field events</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other prominent athletics nations: Germany, Great Britain, China, Canada, Poland, Australia, Cuba, South Africa, and Japan.</p>
+                    
+                    <h3 style="margin-top: 30px;">Regional Strengths:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>East Africa</h4>
+                            <p>Kenya and Ethiopia dominate long-distance running events from 1500m to marathon.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Caribbean</h4>
+                            <p>Jamaica, Bahamas, and Trinidad & Tobago excel in sprinting events.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Europe</h4>
+                            <p>Strong tradition in field events, combined events, and middle-distance running.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>North America</h4>
+                            <p>USA leads in overall medals with strength across all event categories.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Evolution of Athletics -->
+            <div class="info-section">
+                <h2>Evolution of Athletics</h2>
+                <div class="card">
+                    <h3>Technological Advancements:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Track Surfaces</h4>
+                            <p>From cinder tracks to modern synthetic surfaces (Tartan, Mondo) that provide better shock absorption and energy return.</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Footwear</h4>
+                            <p>Evolution from leather spikes to carbon fiber plates and advanced foam technologies that improve efficiency.</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Timing Technology</h4>
+                            <p>From hand timing to fully automatic timing systems with photo finishes and laser measurement.</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Training Evolution:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Scientific Approach:</strong> Modern training based on exercise physiology and biomechanics</li>
+                        <li><strong>Nutrition:</strong> Advanced understanding of fueling and recovery</li>
+                        <li><strong>Altitude Training:</strong> Systematic use of altitude to improve oxygen-carrying capacity</li>
+                        <li><strong>Recovery Methods:</strong> Cryotherapy, compression gear, advanced physiotherapy</li>
+                        <li><strong>Data Analytics:</strong> Use of GPS, force plates, and motion capture for performance analysis</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 30px;">Future of Athletics:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Sustainability</h4>
+                            <p>Eco-friendly events, recycled materials, and carbon-neutral competitions</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Technology Integration</h4>
+                            <p>Wearable tech, real-time biometrics, and enhanced viewer experiences</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Gender Equality</h4>
+                            <p>Equal events, prize money, and representation in athletics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>

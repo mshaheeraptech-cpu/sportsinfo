@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorcycle Racing - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7XfxxaJ2Dcn_Y6bZzVq7hWeJ8ldeL6haeNw&s');">
+        <div class="container">
+            <h1>Motorcycle Racing</h1>
+            <p>The ultimate test of man and machine at incredible speeds on circuits and tracks worldwide</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Motorcycle Racing HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1894</div>
+                        <h3 class="timeline-title">First Motorcycle Race</h3>
+                        <p class="timeline-description">
+                            The first recognized motorcycle race was held between Paris and Rouen in France, marking the beginning of competitive motorcycle racing.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1907</div>
+                        <h3 class="timeline-title">Isle of Man TT Introduced</h3>
+                        <p class="timeline-description">
+                            The Isle of Man Tourist Trophy races began, becoming one of the most famous and dangerous motorcycle races in the world.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1949</div>
+                        <h3 class="timeline-title">MotoGP World Championship Begins</h3>
+                        <p class="timeline-description">
+                            The FIM Road Racing World Championship (now MotoGP) was launched as the premier international motorcycle racing series.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1969</div>
+                        <h3 class="timeline-title">Safety and Technology Improvements</h3>
+                        <p class="timeline-description">
+                            Helmet standards, protective gear, and improved motorcycle engineering significantly increased rider safety.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1988</div>
+                        <h3 class="timeline-title">Superbike World Championship</h3>
+                        <p class="timeline-description">
+                            The World Superbike Championship (WSBK) was introduced, featuring production-based motorcycles.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <h3 class="timeline-title">Electronics and Data Revolution</h3>
+                        <p class="timeline-description">
+                            Traction control, data telemetry, and advanced aerodynamics transformed racing strategies and bike design.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Racing During COVID-19</h3>
+                        <p class="timeline-description">
+                            Motorcycle racing continued under strict bio-secure protocols, with revised schedules and safety measures.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Sprint Races Introduced in MotoGP</h3>
+                        <p class="timeline-description">
+                            MotoGP introduced sprint races on Saturdays, increasing fan engagement and competitive intensity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Motorcycle Racing Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Participants:</strong> 1 rider per motorcycle</p>
+                            <p><strong>Team Sport:</strong> Individual with team support</p>
+                            <p><strong>Types:</strong> Road Racing, MotoGP, Superbike, Motocross, Enduro, Trial</p>
+                            <p><strong>Equipment:</strong> Motorcycle, helmet, leathers, boots, gloves</p>
+                            <p><strong>First Race:</strong> 1897 (Paris to Nantes road race)</p>
+                            <p><strong>First GP:</strong> 1949 Isle of Man TT</p>
+                            <p><strong>Governing Body:</strong> FIM (Fédération Internationale de Motocyclisme)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TSYOnL3riBNGNtYIyMBezZNaMIF1QEVyCQ&s" alt="Motorcycle Racing" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Racing Strategy & Techniques</h2>
+                <div class="card">
+                    <p>Motorcycle racing strategy combines machine setup, race tactics, physical fitness, and mental preparation to achieve victory at speeds exceeding 350 km/h (217 mph).</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Racing Strategies:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Machine Setup:</strong> Fine-tuning suspension, electronics, gearing, and aerodynamics for specific tracks</li>
+                        <li><strong>Tire Management:</strong> Preserving tire grip throughout the race distance</li>
+                        <li><strong>Fuel Management:</strong> Calculating optimal fuel loads for race distance</li>
+                        <li><strong>Drafting/Slipstreaming:</strong> Using aerodynamic tow from leading bikes</li>
+                        <li><strong>Overtaking Strategies:</strong> Identifying braking points and cornering lines for passes</li>
+                        <li><strong>Weather Adaptation:</strong> Adjusting riding style and setup for changing conditions</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Riding Techniques:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Braking</h4>
+                            <p>Trail braking, threshold braking, braking markers</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Cornering</h4>
+                            <p>Hanging off, knee down, apex selection</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Acceleration</h4>
+                            <p>Traction control management, wheelie control</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Body Position</h4>
+                            <p>Weight distribution, aerodynamics, rider movement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Rules & Regulations</h2>
+                <div class="card">
+                    <h3>Basic Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Races start from a standing or rolling start depending on the championship</li>
+                        <li>Riders must maintain their racing line and not make dangerous moves</li>
+                        <li>Overtaking is generally allowed anywhere but must be done safely</li>
+                        <li>Riders who cause accidents may receive time penalties or grid position penalties</li>
+                        <li>Technical regulations specify engine size, weight, and electronic aids</li>
+                        <li>Riders must use FIM-approved helmets and leathers with airbag systems</li>
+                        <li>Flags communicate track conditions: yellow (caution), red (stop), blue (faster rider behind)</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Safety Regulations:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Protective Gear</h4>
+                            <p>Full leather suits, CE-certified armor, airbag systems, specific helmet standards</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Track Safety</h4>
+                            <p>Run-off areas, air fences, gravel traps, medical facilities on standby</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Medical Requirements</h4>
+                            <p>Annual medical exams, on-track medical staff, emergency extraction procedures</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>History & Evolution</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Motorcycle racing began almost as soon as motorcycles were invented. The first organized race is considered to be the Paris to Nantes road race in 1897. The sport evolved through various forms including road racing, track racing, and off-road competition. The FIM was founded in 1904 to standardize rules and organize international competition.</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>1897:</strong> First organized motorcycle race (Paris to Nantes)</li>
+                        <li><strong>1904:</strong> FIM (Fédération Internationale de Motocyclisme) founded</li>
+                        <li><strong>1907:</strong> First Isle of Man TT race</li>
+                        <li><strong>1949:</strong> First FIM Road Racing World Championship Grand Prix</li>
+                        <li><strong>1975:</strong> First 500cc World Championship (predecessor to MotoGP)</li>
+                        <li><strong>2002:</strong> MotoGP class introduced replacing 500cc two-strokes</li>
+                        <li><strong>2019:</strong> First MotoE World Cup for electric motorcycles</li>
+                        <li><strong>2023:</strong> Sprint races introduced to MotoGP weekends</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Technological Evolution:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Engine Development</h4>
+                            <p>From simple single cylinders to 1000cc V4 engines producing over 300 horsepower</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Electronics Revolution</h4>
+                            <p>Traction control, wheelie control, launch control, engine braking control</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Aerodynamics</h4>
+                            <p>Wings, aerodynamic fairings, ride height devices, holeshot devices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Major Championships & Events</h2>
+                <div class="card">
+                    <h3>MotoGP World Championship</h3>
+                    <p>The premier class of motorcycle road racing, featuring the most powerful prototype motorcycles competing on circuits worldwide. The championship consists of approximately 20 rounds across five continents.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major Championships:</h3>
+                    <table>
+                        <tr>
+                            <th>Championship</th>
+                            <th>Class</th>
+                            <th>First Season</th>
+                            <th>Current Champion</th>
+                            <th>Most Championships</th>
+                        </tr>
+                        <tr>
+                            <td>MotoGP</td>
+                            <td>Premier Class</td>
+                            <td>2002</td>
+                            <td>Francesco Bagnaia</td>
+                            <td>Giacomo Agostini (8)</td>
+                        </tr>
+                        <tr>
+                            <td>World Superbike</td>
+                            <td>Production-based</td>
+                            <td>1988</td>
+                            <td>Álvaro Bautista</td>
+                            <td>Jonathan Rea (6)</td>
+                        </tr>
+                        <tr>
+                            <td>Moto2</td>
+                            <td>Intermediate</td>
+                            <td>2010</td>
+                            <td>Augusto Fernández</td>
+                            <td>Various (1 each)</td>
+                        </tr>
+                        <tr>
+                            <td>Moto3</td>
+                            <td>Lightweight</td>
+                            <td>2012</td>
+                            <td>Izan Guevara</td>
+                            <td>Various (1 each)</td>
+                        </tr>
+                        <tr>
+                            <td>MotoE</td>
+                            <td>Electric</td>
+                            <td>2019</td>
+                            <td>Dominique Aegerter</td>
+                            <td>Various (1 each)</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Iconic Events:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Isle of Man TT</h4>
+                            <p>The most dangerous motorsport event in the world, held on public roads since 1907. Average speeds exceed 210 km/h on the 60km Mountain Course.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Dakar Rally</h4>
+                            <p>The world's toughest rally raid, covering over 8,000km through deserts and mountains. Originally Paris-Dakar, now held in Saudi Arabia.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Daytona 200</h4>
+                            <p>America's most prestigious motorcycle race, held at Daytona International Speedway since 1937.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Statistics & Records</h2>
+                <div class="card">
+                    <h3>All-Time Records:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Most Grand Prix Victories</h4>
+                            <p><strong>Giacomo Agostini:</strong> 122 wins</p>
+                            <p><strong>Valentino Rossi:</strong> 115 wins</p>
+                            <p><strong>Ángel Nieto:</strong> 90 wins</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Most World Championships</h4>
+                            <p><strong>Giacomo Agostini:</strong> 15 titles</p>
+                            <p><strong>Ángel Nieto:</strong> 13 titles</p>
+                            <p><strong>Valentino Rossi:</strong> 9 titles</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Speed Records</h4>
+                            <p><strong>Top Speed:</strong> 366.1 km/h (227.5 mph) - MotoGP prototype</p>
+                            <p><strong>TT Record:</strong> 136.358 mph average - Peter Hickman</p>
+                            <p><strong>Land Speed:</strong> 376.363 mph - Rocky Robinson</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Current Season Records (2023):</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Record</th>
+                            <th>Rider</th>
+                            <th>Details</th>
+                        </tr>
+                        <tr>
+                            <td>Fastest Lap</td>
+                            <td>Francesco Bagnaia</td>
+                            <td>1:29.023 (Mugello)</td>
+                        </tr>
+                        <tr>
+                            <td>Top Speed</td>
+                            <td>Johann Zarco</td>
+                            <td>366.1 km/h (Mugello)</td>
+                        </tr>
+                        <tr>
+                            <td>Most Poles</td>
+                            <td>Jorge Martín</td>
+                            <td>7 pole positions</td>
+                        </tr>
+                        <tr>
+                            <td>Most Wins</td>
+                            <td>Francesco Bagnaia</td>
+                            <td>7 race victories</td>
+                        </tr>
+                        <tr>
+                            <td>Youngest Winner</td>
+                            <td>Pedro Acosta</td>
+                            <td>18 years, 225 days (Moto2)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="info-section" id="players">
+                <h2>Legendary Motorcycle Racers</h2>
+                <p>Click on any rider to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid">
+                    <!-- Players will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Countries That Host Major Motorcycle Racing</h2>
+                <div class="card">
+                    <p>Motorcycle racing has a global presence with major events and championships hosted in countries with strong motorsport traditions and infrastructure.</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #008C45; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">ITA</span>
+                            </div>
+                            <p><strong>Italy</strong><br>Mugello, Misano circuits</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C60B1E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FFC400;">ESP</span>
+                            </div>
+                            <p><strong>Spain</strong><br>Jerez, Catalunya, Aragon circuits</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #00247D; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">GBR</span>
+                            </div>
+                            <p><strong>United Kingdom</strong><br>Silverstone, Isle of Man TT</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #00008B; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">FRA</span>
+                            </div>
+                            <p><strong>France</strong><br>Le Mans, Paul Ricard circuits</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #006847; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FED141;">AUS</span>
+                            </div>
+                            <p><strong>Australia</strong><br>Phillip Island, Bathurst</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other significant motorcycle racing nations: Japan (Suzuka, Motegi), Germany (Sachsenring), Netherlands (Assen), USA (Laguna Seca, COTA), Qatar (Losail), Argentina (Termas de Río Hondo), Thailand (Buriram), Malaysia (Sepang).</p>
+                    
+                    <h3 style="margin-top: 30px;">Manufacturer Participation:</h3>
+                    <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(255,0,0,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #FF0000;">
+                            <strong>Ducati</strong> (Italy)
+                        </div>
+                        <div style="background: rgba(0,60,120,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #003C78;">
+                            <strong>Yamaha</strong> (Japan)
+                        </div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #FFFFFF;">
+                            <strong>Honda</strong> (Japan)
+                        </div>
+                        <div style="background: rgba(0,150,255,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #0096FF;">
+                            <strong>KTM</strong> (Austria)
+                        </div>
+                        <div style="background: rgba(255,255,0,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #FFFF00;">
+                            <strong>Suzuki</strong> (Japan)
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 10px 20px; border-radius: 20px; border: 1px solid #006400;">
+                            <strong>Aprilia</strong> (Italy)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>

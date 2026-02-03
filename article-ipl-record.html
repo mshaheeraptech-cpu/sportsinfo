@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL 2023: Record-breaking Season - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-content {
+            padding: 80px 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .article-category {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+            border: 3px solid var(--secondary);
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+            color: var(--accent);
+        }
+        
+        .author-info p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 30px 0;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .article-image-caption {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            color: var(--accent);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .article-body h3 {
+            font-size: 1.4rem;
+            margin: 25px 0 15px;
+            color: var(--accent);
+        }
+        
+        .article-body p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .article-body ul, .article-body ol {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .article-body li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .quote-box {
+            background: rgba(0, 100, 0, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .quote-box p {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .quote-box cite {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .stats-box {
+            background: rgba(0, 100, 0, 0.1);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 10px;
+        }
+        
+        .stats-box h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+        
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0;
+        }
+        
+        .article-tag {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .article-tag:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-button {
+            display: flex;
+            align-items: center;
+            padding: 15px 25px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+            transition: var(--transition);
+            max-width: 300px;
+        }
+        
+        .nav-button:hover {
+            background: rgba(0, 100, 0, 0.3);
+            transform: translateY(-3px);
+        }
+        
+        .nav-button i {
+            font-size: 1.5rem;
+            margin: 0 15px;
+        }
+        
+        .nav-button.prev i {
+            order: -1;
+        }
+        
+        .nav-button.next i {
+            order: 1;
+        }
+        
+        .related-articles {
+            margin-top: 80px;
+        }
+        
+        .related-articles h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .article-image {
+                height: 250px;
+            }
+            
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-button {
+                max-width: 100%;
+            }
+        }
+        
+        .ipl-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .ipl-table th, .ipl-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .ipl-table th {
+            background-color: rgba(0, 100, 0, 0.3);
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .ipl-table tr:hover {
+            background-color: rgba(0, 100, 0, 0.1);
+        }
+        
+        .team-standing {
+            display: flex;
+            align-items: center;
+        }
+        
+        .team-logo {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+            background: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <span class="article-category">Cricket</span>
+            <h1>IPL 2023: Record-breaking Season Sets New Benchmarks</h1>
+            <p>Unprecedented viewership, attendance figures, and competitive cricket mark this year's tournament</p>
+        </div>
+    </section>
+
+    <section class="article-content">
+        <div class="container">
+            <div class="article-meta">
+                <div class="article-date">
+                    <i class="far fa-calendar"></i> April 12, 2023 &nbsp; | &nbsp;
+                    <i class="far fa-clock"></i> 6 min read &nbsp; | &nbsp;
+                    <i class="far fa-eye"></i> 15,239 views
+                </div>
+                <div class="article-share">
+                    <span>Share:</span>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="article-author">
+                <div class="author-avatar">
+                    <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Priya Sharma">
+                </div>
+                <div class="author-info">
+                    <h4>Priya Sharma</h4>
+                    <p>Cricket Analyst | Specializing in T20 cricket and IPL coverage</p>
+                </div>
+            </div>
+            
+            <div class="article-image">
+                <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="IPL 2023 Match">
+            </div>
+            <p class="article-image-caption">Fans pack the stadium during an IPL 2023 match (Photo: BCCI/IPL)</p>
+            
+            <div class="article-body">
+                <p>The 2023 edition of the Indian Premier League (IPL) is shaping up to be the most successful season in the tournament's 16-year history, breaking records in viewership, attendance, and digital engagement. With the tournament reaching its midpoint, the competition is fiercer than ever, with several teams still in contention for playoff spots.</p>
+                
+                <p>This year's IPL has introduced several innovations, including the "Impact Player" rule, which has transformed team strategies and made matches even more unpredictable. The rule allows teams to substitute one player during the match, adding a new tactical dimension to the game.</p>
+                
+                <div class="quote-box">
+                    <p>"IPL 2023 has redefined T20 cricket. The quality of cricket, the competitiveness, and the fan engagement are at an all-time high. This is undoubtedly the best IPL season we've ever witnessed."</p>
+                    <cite>— Harsha Bhogle, Cricket Commentator</cite>
+                </div>
+                
+                <h2>Record-Breaking Viewership Numbers</h2>
+                <p>According to data released by the Board of Control for Cricket in India (BCCI), IPL 2023 has already surpassed the total viewership of the entire 2022 season. The opening match between Gujarat Titans and Chennai Super Kings attracted a record 35 million concurrent viewers on digital platforms alone.</p>
+                
+                <p>Star Sports, the official broadcaster, reported a 28% increase in television viewership compared to the same period last season. The digital streaming partner, JioCinema, has seen unprecedented growth with over 500 million video views in the first three weeks of the tournament.</p>
+                
+                <div class="stats-box">
+                    <h3>IPL 2023 Viewership Highlights</h3>
+                    <ul>
+                        <li><strong>35 million</strong> - Peak concurrent viewers (digital)</li>
+                        <li><strong>28% increase</strong> - TV viewership compared to 2022</li>
+                        <li><strong>500 million+</strong> - Video views on digital platforms</li>
+                        <li><strong>45%</strong> - Increase in female viewership</li>
+                        <li><strong>78 countries</strong> - Broadcasting IPL 2023</li>
+                    </ul>
+                </div>
+                
+                <h2>Unprecedented Stadium Attendance</h2>
+                <p>Stadiums across India have been packed to capacity, with several matches selling out within hours of tickets going on sale. The return of home-and-away format after three years has energized local fans, creating incredible atmospheres at every venue.</p>
+                
+                <p>The match between Mumbai Indians and Chennai Super Kings at the Wankhede Stadium set a new attendance record for the venue, with 35,000 fans creating an electric atmosphere. Similar scenes have been witnessed in Kolkata, Bangalore, and Ahmedabad, where the newly built Narendra Modi Stadium has hosted several capacity crowds.</p>
+                
+                <h2>The Impact Player Rule: Game Changer</h2>
+                <p>The introduction of the Impact Player rule has been the biggest tactical innovation of IPL 2023. This rule allows teams to substitute one player during the match, fundamentally changing how captains approach their team composition and strategy.</p>
+                
+                <p>"The Impact Player rule has made every team think differently," explained Mumbai Indians captain Rohit Sharma. "You're no longer locked into your starting XI. It adds another layer of strategy and makes the game more dynamic."</p>
+                
+                <p>The rule has particularly benefited all-rounders and specialized players. Teams can now start with an extra batter or bowler and substitute them based on match situation. This has led to higher scores and more competitive matches throughout the tournament.</p>
+                
+                <h2>Current Standings and Playoff Race</h2>
+                
+                <table class="ipl-table">
+                    <thead>
+                        <tr>
+                            <th>Position</th>
+                            <th>Team</th>
+                            <th>Played</th>
+                            <th>Won</th>
+                            <th>Lost</th>
+                            <th>Points</th>
+                            <th>NRR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td class="team-standing">
+                                <div class="team-logo" style="background: #004C93;"></div>
+                                Gujarat Titans
+                            </td>
+                            <td>9</td>
+                            <td>7</td>
+                            <td>2</td>
+                            <td>14</td>
+                            <td>+0.809</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td class="team-standing">
+                                <div class="team-logo" style="background: #D1AB3E;"></div>
+                                Chennai Super Kings
+                            </td>
+                            <td>10</td>
+                            <td>6</td>
+                            <td>4</td>
+                            <td>12</td>
+                            <td>+0.329</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td class="team-standing">
+                                <div class="team-logo" style="background: #2E0854;"></div>
+                                Rajasthan Royals
+                            </td>
+                            <td>10</td>
+                            <td>6</td>
+                            <td>4</td>
+                            <td>12</td>
+                            <td>+0.448</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td class="team-standing">
+                                <div class="team-logo" style="background: #EC1C24;"></div>
+                                Lucknow Super Giants
+                            </td>
+                            <td>10</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td>+0.639</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td class="team-standing">
+                                <div class="team-logo" style="background: #004BA0;"></div>
+                                Royal Challengers Bangalore
+                            </td>
+                            <td>10</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td>-0.209</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h2>Emerging Stars of IPL 2023</h2>
+                <p>This season has seen several young Indian players announce themselves on the big stage. Yashasvi Jaiswal's century for Rajasthan Royals, Rinku Singh's incredible last-over heroics for Kolkata Knight Riders, and Tilak Varma's consistent performances for Mumbai Indians have been among the standout individual stories.</p>
+                
+                <p>Overseas players have also made significant impacts, with England's Harry Brook scoring the fastest century of the season and New Zealand's Devon Conway providing consistent starts for Chennai Super Kings.</p>
+                
+                <h2>Business and Economic Impact</h2>
+                <p>IPL 2023 has set new benchmarks in sponsorship and advertising revenue. The tournament has attracted a record number of sponsors, with brand valuations for teams increasing by an average of 15% compared to last season.</p>
+                
+                <p>The economic impact extends beyond cricket. Hospitality, tourism, and merchandise sales have seen significant boosts in host cities. According to industry estimates, IPL 2023 is expected to contribute over $1 billion to the Indian economy.</p>
+                
+                <h2>Looking Ahead: The Road to the Final</h2>
+                <p>With the tournament entering its crucial phase, every match becomes increasingly important. The race for playoff spots is wide open, with as many as seven teams still in contention for the four available positions.</p>
+                
+                <p>The final will be held at the Narendra Modi Stadium in Ahmedabad on May 28, 2023. Based on current form and team balance, defending champions Gujarat Titans and four-time champions Chennai Super Kings appear to be the favorites, but as this season has shown, anything can happen in the IPL.</p>
+                
+                <p>As we approach the business end of the tournament, fans can expect more thrilling cricket, dramatic finishes, and potentially more records being broken in what has already been a historic IPL season.</p>
+            </div>
+            
+            <div class="article-tags">
+                <a href="#" class="article-tag">#IPL2023</a>
+                <a href="#" class="article-tag">#Cricket</a>
+                <a href="#" class="article-tag">#T20</a>
+                <a href="#" class="article-tag">#IndianPremierLeague</a>
+                <a href="#" class="article-tag">#CricketNews</a>
+                <a href="#" class="article-tag">#Sports</a>
+            </div>
+            
+            <div class="article-navigation">
+                <a href="article-premier-league.html" class="nav-button prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Previous Article</span>
+                        <p style="margin-top: 5px;">Premier League Title Race Heats Up</p>
+                    </div>
+                </a>
+                
+                <a href="article-clay-court-season.html" class="nav-button next">
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Next Article</span>
+                        <p style="margin-top: 5px;">Clay Court Season Begins</p>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

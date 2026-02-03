@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Article - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-header-img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .article-author-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+            border: 3px solid var(--secondary);
+        }
+        
+        .article-share {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .share-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .share-btn:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .article-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .article-content p {
+            margin-bottom: 20px;
+        }
+        
+        .article-content h2, .article-content h3 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+        
+        .article-content blockquote {
+            border-left: 4px solid var(--secondary);
+            padding-left: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+        
+        .highlight-video {
+            width: 100%;
+            height: 500px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        
+        .video-placeholder {
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .video-placeholder i {
+            font-size: 4rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .related-articles {
+            margin-top: 60px;
+        }
+        
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-content" style="padding-top: 150px;">
+        <div class="container">
+            <div class="card">
+                <!-- Article content will be loaded by JavaScript based on URL parameter -->
+                <div id="articleContent">
+                    <div class="text-center" style="padding: 100px 0;">
+                        <i class="fas fa-newspaper" style="font-size: 4rem; color: var(--secondary); margin-bottom: 20px;"></i>
+                        <h3>Loading article...</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Related Articles -->
+            <div class="related-articles">
+                <h2>Related Articles</h2>
+                <div class="related-grid">
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Premier League Title Race Heats Up</h3>
+                        <p class="news-date">April 13, 2023</p>
+                        <p>With just 5 matches remaining, the Premier League title race is tighter than ever.</p>
+                        <a href="news-article.html?id=4" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <div class="card news-card">
+                        <span class="news-category">Cricket</span>
+                        <h3>IPL 2023: Record-breaking Season</h3>
+                        <p class="news-date">April 12, 2023</p>
+                        <p>The Indian Premier League 2023 season has seen record viewership and attendance figures.</p>
+                        <a href="news-article.html?id=5" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <div class="card news-card">
+                        <span class="news-category">Tennis</span>
+                        <h3>Clay Court Season Begins</h3>
+                        <p class="news-date">April 11, 2023</p>
+                        <p>The tennis tour moves to Europe for the clay court season, culminating in the French Open.</p>
+                        <a href="news-article.html?id=6" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // News article data
+        const newsArticles = {
+            1: {
+                title: "Champions League Quarter Finals Announced",
+                category: "Football",
+                date: "April 10, 2023",
+                author: "Michael Thompson",
+                authorImage: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                image: "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80",
+                content: `
+                    <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" class="article-header-img" alt="Champions League">
+                    
+                    <div class="article-meta">
+                        <div class="article-author">
+                            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="article-author-img" alt="Michael Thompson">
+                            <div>
+                                <h4>Michael Thompson</h4>
+                                <p>Senior Football Correspondent</p>
+                            </div>
+                        </div>
+                        <div class="article-share">
+                            <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="article-content">
+                        <h2>The Draw Sets Up Exciting European Matchups</h2>
+                        
+                        <p>The UEFA Champions League quarter-final draw has been announced, setting up some mouth-watering clashes for the next round of Europe's premier club competition. The draw, conducted in Nyon, Switzerland, has produced four intriguing ties that promise to deliver high-quality football.</p>
+                        
+                        <p>Defending champions Real Madrid have been drawn against English giants Manchester City in what promises to be a tactical battle between two of Europe's most successful clubs in recent years. This repeat of last season's semi-final is already being billed as the tie of the round.</p>
+                        
+                        <h3>Full Quarter-Final Draw</h3>
+                        
+                        <p>The complete quarter-final pairings are as follows:</p>
+                        
+                        <ul>
+                            <li><strong>Real Madrid vs Manchester City</strong> - A clash of titans</li>
+                            <li><strong>Bayern Munich vs Paris Saint-Germain</strong> - German efficiency vs French flair</li>
+                            <li><strong>AC Milan vs Napoli</strong> - An all-Italian affair</li>
+                            <li><strong>Chelsea vs Benfica</strong> - English-Portuguese showdown</li>
+                        </ul>
+                        
+                        <blockquote>
+                            "This is arguably the strongest quarter-final lineup we've seen in years. Every single tie could go either way, which makes for fantastic viewing for football fans around the world." - UEFA President
+                        </blockquote>
+                        
+                        <h3>What to Expect</h3>
+                        
+                        <p>The first legs will be played on April 11-12, with the return legs scheduled for April 18-19. All matches will be broadcast live across global networks, with streaming available through official UEFA platforms.</p>
+                        
+                        <p>Analysts are predicting tight contests across all four ties, with no clear favorite emerging from the draw. The absence of away goals rule this season adds another layer of intrigue, as teams can play more openly without fearing conceding a crucial away goal.</p>
+                        
+                        <div class="highlight-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h3>Champions League Quarter-Final Preview</h3>
+                                <p>Click to watch expert analysis of all four quarter-final matchups</p>
+                                <button class="btn" style="margin-top: 20px;">Watch Highlights</button>
+                            </div>
+                        </div>
+                        
+                        <h3>Historical Context</h3>
+                        
+                        <p>This year's quarter-finals feature clubs with a combined 28 Champions League titles. Real Madrid lead the way with 14 trophies, followed by AC Milan (7), Bayern Munich (6), and Manchester City who are seeking their first title after reaching the final in 2021.</p>
+                        
+                        <p>The Italian representation is particularly strong this season, with both Milan clubs and Napoli all reaching the quarter-finals for the first time since the 2005-06 season.</p>
+                        
+                        <h3>Ticket Information</h3>
+                        
+                        <p>Tickets for all quarter-final matches are in high demand. UEFA has announced that 60% of tickets will be allocated to home fans, 30% to away fans, and 10% to neutral supporters through official channels.</p>
+                        
+                        <p>Fans are advised to purchase tickets only through official club websites or UEFA's official ticketing portal to avoid scams. Prices range from €50 for restricted view seats to €300 for premium seats at all venues.</p>
+                    </div>
+                `
+            },
+            2: {
+                title: "Grand Slam Season Kicks Off with Australian Open",
+                category: "Tennis",
+                date: "January 15, 2023",
+                author: "Sarah Williams",
+                authorImage: "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1061&q=80",
+                image: "https://images.unsplash.com/photo-1595435934247-5d33b7f92c70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                content:    `
+                    <img src="https://images.unsplash.com/photo-1595435934247-5d33b7f92c70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="article-header-img" alt="Australian Open">
+                    
+                    <div class="article-meta">
+                        <div class="article-author">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1061&q=80" class="article-author-img" alt="Sarah Williams">
+                            <div>
+                                <h4>Sarah Williams</h4>
+                                <p>Tennis Correspondent</p>
+                            </div>
+                        </div>
+                        <div class="article-share">
+                            <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="article-content">
+                        <h2>Australian Open 2023: New Champions to be Crowned</h2>
+                        
+                        <p>The first Grand Slam of the year is underway in Melbourne, with top seeds advancing through the early rounds amidst scorching temperatures and intense competition. The Australian Open 2023 promises to be one of the most open tournaments in recent memory, with no clear favorite in either the men's or women's draws.</p>
+                        
+                        <p>With defending champions Rafael Nadal and Ashleigh Barty not participating (Barty retired, Nadal injured), new champions will be crowned at Melbourne Park. This opens the door for a new generation of players to claim their first Grand Slam titles.</p>
+                        
+                        <h3>Men's Draw: Wide Open Field</h3>
+                        
+                        <p>In the absence of the defending champion, Novak Djokovic returns to Melbourne as the favorite. After missing last year's tournament due to vaccination requirements, the Serbian superstar is seeking his 10th Australian Open title and 23rd Grand Slam overall.</p>
+                        
+                        <p>However, young challengers are ready to make their mark. Carlos Alcaraz, the current world number one, is showing the form that won him the US Open last year. Other contenders include Stefanos Tsitsipas, Daniil Medvedev, and local hope Nick Kyrgios.</p>
+                        
+                        <div class="highlight-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h3>Australian Open Day 3 Highlights</h3>
+                                <p>Watch the best moments from the third day of the tournament</p>
+                                <button class="btn" style="margin-top: 20px;">Watch Now</button>
+                            </div>
+                        </div>
+                        
+                        <h3>Women's Draw: Depth and Competition</h3>
+                        
+                        <p>The women's tournament is even more unpredictable. Iga Swiatek enters as the top seed and favorite, but faces stiff competition from a deep field. Coco Gauff, Jessica Pegula, and Ons Jabeur are all in excellent form and capable of winning the title.</p>
+                        
+                        <p>Australian fans have particular hope in local star Ajla Tomljanović, who reached the quarter-finals of Wimbledon and the US Open last year. Her first-round victory was met with thunderous applause on Rod Laver Arena.</p>
+                        
+                        <h3>Innovations for 2023</h3>
+                        
+                        <p>This year's Australian Open features several innovations:</p>
+                        
+                        <ul>
+                            <li><strong>Extended 15-day schedule</strong> to reduce late-night finishes</li>
+                            <li><strong>10-point final set tiebreaks</strong> in all events</li>
+                            <li><strong>Increased prize money</strong> with total tournament purse reaching A$76.5 million</li>
+                            <li><strong>Sustainability initiatives</strong> including solar-powered facilities and reduced plastic use</li>
+                        </ul>
+                        
+                        <blockquote>
+                            "The Australian Open has always been about innovation and pushing boundaries. This year we're focused on sustainability while delivering world-class tennis." - Tournament Director
+                        </blockquote>
+                        
+                        <h3>Weather Challenges</h3>
+                        
+                        <p>Players have had to contend with extreme heat during the first week, with temperatures reaching 38°C (100°F). Tournament organizers have implemented their extreme heat policy, allowing for additional breaks and potentially closing stadium roofs.</p>
+                        
+                        <p>The heat has affected some players more than others, with several early-round matches seeing medical timeouts for heat-related issues. Tournament doctors have been kept busy with cases of dehydration and heat exhaustion.</p>
+                        
+                        <h3>Looking Ahead</h3>
+                        
+                        <p>As we move into the second week, the tournament is expected to heat up both on and off the court. Night sessions at Rod Laver Arena have been sold out for weeks, with celebrities and tennis legends in attendance.</p>
+                        
+                        <p>The Australian Open continues to set the standard for Grand Slam tournaments, combining world-class tennis with entertainment, innovation, and Australian hospitality.</p>
+                    </div>
+                `
+            },
+            3: {
+                title: "World Test Championship Final Scheduled",
+                category: "Cricket",
+                date: "March 22, 2023",
+                author: "David Rodriguez",
+                authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80",
+                image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                content: `
+                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="article-header-img" alt="Test Cricket">
+                    
+                    <div class="article-meta">
+                        <div class="article-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" class="article-author-img" alt="David Rodriguez">
+                            <div>
+                                <h4>David Rodriguez</h4>
+                                <p>Cricket Analyst</p>
+                            </div>
+                        </div>
+                        <div class="article-share">
+                            <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="article-content">
+                        <h2>ICC Announces World Test Championship Final Details</h2>
+                        
+                        <p>The International Cricket Council (ICC) has officially announced the schedule and venue for the World Test Championship final. The pinnacle of Test cricket will be contested at The Oval in London from June 7-11, 2023, with June 12 reserved as a reserve day.</p>
+                        
+                        <p>This will be the second edition of the World Test Championship, following New Zealand's victory over India in the inaugural final in 2021. The championship aims to give context to Test cricket and crown an official world champion in the longest format of the game.</p>
+                        
+                        <h3>The Contenders</h3>
+                        
+                        <p>As of March 2023, Australia have secured their place in the final, sitting comfortably at the top of the World Test Championship standings. The second finalist will be determined by the ongoing India-Australia Test series and other remaining matches in the championship cycle.</p>
+                        
+                        <p>The most likely scenarios for the second finalist are:</p>
+                        
+                        <ul>
+                            <li><strong>India:</strong> Need to win their ongoing series against Australia</li>
+                            <li><strong>Sri Lanka:</strong> Require specific results in remaining matches</li>
+                            <li><strong>South Africa:</strong> Outside chance with perfect results</li>
+                        </ul>
+                        
+                        <blockquote>
+                            "The World Test Championship has brought new relevance and excitement to Test cricket. The final at The Oval will be a celebration of the longest form of our great game." - ICC Chairman
+                        </blockquote>
+                        
+                        <h3>Venue and Format</h3>
+                        
+                        <p>The Oval, one of England's most historic cricket grounds, has been selected as the venue. Known for its excellent pitch and facilities, The Oval has hosted numerous historic Test matches since 1880.</p>
+                        
+                        <p>The final will be played over five days (with a reserve day if needed) under standard Test match conditions. In case of a draw or tie, the trophy will be shared, but there will be no "super over" or other tiebreaker in the final.</p>
+                        
+                        <div class="highlight-video">
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h3>World Test Championship Road to the Final</h3>
+                                <p>Watch how teams qualified for the championship final</p>
+                                <button class="btn" style="margin-top: 20px;">Watch Documentary</button>
+                            </div>
+                        </div>
+                        
+                        <h3>Ticket Information</h3>
+                        
+                        <p>Tickets for the World Test Championship final go on sale April 15, 2023. Prices range from £30 for general admission to £150 for premium seats. ICC has announced that 70% of tickets will be available to the general public, with the remaining 30% allocated to member boards and partners.</p>
+                        
+                        <p>Given the historic nature of the event and limited capacity at The Oval (approximately 25,000 seats), tickets are expected to sell out quickly. Cricket fans are advised to register for pre-sale notifications on the ICC website.</p>
+                        
+                        <h3>Broadcast and Streaming</h3>
+                        
+                        <p>The World Test Championship final will be broadcast globally through ICC's official broadcast partners. In addition to traditional television coverage, the match will be streamed live on ICC.tv in territories where broadcast rights allow.</p>
+                        
+                        <p>Special commentary teams featuring legendary cricketers from participating nations will provide analysis in multiple languages. The ICC has also announced enhanced digital coverage including player microphones, additional camera angles, and in-depth statistical analysis.</p>
+                        
+                        <h3>Economic Impact</h3>
+                        
+                        <p>The final is expected to generate significant economic benefits for London, with hotels already reporting high occupancy rates for the period. Tourism officials estimate that the event could bring in over £20 million to the local economy through accommodation, dining, and related tourism activities.</p>
+                        
+                        <p>Cricket merchandise sales have already seen a significant boost, with official World Test Championship merchandise available through ICC and team websites.</p>
+                        
+                        <h3>Legacy of the Championship</h3>
+                        
+                        <p>The World Test Championship has been widely praised for giving context to bilateral Test series. No longer are Test matches standalone events; they now contribute to a larger narrative with the ultimate prize of being crowned world champions.</p>
+                        
+                        <p>The success of the championship has also led to discussions about expanding the format or introducing a second division in future cycles, though no formal decisions have been made yet.</p>
+                        
+                        <p>As we approach the final, cricket fans around the world are eagerly anticipating what promises to be a fitting conclusion to two years of hard-fought Test cricket.</p>
+                    </div>
+                `
+            }
+        };
+        
+        // Load article based on URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const articleId = urlParams.get('id') || '1';
+            
+            const articleContent = document.getElementById('articleContent');
+            const article = newsArticles[articleId];
+            
+            if (article) {
+                document.title = article.title + ' - SportsInfo.com';
+                articleContent.innerHTML = article.content;
+            }
+        });
+    </script>
+</body>
+</html>

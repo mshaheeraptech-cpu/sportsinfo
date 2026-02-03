@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Playoffs 2023: The Ultimate Preview - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Article specific styles */
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1190&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 180px 0 100px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .article-tag {
+            background: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-light);
+        }
+        
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .article-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .article-body {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+        
+        .article-body h2 {
+            font-size: 2rem;
+            margin: 40px 0 20px;
+            color: var(--accent);
+            border-left: 4px solid var(--secondary);
+            padding-left: 15px;
+        }
+        
+        .article-body h3 {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--accent);
+        }
+        
+        .article-body p {
+            margin-bottom: 20px;
+        }
+        
+        .article-body img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .highlight-box {
+            background: rgba(0, 100, 0, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .stats-table {
+            width: 100%;
+            margin: 30px 0;
+            border-collapse: collapse;
+        }
+        
+        .stats-table th, .stats-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .stats-table th {
+            background: rgba(0, 100, 0, 0.2);
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .stats-table tr:hover {
+            background: rgba(0, 100, 0, 0.05);
+        }
+        
+        .team-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .team-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+        
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 100, 0, 0.2);
+        }
+        
+        .team-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .team-logo {
+            width: 60px;
+            height: 60px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .team-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+        
+        .player-spotlight {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .player-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .player-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .social-share {
+            display: flex;
+            gap: 15px;
+            margin: 40px 0;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .share-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            background: rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+        
+        .share-btn:hover {
+            transform: translateY(-3px);
+        }
+        
+        .share-btn.facebook:hover {
+            background: #1877F2;
+        }
+        
+        .share-btn.twitter:hover {
+            background: #1DA1F2;
+        }
+        
+        .share-btn.linkedin:hover {
+            background: #0077B5;
+        }
+        
+        .share-btn.whatsapp:hover {
+            background: #25D366;
+        }
+        
+        .related-articles {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .article-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--accent);
+            transition: var(--transition);
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+        
+        @media (max-width: 768px) {
+            .article-header {
+                padding: 150px 0 70px;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .team-preview {
+                grid-template-columns: 1fr;
+            }
+            
+            .article-nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <div class="article-meta">
+                <span class="article-tag">Basketball</span>
+                <span class="article-tag">NBA</span>
+                <span class="article-tag">Playoffs</span>
+            </div>
+            <h1 style="font-size: 3rem; margin-top: 20px;">NBA Playoffs 2023: The Ultimate Preview</h1>
+            <p style="font-size: 1.3rem; max-width: 800px; margin: 20px auto;">Breaking down all 16 teams, key matchups, and championship predictions for the most exciting postseason in years</p>
+            
+            <div class="article-meta">
+                <div class="article-date">
+                    <i class="far fa-calendar"></i>
+                    <span>April 15, 2023</span>
+                </div>
+                <div class="article-date">
+                    <i class="far fa-clock"></i>
+                    <span>10 min read</span>
+                </div>
+                <div class="article-author">
+                    <div class="author-avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Alex Thompson">
+                    </div>
+                    <div>
+                        <strong>By Alex Thompson</strong>
+                        <div style="font-size: 0.9rem; color: var(--text-muted);">Senior NBA Analyst</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <article class="article-content">
+        <div class="article-body">
+            <p>The stage is set for what promises to be one of the most competitive and unpredictable NBA Playoffs in recent memory. With no clear favorite emerging from the regular season and multiple legitimate championship contenders, basketball fans are in for a treat over the next two months.</p>
+            
+            <div class="highlight-box">
+                <h3 style="margin-top: 0;">Key Takeaways:</h3>
+                <ul>
+                    <li><strong>Wide Open Race:</strong> No team has established clear dominance this season</li>
+                    <li><strong>Western Conference Logjam:</strong> Only 3 games separated seeds 4-8</li>
+                    <li><strong>Injury Concerns:</strong> Several stars enter playoffs with health questions</li>
+                    <li><strong>Experience vs Youth:</strong> Veteran teams face rising young contenders</li>
+                </ul>
+            </div>
+            
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1190&q=80" alt="NBA Playoffs Atmosphere">
+            
+            <h2>Eastern Conference Preview</h2>
+            <p>The East features familiar faces at the top but with new challenges. The Milwaukee Bucks secured the #1 seed with the league's best record, but questions remain about their playoff readiness after late-season inconsistencies.</p>
+            
+            <div class="team-preview">
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #00471B; color: white;">MIL</div>
+                        <div>
+                            <div class="team-name">Milwaukee Bucks</div>
+                            <div style="color: var(--text-muted);">#1 Seed • 58-24</div>
+                        </div>
+                    </div>
+                    <p><strong>Strength:</strong> Giannis Antetokounmpo's dominance and elite defense</p>
+                    <p><strong>Concern:</strong> Three-point shooting consistency in playoff settings</p>
+                    <p><strong>X-Factor:</strong> Khris Middleton's health and scoring in clutch moments</p>
+                    
+                    <div class="player-spotlight">
+                        <div>
+                            <div style="font-weight: bold; color: var(--accent);">Giannis Antetokounmpo</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #CE1141; color: white;">BOS</div>
+                        <div>
+                            <div class="team-name">Boston Celtics</div>
+                            <div style="color: var(--text-muted);">#2 Seed • 57-25</div>
+                        </div>
+                    </div>
+                    <p><strong>Strength:</strong> Elite two-way wings and deep roster</p>
+                    <p><strong>Concern:</strong> Late-game execution after last year's Finals loss</p>
+                    <p><strong>X-Factor:</strong> Jayson Tatum's MVP-level play in elimination games</p>
+                    
+                    <div class="player-spotlight">
+                        <div>
+                            <div style="font-weight: bold; color: var(--accent);">Jayson Tatum</div>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #860038; color: white;">PHI</div>
+                        <div>
+                            <div class="team-name">Philadelphia 76ers</div>
+                            <div style="color: var(--text-muted);">#3 Seed • 54-28</div>
+                        </div>
+                    </div>
+                    <p><strong>Strength:</strong> Joel Embiid's MVP-caliber season and post presence</p>
+                    <p><strong>Concern:</strong> James Harden's playoff consistency</p>
+                    <p><strong>X-Factor:</strong> Tyrese Maxey's scoring explosion capability</p>
+                    
+                    <div class="player-spotlight">
+                        <div>
+                            <div style="font-weight: bold; color: var(--accent);">Joel Embiid</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h2>Western Conference Preview</h2>
+            <p>The West is an absolute bloodbath. With defending champions Golden State barely making the playoffs as a #6 seed and young teams like Sacramento ending their 16-year playoff drought, anything could happen.</p>
+            
+            <table class="stats-table">
+                <thead>
+                    <tr>
+                        <th>Team</th>
+                        <th>Record</th>
+                        <th>Offensive Rating</th>
+                        <th>Defensive Rating</th>
+                        <th>Net Rating</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Denver Nuggets</td>
+                        <td>53-29</td>
+                        <td>117.2 (1st)</td>
+                        <td>114.3 (15th)</td>
+                        <td>+2.9 (8th)</td>
+                    </tr>
+                    <tr>
+                        <td>Memphis Grizzlies</td>
+                        <td>51-31</td>
+                        <td>114.8 (10th)</td>
+                        <td>110.7 (3rd)</td>
+                        <td>+4.1 (5th)</td>
+                    </tr>
+                    <tr>
+                        <td>Sacramento Kings</td>
+                        <td>48-34</td>
+                        <td>118.6 (1st)</td>
+                        <td>116.0 (24th)</td>
+                        <td>+2.6 (9th)</td>
+                    </tr>
+                    <tr>
+                        <td>Phoenix Suns</td>
+                        <td>45-37</td>
+                        <td>114.5 (12th)</td>
+                        <td>113.4 (12th)</td>
+                        <td>+1.1 (12th)</td>
+                    </tr>
+                    <tr>
+                        <td>Golden State Warriors</td>
+                        <td>44-38</td>
+                        <td>115.1 (9th)</td>
+                        <td>114.1 (14th)</td>
+                        <td>+1.0 (13th)</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2>First Round Matchups to Watch</h2>
+            
+            <h3>Warriors vs Kings: The California Battle</h3>
+            <p>For the first time in NBA history, the Sacramento Kings and Golden State Warriors will meet in the playoffs. This Northern California showdown features the defending champions against the league's most exciting offense. The Kings' "Beam Team" led by De'Aaron Fox and Domantas Sabonis will test the Warriors' championship pedigree.</p>
+            
+            <div class="highlight-box">
+                <h4 style="margin-top: 0;">Key Matchup: Stephen Curry vs De'Aaron Fox</h4>
+                <p>Two of the league's quickest and most explosive point guards face off. Curry's playoff experience (134 games) dwarfs Fox's playoff debut, but Fox has been the best clutch performer this season, leading the league in fourth-quarter scoring.</p>
+            </div>
+            
+            <h3>Suns vs Clippers: Superstar Showdown</h3>
+            <p>Kevin Durant's first playoff series with Phoenix against a Kawhi Leonard-led Clippers team. Both teams have championship aspirations but face injury concerns. The winner of this series immediately becomes a Western Conference favorite.</p>
+            
+            <h2>Championship Contenders Tier List</h2>
+            
+            <h3>Tier 1: The Favorites</h3>
+            <p><strong>Milwaukee Bucks:</strong> Giannis gives them the best player in any series. Championship experience with the same core.</p>
+            <p><strong>Boston Celtics:</strong> Best net rating in the league. Deepest roster with multiple scoring options.</p>
+            
+            <h3>Tier 2: Serious Threats</h3>
+            <p><strong>Phoenix Suns:</strong> Kevin Durant changes everything. If healthy, they have two of the top 10 players.</p>
+            <p><strong>Philadelphia 76ers:</strong> MVP favorite Joel Embiid and James Harden's playmaking create matchup nightmares.</p>
+            
+            <h3>Tier 3: Dark Horses</h3>
+            <p><strong>Golden State Warriors:</strong> Never count out the champions. Stephen Curry in playoff mode is must-watch basketball.</p>
+            <p><strong>Denver Nuggets:</strong> Nikola Jokić is a two-time MVP. Their offense is historically great.</p>
+            
+            <h2>Predictions</h2>
+            
+            <h3>Eastern Conference Finals: Bucks vs Celtics</h3>
+            <p>A rematch of last year's epic seven-game series. The Celtics have improved, but Giannis Antetokounmpo's sheer dominance gives Milwaukee the edge. <strong>Prediction: Bucks in 7</strong></p>
+            
+            <h3>Western Conference Finals: Suns vs Warriors</h3>
+            <p>Kevin Durant faces his former team with championship implications. The Warriors' experience versus the Suns' star power. <strong>Prediction: Suns in 6</strong></p>
+            
+            <h3>NBA Finals: Bucks vs Suns</h3>
+            <p>A rematch of the 2021 Finals. Giannis vs Durant. Two small markets battling for supremacy. Milwaukee's defense and championship experience prove too much. <strong>Prediction: Bucks in 6</strong></p>
+            
+            <div class="highlight-box">
+                <h3 style="margin-top: 0;">Final Prediction: Milwaukee Bucks NBA Champions</h3>
+                <p>With Giannis Antetokounmpo playing at an all-time great level, Jrue Holiday's elite defense, and championship experience, the Bucks have all the ingredients for a second title in three years. Their ability to win in multiple ways (transition, half-court, defense) gives them the edge in what promises to be a competitive playoff.</p>
+            </div>
+            
+            <h2>Players to Watch</h2>
+            
+            <div class="team-preview">
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #552583; color: #FDB927;">LAL</div>
+                        <div>
+                            <div class="team-name">LeBron James</div>
+                            <div style="color: var(--text-muted);">Los Angeles Lakers</div>
+                        </div>
+                    </div>
+                    <p>At 38 years old, LeBron is still putting up 29/8/7. Can he carry the Lakers on one more playoff run? His playoff experience (266 games) is more than some entire teams.</p>
+                    <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Playoff Experience:</span>
+                            <span style="color: var(--accent); font-weight: bold;">266 games</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-top: 5px;">
+                            <span>Championships:</span>
+                            <span style="color: var(--accent); font-weight: bold;">4</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #1D428A; color: #FFC72C;">GSW</div>
+                        <div>
+                            <div class="team-name">Stephen Curry</div>
+                            <div style="color: var(--text-muted);">Golden State Warriors</div>
+                        </div>
+                    </div>
+                    <p>The greatest shooter in NBA history. Curry's gravity opens the floor for everyone. After winning Finals MVP last year, he's playing with house money and confidence.</p>
+                    <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Career Playoff 3PM:</span>
+                            <span style="color: var(--accent); font-weight: bold;">561 (Record)</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-top: 5px;">
+                            <span>Playoff PPG:</span>
+                            <span style="color: var(--accent); font-weight: bold;">26.6</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-header">
+                        <div class="team-logo" style="background: #5D76A9; color: white;">SAC</div>
+                        <div>
+                            <div class="team-name">De'Aaron Fox</div>
+                            <div style="color: var(--text-muted);">Sacramento Kings</div>
+                        </div>
+                    </div>
+                    <p>The NBA's Clutch Player of the Year makes his playoff debut. Fox's speed and fourth-quarter heroics ended the Kings' 16-year playoff drought. How will he handle playoff intensity?</p>
+                    <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1);">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Clutch Time PPG:</span>
+                            <span style="color: var(--accent); font-weight: bold;">5.0 (1st in NBA)</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-top: 5px;">
+                            <span>Playoff Experience:</span>
+                            <span style="color: var(--accent); font-weight: bold;">0 games</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="social-share">
+                <div style="flex: 1;">
+                    <h3 style="margin: 0;">Share this article:</h3>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <a href="#" class="share-btn facebook" title="Share on Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="share-btn twitter" title="Share on Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="share-btn linkedin" title="Share on LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="share-btn whatsapp" title="Share on WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="article-nav">
+                <a href="news.html" class="nav-link">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Sports News</span>
+                </a>
+                <a href="article-champions-league.html" class="nav-link">
+                    <span>Next Article: Champions League Semi-Final Preview</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Article specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Social sharing functionality
+            const shareButtons = document.querySelectorAll('.share-btn');
+            
+            shareButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const articleUrl = window.location.href;
+                    const articleTitle = document.title;
+                    
+                    let shareUrl = '';
+                    
+                    if (this.classList.contains('facebook')) {
+                        shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`;
+                    } else if (this.classList.contains('twitter')) {
+                        shareUrl = `https://twitter.com/intent/tweet?url=${encodeURIComponent(articleUrl)}&text=${encodeURIComponent(articleTitle)}`;
+                    } else if (this.classList.contains('linkedin')) {
+                        shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(articleUrl)}&title=${encodeURIComponent(articleTitle)}`;
+                    } else if (this.classList.contains('whatsapp')) {
+                        shareUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(articleTitle + ' ' + articleUrl)}`;
+                    }
+                    
+                    if (shareUrl) {
+                        window.open(shareUrl, '_blank', 'width=600,height=400');
+                    }
+                });
+            });
+            
+            // Reading time calculation (simplified)
+            const articleText = document.querySelector('.article-body').textContent;
+            const wordCount = articleText.split(/\s+/).length;
+            const readingTime = Math.ceil(wordCount / 200); // Assuming 200 words per minute
+            
+            // Update reading time display if element exists
+            const readingTimeElement = document.querySelector('.article-date:nth-child(2) span');
+            if (readingTimeElement && readingTime > 0) {
+                readingTimeElement.textContent = `${readingTime} min read`;
+            }
+            
+            // Add animation to team cards when they come into view
+            const teamCards = document.querySelectorAll('.team-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Set initial state and observe
+            teamCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+            
+            // Highlight current article in nav
+            const currentPage = 'article-nba-playoffs.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === 'news.html') {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

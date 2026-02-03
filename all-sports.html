@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Sports - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown">
+                            <!-- Sports will be populated by JavaScript -->
+                        </div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');">
+        <div class="container">
+            <h1>All Sports</h1>
+            <p>Explore comprehensive information about all sports from around the world</p>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Browse All Sports Categories</h2>
+                <div class="sports-grid" id="allSportsGrid">
+                    <!-- All sports will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Sports Categories</h2>
+                <div class="card">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;">
+                        <div>
+                            <h3><i class="fas fa-futbol" style="color: var(--secondary); margin-right: 10px;"></i> Ball Sports</h3>
+                            <ul style="margin-top: 10px; padding-left: 20px;">
+                                <li>Football</li>
+                                <li>Basketball</li>
+                                <li>Tennis</li>
+                                <li>Cricket</li>
+                                <li>Volleyball</li>
+                                <li>Golf</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h3><i class="fas fa-running" style="color: var(--secondary); margin-right: 10px;"></i> Athletics</h3>
+                            <ul style="margin-top: 10px; padding-left: 20px;">
+                                <li>Track & Field</li>
+                                <li>Marathon</li>
+                                <li>Swimming</li>
+                                <li>Gymnastics</li>
+                                <li>Cycling</li>
+                                <li>Triathlon</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h3><i class="fas fa-user-ninja" style="color: var(--secondary); margin-right: 10px;"></i> Combat Sports</h3>
+                            <ul style="margin-top: 10px; padding-left: 20px;">
+                                <li>Boxing</li>
+                                <li>Judo</li>
+                                <li>Karate</li>
+                                <li>Taekwondo</li>
+                                <li>Wrestling</li>
+                                <li>MMA</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Search for Specific Information</h2>
+                <div class="card">
+                    <div class="form-container">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="searchSport">Search by Sport</label>
+                                <select id="searchSport" class="form-control">
+                                    <option value="">Select a Sport</option>
+                                    <!-- Options will be populated by JavaScript -->
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="searchCategory">Search by Category</label>
+                                <select id="searchCategory" class="form-control">
+                                    <option value="">Select a Category</option>
+                                    <option value="ball">Ball Sports</option>
+                                    <option value="athletics">Athletics</option>
+                                    <option value="combat">Combat Sports</option>
+                                    <option value="water">Water Sports</option>
+                                    <option value="winter">Winter Sports</option>
+                                    <option value="motor">Motor Sports</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" style="text-align: center; margin-top: 20px;">
+                            <button id="searchSportsBtn" class="btn">Search Sports</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // All sports page functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Populate all sports grid
+            const allSportsGrid = document.getElementById('allSportsGrid');
+            if (allSportsGrid) {
+                sportsData.forEach((sport, index) => {
+                    const sportCard = document.createElement('div');
+                    sportCard.className = 'card sport-card';
+                    sportCard.style.setProperty('--i', index);
+                    sportCard.innerHTML = `
+                        <div class="sport-card-img">
+                            <img src="${sport.image}" alt="${sport.name}" loading="lazy">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>${sport.name}</h3>
+                            <p>${sport.description}</p>
+                            <p><strong>Players:</strong> ${sport.players}</p>
+                            <p><strong>Team Game:</strong> ${sport.teamGame ? 'Yes' : 'No'}</p>
+                            <a href="${sport.id}.html" class="btn">View Details</a>
+                        </div>
+                    `;
+                    allSportsGrid.appendChild(sportCard);
+                });
+            }
+            
+            // Populate sport select dropdown
+            const searchSportSelect = document.getElementById('searchSport');
+            if (searchSportSelect) {
+                sportsData.forEach(sport => {
+                    const option = document.createElement('option');
+                    option.value = sport.id;
+                    option.textContent = sport.name;
+                    searchSportSelect.appendChild(option);
+                });
+            }
+            
+            // Search sports functionality
+            const searchSportsBtn = document.getElementById('searchSportsBtn');
+            if (searchSportsBtn) {
+                searchSportsBtn.addEventListener('click', function() {
+                    const selectedSport = document.getElementById('searchSport').value;
+                    const selectedCategory = document.getElementById('searchCategory').value;
+                    
+                    if (selectedSport) {
+                        // Redirect to selected sport page
+                        window.location.href = selectedSport + '.html';
+                    } else if (selectedCategory) {
+                        // Filter sports by category
+                        const sportCards = document.querySelectorAll('.sport-card');
+                        let foundMatch = false;
+                        
+                        sportCards.forEach(card => {
+                            const sportName = card.querySelector('h3').textContent.toLowerCase();
+                            
+                            // Simple category matching (in a real app, you'd have actual category data)
+                            let showCard = false;
+                            
+                            switch(selectedCategory) {
+                                case 'ball':
+                                    showCard = ['football', 'basketball', 'tennis', 'cricket', 'volleyball', 'golf', 'billiards', 'badminton'].includes(sportName.toLowerCase());
+                                    break;
+                                case 'athletics':
+                                    showCard = ['athletics', 'swimming'].includes(sportName.toLowerCase());
+                                    break;
+                                case 'combat':
+                                    showCard = ['judo', 'chess'].includes(sportName.toLowerCase());
+                                    break;
+                                case 'motor':
+                                    showCard = ['motorcycle racing'].includes(sportName.toLowerCase());
+                                    break;
+                            }
+                            
+                            if (showCard) {
+                                card.style.display = 'block';
+                                foundMatch = true;
+                            } else {
+                                card.style.display = 'none';
+                            }
+                        });
+                        
+                        if (!foundMatch) {
+                            alert('No sports found in this category. Showing all sports.');
+                            sportCards.forEach(card => {
+                                card.style.display = 'block';
+                            });
+                        }
+                    } else {
+                        alert('Please select a sport or category to search.');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

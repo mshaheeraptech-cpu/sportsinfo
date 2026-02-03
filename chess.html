@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown">
+                            <!-- Sports will be populated by JavaScript -->
+                        </div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutDXpWecBWXGkxc4U6DrixwLd5az8l5ur0w&s');">
+        <div class="container">
+            <h1>Chess</h1>
+            <p>The game of kings - A strategic board game for two players played on a checkered board with 64 squares</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Chess HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">6th Century</div>
+                        <h3 class="timeline-title">Chaturanga Origin</h3>
+                        <p class="timeline-description">
+                            Chess originated in India as Chaturanga, a strategic board game representing military divisions such as infantry, cavalry, elephants, and chariots.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1475</div>
+                        <h3 class="timeline-title">Modern Chess Rules Established</h3>
+                        <p class="timeline-description">
+                            Major rule changes in Spain and Italy transformed chess into its modern form, granting greater power to the queen and bishop.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1851</div>
+                        <h3 class="timeline-title">First International Chess Tournament</h3>
+                        <p class="timeline-description">
+                            The first international chess tournament was held in London, marking competitive chess’s formal beginning.
+                        </p>
+                </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1948</div>
+                        <h3 class="timeline-title">World Championship Under FIDE</h3>
+                        <p class="timeline-description">
+                            FIDE took over organization of the World Chess Championship following World War II
+                        </p>
+                </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1972</div>
+                        <h3 class="timeline-title">Fischer–Spassky Match</h3>
+                        <p class="timeline-description">
+                            Bobby Fischer defeated Boris Spassky in Reykjavik, popularizing chess globally during the Cold War.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2000</div>
+                        <h3 class="timeline-title">Online Chess Expansion</h3>
+                        <p class="timeline-description">
+                            Internet platforms enabled global online play, training, and tournaments.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Online Chess Boom</h3>
+                        <p class="timeline-description">
+                            Chess experienced massive online growth during the COVID-19 pandemic, driven by streaming and digital platforms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Hybrid Competitive Chess Era</h3>
+                        <p class="timeline-description">
+                            Chess continued evolving through a mix of over-the-board tournaments, online events, and advanced AI analysis.
+                        </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Chess Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Players:</strong> 2</p>
+                            <p><strong>Team Game:</strong> No (individual)</p>
+                            <p><strong>Board:</strong> 8×8 grid (64 squares)</p>
+                            <p><strong>Game Duration:</strong> Varies (1 minute - 6+ hours)</p>
+                            <p><strong>Equipment:</strong> Chess board, pieces, clock</p>
+                            <p><strong>Origin:</strong> 6th century India</p>
+                            <p><strong>Governing Body:</strong> FIDE (World Chess Federation)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1258&q=80" alt="Chess Board" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Game Strategy & Tactics</h2>
+                <div class="card">
+                    <p>Chess is a game of infinite possibilities, requiring strategic planning, tactical calculation, and psychological understanding. Players must balance attack and defense while anticipating their opponent's moves.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Concepts:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Opening Principles:</strong> Control the center, develop pieces, king safety</li>
+                        <li><strong>Positional Play:</strong> Pawn structure, piece activity, space advantage</li>
+                        <li><strong>Tactical Combinations:</strong> Forks, pins, skewers, discovered attacks</li>
+                        <li><strong>Endgame Technique:</strong> King activity, pawn promotion, piece coordination</li>
+                        <li><strong>Time Management:</strong> Using the chess clock effectively</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Chess Pieces & Their Values:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♔ King</h4>
+                            <p>Infinite value, must be protected at all costs</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♕ Queen</h4>
+                            <p>9 points - Most powerful attacking piece</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♖ Rook</h4>
+                            <p>5 points - Controls files and ranks</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♗ Bishop</h4>
+                            <p>3 points - Long-range diagonal piece</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♘ Knight</h4>
+                            <p>3 points - Only piece that can jump over others</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>♙ Pawn</h4>
+                            <p>1 point - Can promote to any piece</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Rules of the Game</h2>
+                <div class="card">
+                    <h3>Basic Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>White moves first, then players alternate turns</li>
+                        <li>Each piece moves in a specific way (see piece movement rules)</li>
+                        <li>Capture by moving onto a square occupied by opponent's piece</li>
+                        <li>Check: King is under attack (must be resolved immediately)</li>
+                        <li>Checkmate: King is in check with no legal moves - game ends</li>
+                        <li>Stalemate: Player to move has no legal moves but king not in check - draw</li>
+                        <li>Special moves: Castling, en passant, pawn promotion</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Special Moves:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Castling</h4>
+                            <p>King moves two squares toward rook, rook jumps over king. Cannot castle through check or after moving king/rook.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>En Passant</h4>
+                            <p>Special pawn capture when opponent moves pawn two squares forward from starting position.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Pawn Promotion</h4>
+                            <p>When pawn reaches opposite side, must be promoted to queen, rook, bishop, or knight (usually queen).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>History & Evolution</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Chess originated in northern India during the Gupta Empire around the 6th century AD as "Chaturanga". The game spread to Persia, where it became "Shatranj", and then to the Islamic world and Europe. Modern chess rules developed in Europe during the 15th century, with the powerful queen and bishop moves.</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>6th Century:</strong> Chaturanga invented in India</li>
+                        <li><strong>10th Century:</strong> Chess reaches Europe via Islamic world</li>
+                        <strong>1475-1525:</strong> "Mad Queen Chess" - Modern rules develop</li>
+                        <li><strong>1851:</strong> First international chess tournament (London)</li>
+                        <li><strong>1886:</strong> First official World Chess Championship</li>
+                        <li><strong>1924:</strong> FIDE (World Chess Federation) founded</li>
+                        <li><strong>1972:</strong> Fischer vs Spassky - "Match of the Century"</li>
+                        <li><strong>1997:</strong> Deep Blue beats Garry Kasparov</li>
+                        <li><strong>2013:</strong> Magnus Carlsen becomes World Champion</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Interesting Facts:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Shannon Number</h4>
+                            <p>Estimated 10^120 possible chess games - more than atoms in observable universe</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Longest Game</h4>
+                            <p>Longest tournament chess game: 269 moves (Nikolić vs. Arsović, 1989)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Youngest Grandmaster</h4>
+                            <p>Abhimanyu Mishra (USA) became youngest GM at 12 years, 4 months, 25 days</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>World Championships & Major Tournaments</h2>
+                <div class="card">
+                    <h3>World Chess Championship</h3>
+                    <p>The World Chess Championship is held to determine the world champion in chess. Since 2014, the championship has been held every two years under FIDE regulations. The current champion is Ding Liren from China.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major International Tournaments:</h3>
+                    <table>
+                        <tr>
+                            <th>Tournament</th>
+                            <th>Frequency</th>
+                            <th>First Edition</th>
+                            <th>Most Titles</th>
+                        </tr>
+                        <tr>
+                            <td>World Chess Championship</td>
+                            <td>Biennial</td>
+                            <td>1886</td>
+                            <td>Emanuel Lasker (27 years as champion)</td>
+                        </tr>
+                        <tr>
+                            <td>Chess Olympiad</td>
+                            <td>Biennial</td>
+                            <td>1927</td>
+                            <td>Russia/USSR (39 medals)</td>
+                        </tr>
+                        <tr>
+                            <td>FIDE Candidates Tournament</td>
+                            <td>Biennial</td>
+                            <td>1950</td>
+                            <td>Viktor Korchnoi (4 appearances in final)</td>
+                        </tr>
+                        <tr>
+                            <td>Tata Steel Chess Tournament</td>
+                            <td>Annual</td>
+                            <td>1938</td>
+                            <td>Max Euwe (7 wins)</td>
+                        </tr>
+                        <tr>
+                            <td>Sinquefield Cup</td>
+                            <td>Annual</td>
+                            <td>2013</td>
+                            <td>Magnus Carlsen (3 wins)</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Time Control Formats:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Classical Chess</h4>
+                            <p>90 minutes for 40 moves + 30 minutes to finish + 30 seconds per move</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Rapid Chess</h4>
+                            <p>15-25 minutes per player + 10 seconds increment per move</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Blitz Chess</h4>
+                            <p>3-5 minutes per player + 2-3 seconds increment per move</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Bullet Chess</h4>
+                            <p>1-2 minutes per player, often with no increment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Statistics & Records</h2>
+                <div class="card">
+                    <h3>All-Time Records:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Highest Elo Rating</h4>
+                            <p><strong>Magnus Carlsen:</strong> 2882 (May 2014)</p>
+                            <p><strong>Garry Kasparov:</strong> 2851 (July 1999)</p>
+                            <p><strong>Fabiano Caruana:</strong> 2844 (October 2014)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Longest Reign as World Champion</h4>
+                            <p><strong>Emanuel Lasker:</strong> 27 years (1894-1921)</p>
+                            <p><strong>Wilhelm Steinitz:</strong> 8 years (1886-1894)</p>
+                            <p><strong>Magnus Carlsen:</strong> 10 years (2013-2023)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Youngest World Champions</h4>
+                            <p><strong>Garry Kasparov:</strong> 22 years (1985)</p>
+                            <p><strong>Magnus Carlsen:</strong> 22 years (2013)</p>
+                            <p><strong>Viswanathan Anand:</strong> 30 years (2000)</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Notable Tournament Records:</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Record</th>
+                            <th>Player</th>
+                            <th>Achievement</th>
+                        </tr>
+                        <tr>
+                            <td>Longest Winning Streak</td>
+                            <td>Magnus Carlsen</td>
+                            <td>43 classical games unbeaten (2018-2020)</td>
+                        </tr>
+                        <tr>
+                            <td>Most Consecutive Olympiad Golds</td>
+                            <td>USSR/Russia</td>
+                            <td>8 team gold medals (1952-1974)</td>
+                        </tr>
+                        <tr>
+                            <td>Highest Tournament Performance</td>
+                            <td>Bobby Fischer</td>
+                            <td>Performance rating 3085 (1970 Interzonal)</td>
+                        </tr>
+                        <tr>
+                            <td>Most Simultaneous Games</td>
+                            <td>Morteza Mahjoob</td>
+                            <td>604 opponents (2009)</td>
+                        </tr>
+                        <tr>
+                            <td>Fastest Checkmate</td>
+                            <td>Various</td>
+                            <td>Fool's Mate (2 moves) and Scholar's Mate (4 moves)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="info-section" id="players">
+                <h2>Legendary Chess Players</h2>
+                <p>Click on any player to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid">
+                    <!-- Players will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Countries That Play Chess</h2>
+                <div class="card">
+                    <p>Chess is played worldwide, with particularly strong traditions in the following countries that have produced multiple world champions and grandmasters:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #D52B1E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">RUS</span>
+                            </div>
+                            <p><strong>Russia</strong><br>Most world champions</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #FF671F; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #06038D;">IND</span>
+                            </div>
+                            <p><strong>India</strong><br>Birthplace of chess</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #00247D; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #CF142B;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Bobby Fischer, Fabiano Caruana</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C8102E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #0038A8;">NOR</span>
+                            </div>
+                            <p><strong>Norway</strong><br>Magnus Carlsen</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C60C30; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">AZE</span>
+                            </div>
+                            <p><strong>Azerbaijan</strong><br>Teimour Radjabov</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other strong chess nations: China, Ukraine, Armenia, Hungary, France, Germany, England, Netherlands, Israel, Cuba.</p>
+                    
+                    <h3 style="margin-top: 30px;">Chess Federations & Organizations:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>FIDE (World Chess Federation)</h4>
+                            <p>International governing body, organizes World Championship, Chess Olympiad</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>US Chess Federation</h4>
+                            <p>Governing body for chess in the United States</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>All India Chess Federation</h4>
+                            <p>Governing body for chess in India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Chess Variants & Modern Developments</h2>
+                <div class="card">
+                    <h3>Popular Chess Variants:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Blitz & Bullet Chess</h4>
+                            <p>Fast time controls (3-5 minutes or 1-2 minutes per player)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>960 (Fischer Random)</h4>
+                            <p>Starting positions randomized to eliminate opening preparation</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Bughouse</h4>
+                            <p>Team chess (2 vs 2) where captured pieces can be passed to partner</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Chess960</h4>
+                            <p>Also known as Fischer Random Chess</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Three-Check Chess</h4>
+                            <p>Win by giving check three times</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Atomic Chess</h4>
+                            <p>Captured pieces explode, taking adjacent pieces</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Computer Chess & AI:</h3>
+                    <p>Computer chess has revolutionized the game. Key milestones include:</p>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>1997:</strong> IBM's Deep Blue defeats Garry Kasparov</li>
+                        <li><strong>2017:</strong> AlphaZero learns chess from scratch and defeats Stockfish</li>
+                        <li><strong>Present:</strong> Engines like Stockfish and Leela Chess Zero exceed 3500 Elo</li>
+                        <li>Chess databases contain millions of games for analysis</li>
+                        <li>Online platforms allow global play and learning</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 30px;">Online Chess Platforms:</h3>
+                    <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                            <i class="fab fa-chess"></i> Chess.com
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                            <i class="fas fa-chess-board"></i> Lichess.org
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                            <i class="fas fa-chess-king"></i> Internet Chess Club
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                            <i class="fas fa-chess-queen"></i> Playchess.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>

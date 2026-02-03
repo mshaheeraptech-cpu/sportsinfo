@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guestbook - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html" class="active">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));">
+        <div class="container">
+            <h1>Guestbook</h1>
+            <p>Share your thoughts about SportsInfo.com and connect with fellow sports enthusiasts</p>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Sign Our Guestbook</h2>
+                <div class="card">
+                    <p>We value your feedback! Please take a moment to share your thoughts about our website. Your comments help us improve and provide better service to sports fans worldwide.</p>
+                    
+                    <div class="form-container">
+                        <form id="guestbookForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" class="form-control" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="country">Country *</label>
+                                    <select id="country" class="form-control" required>
+                                        <option value="">Select Country</option>
+                                        <option value="US">United States</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="AU">Australia</option>
+                                        <option value="IN">India</option>
+                                        <option value="DE">Germany</option>
+                                        <option value="FR">France</option>
+                                        <option value="JP">Japan</option>
+                                        <option value="BR">Brazil</option>
+                                        <option value="OTHER">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="visitDate">Date of Visit *</label>
+                                    <input type="date" id="visitDate" class="form-control" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="age">Age Group</label>
+                                    <select id="age" class="form-control">
+                                        <option value="">Select Age Group</option>
+                                        <option value="under18">Under 18</option>
+                                        <option value="18-25">18-25</option>
+                                        <option value="26-35">26-35</option>
+                                        <option value="36-50">36-50</option>
+                                        <option value="51-65">51-65</option>
+                                        <option value="over65">Over 65</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="favoriteSport">Favorite Sport</label>
+                                    <select id="favoriteSport" class="form-control">
+                                        <option value="">Select Favorite Sport</option>
+                                        <option value="football">Football</option>
+                                        <option value="cricket">Cricket</option>
+                                        <option value="tennis">Tennis</option>
+                                        <option value="basketball">Basketball</option>
+                                        <option value="golf">Golf</option>
+                                        <option value="athletics">Athletics</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <textarea id="address" class="form-control" rows="2" placeholder="Street, City, State, Zip Code"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="comments">Comments about the site *</label>
+                                <textarea id="comments" class="form-control" rows="4" required placeholder="What did you like about SportsInfo.com? Any suggestions for improvement?"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Would you recommend this site to others? *</label>
+                                <div class="radio-group">
+                                    <label>
+                                        <input type="radio" name="recommend" value="yes" required> Yes
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="recommend" value="no"> No
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="recommend" value="maybe"> Maybe
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Rate your experience with SportsInfo.com *</label>
+                                <div class="rating">
+                                    <input type="radio" id="star5" name="rating" value="5" required>
+                                    <label for="star5" title="Excellent">★</label>
+                                    <input type="radio" id="star4" name="rating" value="4">
+                                    <label for="star4" title="Good">★</label>
+                                    <input type="radio" id="star3" name="rating" value="3">
+                                    <label for="star3" title="Average">★</label>
+                                    <input type="radio" id="star2" name="rating" value="2">
+                                    <label for="star2" title="Poor">★</label>
+                                    <input type="radio" id="star1" name="rating" value="1">
+                                    <label for="star1" title="Very Poor">★</label>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-top: 5px; color: var(--text-muted); font-size: 0.9rem;">
+                                    <span>1 - Very Poor</span>
+                                    <span>5 - Excellent</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="howFound">How did you find out about SportsInfo.com?</label>
+                                <select id="howFound" class="form-control">
+                                    <option value="">Select Option</option>
+                                    <option value="search">Search Engine (Google, Bing, etc.)</option>
+                                    <option value="social">Social Media</option>
+                                    <option value="friend">Friend/Family Recommendation</option>
+                                    <option value="ad">Online Advertisement</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top: 30px;">
+                                <input type="checkbox" id="newsletter" checked>
+                                <label for="newsletter" style="display: inline; margin-left: 10px;">Subscribe to our monthly sports newsletter</label>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top: 30px;">
+                                <input type="checkbox" id="privacy" required>
+                                <label for="privacy" style="display: inline; margin-left: 10px;">I agree to the <a href="#" style="color: var(--secondary);">Privacy Policy</a> *</label>
+                            </div>
+                            
+                            <div class="form-group" style="text-align: center; margin-top: 40px;">
+                                <button type="submit" class="btn" style="padding: 15px 50px; font-size: 1.2rem;">Submit Guestbook Entry</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Recent Guestbook Entries</h2>
+                
+                <div class="card guestbook-entry">
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Michael Johnson</h3>
+                                <p class="guestbook-meta">From United States • April 10, 2023</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+                            <span class="rating-text">5/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"As a lifelong sports fan, I've been looking for a comprehensive site like SportsInfo.com for years! The information is detailed, accurate, and presented in an engaging way. I particularly love the player profiles and historical tournament information. Keep up the great work!"</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        <span class="guestbook-tag"><i class="fas fa-futbol"></i> Favorite Sport: Football</span>
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: Yes</span>
+                    </div>
+                </div>
+                
+                <div class="card guestbook-entry">
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Sarah Williams</h3>
+                                <p class="guestbook-meta">From United Kingdom • April 5, 2023</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ★★★★☆
+                            </div>
+                            <span class="rating-text">4/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"Fantastic resource for sports information! The tennis section is particularly comprehensive. I used the site to help my son with a school project on the history of Wimbledon, and we found everything we needed. The ticket booking feature is also very useful. A suggestion: maybe add more video content in the future?"</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        <span class="guestbook-tag"><i class="fas fa-table-tennis-paddle-ball"></i> Favorite Sport: Tennis</span>
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: Yes</span>
+                    </div>
+                </div>
+                
+                <div class="card guestbook-entry">
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Raj Patel</h3>
+                                <p class="guestbook-meta">From India • March 28, 2023</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+                            <span class="rating-text">5/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"This website is a cricket lover's dream! The statistics section is incredibly detailed, and I love how you include both historical data and current records. The player profiles with clickable images are a great feature. The site design is clean and easy to navigate. I've already recommended it to all my cricket-watching friends!"</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        <span class="guestbook-tag"><i class="fas fa-baseball-ball"></i> Favorite Sport: Cricket</span>
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: Yes</span>
+                    </div>
+                </div>
+                
+                <div class="card guestbook-entry">
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Carlos Rodriguez</h3>
+                                <p class="guestbook-meta">From Spain • March 15, 2023</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ★★★★☆
+                            </div>
+                            <span class="rating-text">4/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"Very good sports information website. I appreciate the international focus and coverage of sports from around the world. The basketball section helped me understand the NBA better as a European fan. The news page is always updated with relevant content. The site could benefit from having a Spanish language option for wider accessibility."</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        <span class="guestbook-tag"><i class="fas fa-basketball"></i> Favorite Sport: Basketball</span>
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: Yes</span>
+                    </div>
+                </div>
+                
+                <div class="card guestbook-entry">
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Yuki Tanaka</h3>
+                                <p class="guestbook-meta">From Japan • March 3, 2023</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ★★★☆☆
+                            </div>
+                            <span class="rating-text">3/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"The website has good information about major sports, but I was hoping to find more content about martial arts like judo and karate. The design is nice and modern. The search function works well. I would like to see more Asian sports coverage in the future. Overall, a solid sports information site with room for growth."</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        <span class="guestbook-tag"><i class="fas fa-user-ninja"></i> Favorite Sport: Judo</span>
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: Maybe</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Guestbook Statistics</h2>
+                <div class="card">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 30px; text-align: center;">
+                        <div>
+                            <div style="font-size: 3rem; font-weight: bold; color: var(--secondary);">1,247</div>
+                            <p>Total Entries</p>
+                        </div>
+                        <div>
+                            <div style="font-size: 3rem; font-weight: bold; color: var(--secondary);">4.3</div>
+                            <p>Average Rating (out of 5)</p>
+                        </div>
+                        <div>
+                            <div style="font-size: 3rem; font-weight: bold; color: var(--secondary);">92%</div>
+                            <p>Would Recommend</p>
+                        </div>
+                        <div>
+                            <div style="font-size: 3rem; font-weight: bold; color: var(--secondary);">48</div>
+                            <p>Countries Represented</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <h3>Top Visitor Countries</h3>
+                        <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
+                            <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                                <i class="fas fa-flag-usa"></i> United States (32%)
+                            </div>
+                            <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                                <i class="fas fa-flag-uk"></i> United Kingdom (18%)
+                            </div>
+                            <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                                <i class="fas fa-flag"></i> India (12%)
+                            </div>
+                            <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                                <i class="fas fa-flag"></i> Australia (8%)
+                            </div>
+                            <div style="background: rgba(0,100,0,0.2); padding: 10px 20px; border-radius: 20px;">
+                                <i class="fas fa-flag"></i> Canada (7%)
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <h3>Most Popular Sports Among Visitors</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; color: var(--secondary);"><i class="fas fa-futbol"></i></div>
+                                <p>Football (38%)</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; color: var(--secondary);"><i class="fas fa-baseball-ball"></i></div>
+                                <p>Cricket (22%)</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; color: var(--secondary);"><i class="fas fa-basketball"></i></div>
+                                <p>Basketball (15%)</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; color: var(--secondary);"><i class="fas fa-table-tennis-paddle-ball"></i></div>
+                                <p>Tennis (12%)</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; color: var(--secondary);"><i class="fas fa-person-running"></i></div>
+                                <p>Athletics (8%)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Guestbook specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set today's date as default
+            const today = new Date().toISOString().split('T')[0];
+            const visitDateInput = document.getElementById('visitDate');
+            if (visitDateInput) {
+                visitDateInput.value = today;
+                visitDateInput.max = today; // Can't select future dates
+            }
+            
+            // Handle guestbook form submission
+            const guestbookForm = document.getElementById('guestbookForm');
+            guestbookForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form values
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const country = document.getElementById('country').value;
+                const visitDate = document.getElementById('visitDate').value;
+                const age = document.getElementById('age').value;
+                const favoriteSport = document.getElementById('favoriteSport').value;
+                const address = document.getElementById('address').value;
+                const comments = document.getElementById('comments').value;
+                const recommend = document.querySelector('input[name="recommend"]:checked');
+                const rating = document.querySelector('input[name="rating"]:checked');
+                const howFound = document.getElementById('howFound').value;
+                const newsletter = document.getElementById('newsletter').checked;
+                const privacy = document.getElementById('privacy').checked;
+                
+                // Validate required fields
+                if (!name || !email || !country || !visitDate || !comments || !recommend || !rating || !privacy) {
+                    alert('Please fill in all required fields (marked with *).');
+                    return;
+                }
+                
+                // Format date for display
+                const visitDateFormatted = new Date(visitDate).toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric'
+                });
+                
+                // Get country name
+                const countryName = getCountryName(country);
+                
+                // Get rating stars
+                const ratingValue = parseInt(rating.value);
+                const stars = '★'.repeat(ratingValue) + '☆'.repeat(5 - ratingValue);
+                
+                // Get sport icon and name
+                const sportInfo = getSportInfo(favoriteSport);
+                
+                // Create new guestbook entry
+                const guestbookEntries = document.querySelector('.info-section:nth-child(2)');
+                const newEntry = document.createElement('div');
+                newEntry.className = 'card guestbook-entry';
+                newEntry.innerHTML = `
+                    <div class="guestbook-header">
+                        <div class="guestbook-user">
+                            <div class="guestbook-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3>${name}</h3>
+                                <p class="guestbook-meta">From ${countryName} • ${visitDateFormatted}</p>
+                            </div>
+                        </div>
+                        <div class="guestbook-rating">
+                            <div class="stars">
+                                ${stars}
+                            </div>
+                            <span class="rating-text">${ratingValue}/5</span>
+                        </div>
+                    </div>
+                    <div class="guestbook-content">
+                        <p>"${comments}"</p>
+                    </div>
+                    <div class="guestbook-footer">
+                        ${sportInfo ? `<span class="guestbook-tag"><i class="${sportInfo.icon}"></i> Favorite Sport: ${sportInfo.name}</span>` : ''}
+                        <span class="guestbook-tag"><i class="fas fa-thumbs-up"></i> Would Recommend: ${recommend.value.charAt(0).toUpperCase() + recommend.value.slice(1)}</span>
+                    </div>
+                `;
+                
+                // Insert new entry at the top of the guestbook entries
+                const firstEntry = document.querySelector('.guestbook-entry');
+                if (firstEntry) {
+                    guestbookEntries.insertBefore(newEntry, firstEntry);
+                }
+                
+                // Show success message
+                const successMessage = `
+                    Thank you for signing our guestbook, ${name}!\n\n
+                    Your feedback has been recorded and is now visible in the guestbook section.\n
+                    ${newsletter ? 'You have been subscribed to our monthly newsletter.' : ''}
+                `;
+                
+                alert(successMessage);
+                
+                // Reset form
+                guestbookForm.reset();
+                
+                // Reset date to today
+                if (visitDateInput) {
+                    visitDateInput.value = today;
+                }
+                
+                // Check newsletter by default
+                document.getElementById('newsletter').checked = true;
+                
+                // Scroll to new entry
+                newEntry.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // Add highlight animation
+                newEntry.style.animation = 'pulse 2s';
+                setTimeout(() => {
+                    newEntry.style.animation = '';
+                }, 2000);
+            });
+            
+            // Helper function to get country name
+            function getCountryName(code) {
+                const countries = {
+                    'PK': 'Pakistan',
+                    'US': 'United States',
+                    'UK': 'United Kingdom',
+                    'CA': 'Canada',
+                    'AU': 'Australia',
+                    'IN': 'India',
+                    'DE': 'Germany',
+                    'FR': 'France',
+                    'JP': 'Japan',
+                    'BR': 'Brazil',
+                    'OTHER': 'Other'
+                };
+                return countries[code] || 'Unknown';
+            }
+            
+            // Helper function to get sport info
+            function getSportInfo(sportId) {
+                const sports = {
+                    'football': { name: 'Football', icon: 'fas fa-futbol' },
+                    'cricket': { name: 'Cricket', icon: 'fas fa-baseball-ball' },
+                    'tennis': { name: 'Tennis', icon: 'fas fa-table-tennis-paddle-ball' },
+                    'basketball': { name: 'Basketball', icon: 'fas fa-basketball' },
+                    'golf': { name: 'Golf', icon: 'fas fa-golf-ball-tee' },
+                    'athletics': { name: 'Athletics', icon: 'fas fa-person-running' },
+                    'other': { name: 'Other', icon: 'fas fa-running' }
+                };
+                return sports[sportId] || null;
+            }
+            
+            // Add CSS for pulse animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes pulse {
+                    0% { box-shadow: 0 0 0 0 rgba(0, 100, 0, 0.7); }
+                    70% { box-shadow: 0 0 0 10px rgba(0, 100, 0, 0); }
+                    100% { box-shadow: 0 0 0 0 rgba(0, 100, 0, 0); }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>

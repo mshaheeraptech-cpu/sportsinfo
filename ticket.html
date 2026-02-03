@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tickets - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html" class="active">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));">
+        <div class="container">
+            <h1>Book Sports Tickets</h1>
+            <p>Secure your seats for the biggest sports events around the world</p>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Upcoming Major Events</h2>
+                
+                <div class="sports-grid">
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqm6umqlorRi8lCXXGkdVpxSsfyTAz8Kdyww&s" alt="Champions League Final">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>UEFA Champions League Final (Football)</h3>
+                            <p><strong>Date:</strong> June 10, 2026</p>
+                            <p><strong>Venue:</strong> Atatürk Olympic Stadium, Istanbul</p>
+                            <p><strong>Starting at:</strong> $199</p>
+                            <button class="btn" onclick="selectEvent('UEFA Champions League Final', '199')">Book Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk96vCTv65WwPGFToOlWK4MFuz569mWHi-4A&s" alt="Cricket World Cup">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>ICC Cricket World Cup Final (Cricket)</h3>
+                            <p><strong>Date:</strong> November 19, 2026</p>
+                            <p><strong>Venue:</strong> Narendra Modi Stadium, Ahmedabad</p>
+                            <p><strong>Starting at:</strong> $149</p>
+                            <button class="btn" onclick="selectEvent('ICC Cricket World Cup Final', '149')">Book Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Gf3WF0Z70VtTmFPjGTIVSEpdsYgm2Z8Viw&s" alt="Wimbledon Final">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>Wimbledon Men's Final (Tennis)</h3>
+                            <p><strong>Date:</strong> July 16, 2026</p>
+                            <p><strong>Venue:</strong> Centre Court, Wimbledon</p>
+                            <p><strong>Starting at:</strong> $299</p>
+                            <button class="btn" onclick="selectEvent('Wimbledon Men\'s Final', '299')">Book Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUsKxdjNtuaehR3_ra8gYXqlJkCDhNrQ10-g&s" alt="NBA Finals">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>NBA Finals Game 7 (Basketball)</h3>
+                            <p><strong>Date:</strong> June 18, 2026</p>
+                            <p><strong>Venue:</strong> TBD based on teams</p>
+                            <p><strong>Starting at:</strong> $399</p>
+                            <button class="btn" onclick="selectEvent('NBA Finals Game 7', '399')">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://static.vecteezy.com/system/resources/previews/024/231/573/non_2x/golf-club-concept-poster-card-invitation-vector.jpg" alt="PGA Championship">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>PGA Championship (Golf)</h3>
+                            <p><strong>Date:</strong> May 18, 2026</p>
+                            <p><strong>Venue:</strong> Valhalla Golf Club, Louisville, USA</p>
+                            <p><strong>Starting at:</strong> $99</p>
+                            <button class="btn" onclick="selectEvent('PGA Championship', '99')">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzR-q5hWRRzW9TkqQXr6VCx9VkCKQpRavKw&s" alt="World Judo Championship">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>World Judo Championships Finals Day (Judo)</h3>
+                            <p><strong>Date:</strong> October 12, 2026</p>
+                            <p><strong>Venue:</strong> Accor Arena, Paris, France</p>
+                            <p><strong>Starting at:</strong> $199</p>
+                            <button class="btn" onclick="selectEvent('World Judo Championships', '199')">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHGOaWoYKfNzyy-tFM3Q-9FvIk8cfsVpfXIg&s" alt="MotoGP Grand Prix">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>MotoGP Grand Prix of Italy (MotoGP)</h3>
+                            <p><strong>Date:</strong> June 8, 2026</p>
+                            <p><strong>Venue:</strong> Mugello Circuit, Florence, Italy</p>
+                            <p><strong>Starting at:</strong> $250</p>
+                            <button class="btn" onclick="selectEvent('MotoGP Grand Prix', '250')">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://assets.visme.co/templates/banners/thumbnails/i_Swimming-Poster_full.jpg" alt="FINA World Swimming Championship">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>FINA World Swimming Championship (Swimming)</h3>
+                            <p><strong>Date:</strong> July 29, 2026</p>
+                            <p><strong>Venue:</strong> Aspire Dome Aquatic Center, Doha, Qatar</p>
+                            <p><strong>Starting at:</strong> $59</p>
+                            <button class="btn" onclick="selectEvent('FINA World Swimming Championship', '59')">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card event-card">
+                        <div class="sport-card-img">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVLVMZGJR9sSBX7GcHk4WiQQvFKZs5o1ba3Q&s" alt="World Pool Championship">
+                        </div>
+                        <div class="sport-card-content">
+                            <h3>World Pool Championship Final (Billiards)</h3>
+                            <p><strong>Date:</strong> August 3, 2026</p>
+                            <p><strong>Venue:</strong> Mandalay Bay Events Center, Las Vegas, USA</p>
+                            <p><strong>Starting at:</strong> $269</p>
+                            <button class="btn" onclick="selectEvent('World Pool Championship', '269')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Ticket Booking Form</h2>
+                <div class="card">
+                    <div class="form-container">
+                        <form id="ticketForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ticketName">Full Name *</label>
+                                    <input type="text" id="ticketName" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="ticketEmail">Email Address *</label>
+                                    <input type="email" id="ticketEmail" class="form-control" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ticketPhone">Phone Number *</label>
+                                    <input type="tel" id="ticketPhone" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="ticketCountry">Country *</label>
+                                    <select id="ticketCountry" class="form-control" required>
+                                        <option value="">Select Country</option>
+                                        <option value="US">United States</option>
+                                        <option value="PK">Pakistan</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="AU">Australia</option>
+                                        <option value="IN">India</option>
+                                        <option value="DE">Germany</option>
+                                        <option value="FR">France</option>
+                                        <option value="JP">Japan</option>
+                                        <option value="BR">Brazil</option>
+                                        <option value="OTHER">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="sport">Sport *</label>
+                                    <select id="sport" class="form-control" required>
+                                        <option value="">Select Sport</option>
+                                        <option value="football">Football</option>
+                                        <option value="cricket">Cricket</option>
+                                        <option value="tennis">Tennis</option>
+                                        <option value="basketball">Basketball</option>
+                                        <option value="golf">Golf</option>
+                                        <option value="athletics">Athletics</option>
+                                        <option value="judo">Judo</option>
+                                        <option value="motorcycle">Motorcycle Racing</option>
+                                        <option value="volleyball">Volleyball</option>
+                                        <option value="chess">Chess</option>
+                                        <option value="billiards">Billiards</option>
+                                        <option value="badminton">Badminton</option>
+                                        <option value="swimming">Swimming</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="match">Match/Event *</label>
+                                    <select id="match" class="form-control" required>
+                                        <option value="">Select a Match/Event</option>
+                                        <!-- Options will be populated by JavaScript -->
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="matchDate">Event Date *</label>
+                                    <input type="date" id="matchDate" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="tickets">Number of Tickets *</label>
+                                    <select id="tickets" class="form-control" required>
+                                        <option value="">Select Quantity</option>
+                                        <option value="1">1 Ticket</option>
+                                        <option value="2">2 Tickets</option>
+                                        <option value="3">3 Tickets</option>
+                                        <option value="4">4 Tickets</option>
+                                        <option value="5">5 Tickets</option>
+                                        <option value="6">6 Tickets</option>
+                                        <option value="7">7 Tickets</option>
+                                        <option value="8">8 Tickets</option>
+                                        <option value="9">9 Tickets</option>
+                                        <option value="10">10 Tickets</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="seatType">Seat Type *</label>
+                                    <select id="seatType" class="form-control" required>
+                                        <option value="">Select Seat Type</option>
+                                        <option value="general">General Admission</option>
+                                        <option value="premium">Premium Seating</option>
+                                        <option value="vip">VIP Box</option>
+                                        <option value="corporate">Corporate Suite</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="paymentMethod">Payment Method *</label>
+                                    <select id="paymentMethod" class="form-control" required>
+                                        <option value="">Select Payment Method</option>
+                                        <option value="credit">Credit Card</option>
+                                        <option value="debit">Debit Card</option>
+                                        <option value="paypal">PayPal</option>
+                                        <option value="bank">Bank Transfer</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="specialRequests">Special Requests</label>
+                                <textarea id="specialRequests" class="form-control" rows="3" placeholder="Any special requirements or requests..."></textarea>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top: 30px;">
+                                <div class="card" style="background: rgba(0,100,0,0.1); padding: 20px;">
+                                    <h3>Booking Summary</h3>
+                                    <div id="bookingSummary">
+                                        <p>Select an event to see pricing details</p>
+                                    </div>
+                                    <p id="totalPrice" style="font-size: 1.5rem; font-weight: bold; margin-top: 15px; color: var(--accent);"></p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group" style="margin-top: 30px;">
+                                <input type="checkbox" id="terms" required>
+                                <label for="terms" style="display: inline; margin-left: 10px;">I agree to the <a href="#" style="color: var(--secondary);">Terms and Conditions</a> and understand that tickets are non-refundable *</label>
+                            </div>
+                            
+                            <div class="form-group" style="text-align: center; margin-top: 40px;">
+                                <button type="submit" class="btn" style="padding: 15px 50px; font-size: 1.2rem;">Book Tickets Now</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Booking Information</h2>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>How to Book</h3>
+                    <ol style="padding-left: 20px; margin-top: 15px;">
+                        <li>Select an event from the upcoming events or choose from the dropdown</li>
+                        <li>Fill in your personal details and contact information</li>
+                        <li>Select the number of tickets and seat type</li>
+                        <li>Review the booking summary and total price</li>
+                        <li>Accept the terms and conditions</li>
+                        <li>Submit your booking - you'll receive a confirmation email within 24 hours</li>
+                    </ol>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Ticket Delivery</h3>
+                    <p>Tickets are delivered electronically via email as e-tickets. You can print these at home or show them on your mobile device at the venue. For premium and VIP tickets, physical tickets may be shipped to your address (additional shipping fees may apply).</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Cancellation Policy</h3>
+                    <p>All ticket sales are final. Refunds are only available if an event is cancelled and not rescheduled. In case of event postponement, tickets will be valid for the new date. If you cannot attend the rescheduled event, you may request a refund within 14 days of the postponement announcement.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Need Help?</h3>
+                    <p>If you have any questions about ticket booking, please contact our customer support team at <strong>tickets@sportsinfo.com</strong> or call <strong>+1 (555) 123-4567</strong>. Our support team is available Monday to Friday, 9 AM to 6 PM EST.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Ticket booking specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Populate sport select
+            const sportSelect = document.getElementById('sport');
+            const matchSelect = document.getElementById('match');
+            const ticketsSelect = document.getElementById('tickets');
+            const seatTypeSelect = document.getElementById('seatType');
+            
+            // Event data for different sports
+            const eventData = {
+                football: [
+                    { name: "UEFA Champions League Final", basePrice: 199 },
+                    { name: "FIFA World Cup Final", basePrice: 299 },
+                    { name: "Premier League Match", basePrice: 89 },
+                    { name: "La Liga El Clásico", basePrice: 159 },
+                    { name: "FA Cup Final", basePrice: 129 }
+                ],
+                cricket: [
+                    { name: "ICC Cricket World Cup Final", basePrice: 149 },
+                    { name: "Ashes Test Match", basePrice: 79 },
+                    { name: "T20 World Cup Final", basePrice: 119 },
+                    { name: "IPL Final", basePrice: 99 },
+                    { name: "ODI Series Decider", basePrice: 59 }
+                ],
+                tennis: [
+                    { name: "Wimbledon Men's Final", basePrice: 299 },
+                    { name: "US Open Final", basePrice: 229 },
+                    { name: "French Open Final", basePrice: 189 },
+                    { name: "Australian Open Final", basePrice: 199 },
+                    { name: "ATP Finals", basePrice: 159 }
+                ],
+                basketball: [
+                    { name: "NBA Finals Game 7", basePrice: 399 },
+                    { name: "NBA All-Star Game", basePrice: 299 },
+                    { name: "NCAA Final Four", basePrice: 199 },
+                    { name: "EuroLeague Final", basePrice: 149 },
+                    { name: "WNBA Finals", basePrice: 89 }
+                ],
+                golf: [
+                    { name: "The Masters Final Round", basePrice: 349 },
+                    { name: "US Open Final Round", basePrice: 299 },
+                    { name: "The Open Championship", basePrice: 279 },
+                    { name: "PGA Championship", basePrice: 259 },
+                    { name: "Ryder Cup", basePrice: 199 }
+                ],
+                athletics: [
+                    { name: "World Athletics Championships", basePrice: 89 },
+                    { name: "Olympic Athletics Finals", basePrice: 199 },
+                    { name: "Diamond League Final", basePrice: 79 },
+                    { name: "Boston Marathon", basePrice: 59 },
+                    { name: "National Championships", basePrice: 49 }
+                ],
+                judo: [
+                    { name: "World Judo Championships", basePrice: 69 },
+                    { name: "Olympic Judo Finals", basePrice: 99 },
+                    { name: "Grand Slam Tokyo", basePrice: 59 },
+                    { name: "European Championships", basePrice: 49 },
+                    { name: "National Championships", basePrice: 39 }
+                ],
+                motorcycle: [
+                    { name: "MotoGP Grand Prix", basePrice: 129 },
+                    { name: "World Superbike Championship", basePrice: 89 },
+                    { name: "Isle of Man TT", basePrice: 79 },
+                    { name: "Dakar Rally", basePrice: 199 },
+                    { name: "AMA Supercross", basePrice: 69 }
+                ],
+                volleyball: [
+                    { name: "FIVB World Championship Final", basePrice: 89 },
+                    { name: "Olympic Volleyball Final", basePrice: 129 },
+                    { name: "CEV Champions League", basePrice: 69 },
+                    { name: "AVP Pro Beach Volleyball", basePrice: 59 },
+                    { name: "NCAA Volleyball Championship", basePrice: 49 }
+                ],
+                chess: [
+                    { name: "World Chess Championship", basePrice: 149 },
+                    { name: "Chess Olympiad", basePrice: 79 },
+                    { name: "Grand Chess Tour", basePrice: 99 },
+                    { name: "National Championships", basePrice: 49 },
+                    { name: "Rapid & Blitz Championship", basePrice: 69 }
+                ],
+                billiards: [
+                    { name: "World Pool Championship", basePrice: 89 },
+                    { name: "World Snooker Championship", basePrice: 129 },
+                    { name: "US Open 9-Ball", basePrice: 79 },
+                    { name: "Mosconi Cup", basePrice: 99 },
+                    { name: "World Cup of Pool", basePrice: 69 }
+                ],
+                badminton: [
+                    { name: "BWF World Championships", basePrice: 79 },
+                    { name: "All England Open", basePrice: 89 },
+                    { name: "Thomas & Uber Cup", basePrice: 69 },
+                    { name: "Sudirman Cup", basePrice: 59 },
+                    { name: "Asian Games Badminton", basePrice: 49 }
+                ],
+                swimming: [
+                    { name: "World Aquatics Championships", basePrice: 89 },
+                    { name: "Olympic Swimming Finals", basePrice: 199 },
+                    { name: "FINA World Cup", basePrice: 59 },
+                    { name: "National Championships", basePrice: 49 },
+                    { name: "Pan Pacific Championships", basePrice: 69 }
+                ]
+            };
+            
+            // Seat type multipliers
+            const seatMultipliers = {
+                general: 1.0,
+                premium: 1.5,
+                vip: 2.5,
+                corporate: 3.0
+            };
+            
+            // Update matches when sport changes
+            sportSelect.addEventListener('change', function() {
+                matchSelect.innerHTML = '<option value="">Select a Match/Event</option>';
+                
+                const sportId = this.value;
+                if (sportId && eventData[sportId]) {
+                    eventData[sportId].forEach(event => {
+                        const option = document.createElement('option');
+                        option.value = event.name;
+                        option.textContent = event.name;
+                        option.dataset.price = event.basePrice;
+                        matchSelect.appendChild(option);
+                    });
+                }
+                
+                updateBookingSummary();
+            });
+            
+            // Update when any booking detail changes
+            matchSelect.addEventListener('change', updateBookingSummary);
+            ticketsSelect.addEventListener('change', updateBookingSummary);
+            seatTypeSelect.addEventListener('change', updateBookingSummary);
+            
+            // Function to update booking summary
+            function updateBookingSummary() {
+                const summaryDiv = document.getElementById('bookingSummary');
+                const totalPriceDiv = document.getElementById('totalPrice');
+                
+                const selectedMatch = matchSelect.value;
+                const ticketCount = parseInt(ticketsSelect.value) || 0;
+                const seatType = seatTypeSelect.value;
+                
+                if (!selectedMatch || ticketCount === 0 || !seatType) {
+                    summaryDiv.innerHTML = '<p>Select an event to see pricing details</p>';
+                    totalPriceDiv.textContent = '';
+                    return;
+                }
+                
+                // Get base price from selected option
+                const selectedOption = matchSelect.options[matchSelect.selectedIndex];
+                const basePrice = parseFloat(selectedOption.dataset.price) || 0;
+                
+                // Calculate final price
+                const seatMultiplier = seatMultipliers[seatType] || 1.0;
+                const pricePerTicket = basePrice * seatMultiplier;
+                const totalPrice = pricePerTicket * ticketCount;
+                
+                // Update summary
+                summaryDiv.innerHTML = `
+                    <p><strong>Event:</strong> ${selectedMatch}</p>
+                    <p><strong>Tickets:</strong> ${ticketCount}</p>
+                    <p><strong>Seat Type:</strong> ${seatType.charAt(0).toUpperCase() + seatType.slice(1)}</p>
+                    <p><strong>Price per Ticket:</strong> $${pricePerTicket.toFixed(2)}</p>
+                `;
+                
+                totalPriceDiv.textContent = `Total: $${totalPrice.toFixed(2)}`;
+            }
+            
+            // Handle quick booking from event cards
+            window.selectEvent = function(eventName, basePrice) {
+                // Find the sport for this event
+                let sportForEvent = '';
+                for (const sport in eventData) {
+                    if (eventData[sport].some(e => e.name === eventName)) {
+                        sportForEvent = sport;
+                        break;
+                    }
+                }
+                
+                if (sportForEvent) {
+                    // Set the sport
+                    sportSelect.value = sportForEvent;
+                    
+                    // Trigger change to populate matches
+                    const event = new Event('change');
+                    sportSelect.dispatchEvent(event);
+                    
+                    // Set the match after a short delay to ensure options are populated
+                    setTimeout(() => {
+                        matchSelect.value = eventName;
+                        
+                        // Update booking summary
+                        updateBookingSummary();
+                        
+                        // Scroll to form
+                        document.getElementById('ticketForm').scrollIntoView({ behavior: 'smooth' });
+                    }, 100);
+                }
+            };
+            
+            // Handle form submission
+            const ticketForm = document.getElementById('ticketForm');
+            ticketForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form values
+                const name = document.getElementById('ticketName').value;
+                const email = document.getElementById('ticketEmail').value;
+                const phone = document.getElementById('ticketPhone').value;
+                const country = document.getElementById('ticketCountry').value;
+                const sport = document.getElementById('sport').value;
+                const match = document.getElementById('match').value;
+                const date = document.getElementById('matchDate').value;
+                const tickets = document.getElementById('tickets').value;
+                const seatType = document.getElementById('seatType').value;
+                const paymentMethod = document.getElementById('paymentMethod').value;
+                const specialRequests = document.getElementById('specialRequests').value;
+                
+                // Validate
+                if (!name || !email || !phone || !country || !sport || !match || !date || !tickets || !seatType || !paymentMethod) {
+                    alert('Please fill in all required fields.');
+                    return;
+                }
+                
+                // Calculate final price for confirmation
+                const selectedOption = matchSelect.options[matchSelect.selectedIndex];
+                const basePrice = parseFloat(selectedOption.dataset.price) || 0;
+                const seatMultiplier = seatMultipliers[seatType] || 1.0;
+                const pricePerTicket = basePrice * seatMultiplier;
+                const totalPrice = pricePerTicket * parseInt(tickets);
+                
+                // Show confirmation
+                const confirmationMessage = `
+                    Ticket Booking Confirmed!\n\n
+                    Name: ${name}\n
+                    Event: ${match}\n
+                    Date: ${date}\n
+                    Tickets: ${tickets}\n
+                    Seat Type: ${seatType}\n
+                    Total Price: $${totalPrice.toFixed(2)}\n\n
+                    A confirmation email has been sent to ${email}\n
+                    Your e-tickets will be delivered within 24 hours.
+                `;
+                
+                alert(confirmationMessage);
+                
+                // In a real application, this would be sent to a server
+                // For now, we'll just show a success message and reset the form
+                ticketForm.reset();
+                
+                // Reset summary
+                document.getElementById('bookingSummary').innerHTML = '<p>Select an event to see pricing details</p>';
+                document.getElementById('totalPrice').textContent = '';
+                
+                // Set minimum date to today
+                const today = new Date().toISOString().split('T')[0];
+                document.getElementById('matchDate').min = today;
+            });
+            
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('matchDate').min = today;
+            
+            // Set default date to 30 days from now
+            const futureDate = new Date();
+            futureDate.setDate(futureDate.getDate() + 30);
+            const futureDateStr = futureDate.toISOString().split('T')[0];
+            document.getElementById('matchDate').value = futureDateStr;
+        });
+    </script>
+</body>
+</html>

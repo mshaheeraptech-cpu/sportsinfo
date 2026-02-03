@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swimming - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1530549387789-4c1017266635?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');">
+        <div class="container">
+            <h1>Swimming</h1>
+            <p>An individual or team racing sport that requires the use of one's entire body to move through water</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Swimming HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1538</div>
+                        <h3 class="timeline-title">First Swimming Book Published</h3>
+                        <p class="timeline-description">
+                            Nikolaus Wynmann wrote Colymbetes, the first known book on swimming techniques.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1837</div>
+                        <h3 class="timeline-title">First Indoor Swimming Pools</h3>
+                        <p class="timeline-description">
+                            The first indoor swimming pools were opened in London, promoting organized training and events.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1896</div>
+                        <h3 class="timeline-title">Swimming at the First Modern Olympics</h3>
+                        <p class="timeline-description">
+                            Swimming was included in the inaugural modern Olympic Games in Athens.
+                        </p>
+                </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1912</div>
+                        <h3 class="timeline-title">Women’s Swimming at the Olympics</h3>
+                        <p class="timeline-description">
+                            Women’s swimming events were introduced at the Stockholm Olympics.
+                        </p>
+                </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1956</div>
+                        <h3 class="timeline-title">Butterfly Recognized Officially</h3>
+                        <p class="timeline-description">
+                            Butterfly was officially recognized as a distinct stroke in international competitions.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1988</div>
+                        <h3 class="timeline-title">Electronic Timing Introduced</h3>
+                        <p class="timeline-description">
+                            Fully automatic electronic timing improved accuracy in competitive swimming.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012</div>
+                        <h3 class="timeline-title">Michael Phelps’ Olympic Legacy</h3>
+                        <p class="timeline-description">
+                            Michael Phelps became the most decorated Olympian in history, elevating swimming’s global profile
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Modern Competitive Swimming</h3>
+                        <p class="timeline-description">
+                            Swimming continues to evolve through sports science, analytics, and global professional leagues.
+                        </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <!-- Basic Information -->
+            <div class="info-section">
+                <h2>Swimming Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Competitors:</strong> Individual or team (relays)</p>
+                            <p><strong>Team Game:</strong> Can be individual or team</p>
+                            <p><strong>Pool Length:</strong> 25m (short course) or 50m (long course)</p>
+                            <p><strong>Stroke Types:</strong> Freestyle, Backstroke, Breaststroke, Butterfly</p>
+                            <p><strong>Equipment:</strong> Swimsuit, goggles, swim cap</p>
+                            <p><strong>First Modern Olympics:</strong> 1896 (men), 1912 (women)</p>
+                            <p><strong>Governing Body:</strong> FINA (World Aquatics)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://images.unsplash.com/photo-1560090995-01632a28895b?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Swimming Competition" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Strategy -->
+            <div class="info-section">
+                <h2>Swimming Techniques & Strategy</h2>
+                <div class="card">
+                    <p>Swimming strategy involves stroke technique, pacing, turn efficiency, and race tactics to maximize speed while minimizing energy expenditure.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Elements:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Stroke Efficiency:</strong> Maximizing propulsion while minimizing drag and energy use</li>
+                        <li><strong>Pacing Strategy:</strong> Determining optimal speed distribution throughout race</li>
+                        <li><strong>Turn Technique:</strong> Executing fast, efficient turns at pool walls</li>
+                        <li><strong>Start Technique:</strong> Powerful dive or backstroke start for initial advantage</li>
+                        <li><strong>Underwater Dolphin Kicking:</strong> Using underwater phase after starts and turns effectively</li>
+                        <li><strong>Breathing Pattern:</strong> Optimizing breathing frequency and timing</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Competitive Strokes:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Freestyle (Front Crawl)</h4>
+                            <p>Fastest stroke, alternating arm pulls with flutter kick</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Backstroke</h4>
+                            <p>Swimming on back with alternating arm movements</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Breaststroke</h4>
+                            <p>Symmetrical arm and leg movements, oldest stroke</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Butterfly</h4>
+                            <p>Most physically demanding, simultaneous arm recovery</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Rules -->
+            <div class="info-section">
+                <h2>Rules of Competitive Swimming</h2>
+                <div class="card">
+                    <h3>Basic Competition Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Swimmers must stay in their assigned lane throughout race</li>
+                        <li>Each stroke has specific technical requirements for legal execution</li>
+                        <li>False starts result in disqualification (one false start rule)</li>
+                        <li>In individual medley, strokes must be swum in order: butterfly, backstroke, breaststroke, freestyle</li>
+                        <li>In medley relays, order is: backstroke, breaststroke, butterfly, freestyle</li>
+                        <li>Swimmers must touch the wall at each turn and finish</li>
+                        <li>Underwater dolphin kicking limited to 15 meters after starts and turns</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Stroke-Specific Rules:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Freestyle</h4>
+                            <p>Any stroke allowed, but front crawl is standard. Some part of body must break surface throughout race.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Backstroke</h4>
+                            <p>Must remain on back except during turns. Shoulders must be at or past vertical toward back.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Breaststroke</h4>
+                            <p>Most regulated stroke. Two-hand simultaneous touch at turns and finish. Head must break surface each stroke.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Butterfly</h4>
+                            <p>Both arms must move simultaneously. Two-hand simultaneous touch required. Dolphin kick mandatory.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- History -->
+            <div class="info-section">
+                <h2>History & Evolution of Swimming</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Swimming has been practiced since prehistoric times, with evidence dating back to Stone Age paintings. Competitive swimming emerged in the early 19th century in Britain. The first indoor swimming pool was built in England in 1862. Swimming has been part of the modern Olympic Games since their inception in 1896.</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Prehistoric:</strong> Cave paintings show swimming figures from 10,000 years ago</li>
+                        <li><strong>1538:</strong> First swimming manual published by Nikolaus Wynmann</li>
+                        <li><strong>1837:</strong> First swimming organization formed in London</li>
+                        <li><strong>1896:</strong> Swimming included in first modern Olympics (men only)</li>
+                        <li><strong>1908:</strong> Fédération Internationale de Natation (FINA) founded</li>
+                        <li><strong>1912:</strong> Women's swimming added to Olympics</li>
+                        <li><strong>1956:</strong> Introduction of flip turn revolutionized swimming</li>
+                        <li><strong>1972:</strong> Mark Spitz wins 7 gold medals at Munich Olympics</li>
+                        <li><strong>2008:</strong> Michael Phelps breaks record with 8 gold medals</li>
+                        <li><strong>2009:</strong> High-tech swimsuits banned after controversy</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Evolution of Technique:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Early 20th Century</h4>
+                            <p>Trudgen stroke (early front crawl) dominated freestyle. Breaststroke was only regulated stroke.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Mid-Century Innovations</h4>
+                            <p>Australian crawl developed. Flip turn invented. Dolphin kick discovered in butterfly.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Modern Era</h4>
+                            <p>Wave-breaststroke, underwater dolphin kicking, and high-elbow recovery techniques.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- World Championships & Tournaments -->
+            <div class="info-section">
+                <h2>World Championships & Major Competitions</h2>
+                <div class="card">
+                    <h3>World Aquatics Championships</h3>
+                    <p>The World Aquatics Championships (formerly FINA World Championships) is the premier international competition for swimming, held every two years. It features pool swimming, open water swimming, diving, water polo, synchronized swimming, and high diving.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major International Competitions:</h3>
+                    <table>
+                        <tr>
+                            <th>Competition</th>
+                            <th>Frequency</th>
+                            <th>First Edition</th>
+                            <th>Most Gold Medals (Men)</th>
+                            <th>Most Gold Medals (Women)</th>
+                        </tr>
+                        <tr>
+                            <td>Olympic Games</td>
+                            <td>Every 4 years</td>
+                            <td>1896</td>
+                            <td>Michael Phelps (23)</td>
+                            <td>Jenny Thompson (8)</td>
+                        </tr>
+                        <tr>
+                            <td>World Aquatics Championships</td>
+                            <td>Every 2 years</td>
+                            <td>1973</td>
+                            <td>Michael Phelps (26)</td>
+                            <td>Katie Ledecky (15)</td>
+                        </tr>
+                        <tr>
+                            <td>European Aquatics Championships</td>
+                            <td>Every 2 years</td>
+                            <td>1926</td>
+                            <td>László Cseh (10)</td>
+                            <td>Franziska van Almsick (10)</td>
+                        </tr>
+                        <tr>
+                            <td>Pan Pacific Championships</td>
+                            <td>Every 4 years</td>
+                            <td>1985</td>
+                            <td>Michael Phelps (16)</td>
+                            <td>Katie Ledecky (10)</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Famous Swimming Events:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>100m Freestyle</h4>
+                            <p>"Blue ribbon" event, often determining "world's fastest swimmer"</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>200m Butterfly</h4>
+                            <p>One of most demanding events, tests endurance and technique</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>1500m/800m Freestyle</h4>
+                            <p>Long-distance events testing endurance and pacing</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>4×100m Medley Relay</h4>
+                            <p>Team event featuring all four competitive strokes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics & Records -->
+            <div class="info-section">
+                <h2>Statistics & World Records</h2>
+                <div class="card">
+                    <h3>Current World Records (Long Course - 50m Pool):</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Men's Records</h4>
+                            <p><strong>50m Freestyle:</strong> César Cielo (BRA) - 20.91 (2009)</p>
+                            <p><strong>100m Freestyle:</strong> David Popovici (ROU) - 46.86 (2022)</p>
+                            <p><strong>200m Freestyle:</strong> Paul Biedermann (GER) - 1:42.00 (2009)</p>
+                            <p><strong>400m Freestyle:</strong> Paul Biedermann (GER) - 3:40.07 (2009)</p>
+                            <p><strong>1500m Freestyle:</strong> Sun Yang (CHN) - 14:31.02 (2012)</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Women's Records</h4>
+                            <p><strong>50m Freestyle:</strong> Sarah Sjöström (SWE) - 23.67 (2017)</p>
+                            <p><strong>100m Freestyle:</strong> Sarah Sjöström (SWE) - 51.71 (2017)</p>
+                            <p><strong>200m Freestyle:</strong> Federica Pellegrini (ITA) - 1:52.98 (2009)</p>
+                            <p><strong>400m Freestyle:</strong> Katie Ledecky (USA) - 3:56.46 (2016)</p>
+                            <p><strong>800m Freestyle:</strong> Katie Ledecky (USA) - 8:04.79 (2016)</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Notable Swimming Records:</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Record</th>
+                            <th>Holder</th>
+                            <th>Achievement</th>
+                            <th>Year</th>
+                        </tr>
+                        <tr>
+                            <td>Most Olympic Gold Medals</td>
+                            <td>Michael Phelps</td>
+                            <td>23 gold medals</td>
+                            <td>2004-2016</td>
+                        </tr>
+                        <tr>
+                            <td>Most World Championship Gold</td>
+                            <td>Michael Phelps</td>
+                            <td>26 gold medals</td>
+                            <td>2001-2011</td>
+                        </tr>
+                        <tr>
+                            <td>Most World Records</td>
+                            <td>Michael Phelps</td>
+                            <td>39 world records</td>
+                            <td>2001-2009</td>
+                        </tr>
+                        <tr>
+                            <td>Oldest Olympic Swimming Champion</td>
+                            <td>Dara Torres</td>
+                            <td>41 years old</td>
+                            <td>2008</td>
+                        </tr>
+                        <tr>
+                            <td>Youngest Olympic Swimming Champion</td>
+                            <td>Kusuo Kitamura</td>
+                            <td>14 years old</td>
+                            <td>1932</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Famous Swimmers -->
+            <div class="info-section" id="players">
+                <h2>Famous Tennis Players</h2>
+                <p>Click on any player to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid"></div>
+            </div>
+            
+            <!-- Countries -->
+            <div class="info-section">
+                <h2>Countries Dominating Competitive Swimming</h2>
+                <div class="card">
+                    <p>While swimming is practiced worldwide, certain nations have consistently dominated international competitions due to strong development programs, coaching, and cultural emphasis on the sport.</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #3C3B6E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Most Olympic swimming medals (553+)</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #012169; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #C8102E;">AUS</span>
+                            </div>
+                            <p><strong>Australia</strong><br>Second most Olympic swimming medals</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #DE2910; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FFDE00;">CHN</span>
+                            </div>
+                            <p><strong>China</strong><br>Dominant in women's events, breaststroke specialists</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0038A8; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #F1BF00;">ESP</span>
+                            </div>
+                            <p><strong>Spain</strong><br>Strong in open water and middle-distance events</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #CE1126; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FFFFFF;">HUN</span>
+                            </div>
+                            <p><strong>Hungary</strong><br>Historically strong, particularly in men's events</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Swimming Powerhouses by Discipline:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Sprint Freestyle</h4>
+                            <p>USA, Australia, Brazil, France</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Distance Freestyle</h4>
+                            <p>USA, Australia, Italy, China</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Breaststroke</h4>
+                            <p>Japan, Great Britain, USA, China</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Butterfly</h4>
+                            <p>USA, Hungary, Sweden, South Africa</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other notable swimming nations: Great Britain, Russia, Germany, Japan, South Africa, Canada, Italy, Netherlands, Sweden, and Brazil.</p>
+                </div>
+            </div>
+            
+            <!-- Training & Development -->
+            <div class="info-section">
+                <h2>Training & Development in Swimming</h2>
+                <div class="card">
+                    <h3>Training Components:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 5px;">
+                            <h4>Pool Training</h4>
+                            <p>Technique work, endurance sets, speed work, race pace training, and drill sets focusing on stroke efficiency and economy.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 5px;">
+                            <h4>Dryland Training</h4>
+                            <p>Strength training, flexibility exercises, core work, and injury prevention exercises performed out of the water.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 5px;">
+                            <h4>Recovery & Nutrition</h4>
+                            <p>Proper hydration, nutrition planning, sleep optimization, massage, and active recovery protocols essential for elite performance.</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Swimming Development Pathways:</h3>
+                    <div style="display: flex; flex-direction: column; gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.05); padding: 15px; border-radius: 5px; border-left: 4px solid var(--secondary);">
+                            <h4>Learn-to-Swim Programs</h4>
+                            <p>Typically begins age 4-6, focusing on water safety, basic stroke development, and comfort in water.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.05); padding: 15px; border-radius: 5px; border-left: 4px solid var(--secondary);">
+                            <h4>Age Group Swimming</h4>
+                            <p>Ages 8-12, introduction to competitive swimming, technique refinement, and participation in local meets.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.05); padding: 15px; border-radius: 5px; border-left: 4px solid var(--secondary);">
+                            <h4>Senior Development</h4>
+                            <p>Teenage years, increased training volume, specialization in strokes/events, national-level competition.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.05); padding: 15px; border-radius: 5px; border-left: 4px solid var(--secondary);">
+                            <h4>Elite/International Level</h4>
+                            <p>Full-time training, international competition, world-class coaching, and sports science support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>

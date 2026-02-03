@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo</h1>
+            </a>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown">
+                            <!-- Sports will be populated by JavaScript -->
+                        </div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Hero -->
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));">
+        <div class="container">
+            <h1>About SportsInfo</h1>
+            <p>Your trusted source for comprehensive sports information since 2010</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Our Mission</h2>
+                <p>At SportsInfo.com, our mission is to provide comprehensive, accurate, and engaging information about all sports to enthusiasts around the world. We believe that sports have the power to unite people, inspire greatness, and create lasting memories.</p>
+                <p>We strive to be the most trusted source of sports information, offering detailed insights into rules, strategies, history, players, and tournaments across a wide range of sports.</p>
+            </div>
+            
+            <div class="info-section">
+                <h2>Our Story</h2>
+                <p>Founded in 2010 by a group of sports enthusiasts and technology experts, SportsInfo.com started as a small blog sharing insights about popular sports. Over the years, we've grown into a comprehensive sports information platform covering over 50 different sports from around the world.</p>
+                <p>Our journey began when our founders realized there was no single platform that provided detailed, reliable information about both mainstream and niche sports. What started as a passion project has now become a trusted resource for millions of sports fans worldwide.</p>
+            </div>
+            
+            <div class="info-section">
+                <h2>Our Team</h2>
+                <p>Our team consists of sports journalists, former athletes, statisticians, and technology experts who are passionate about sports. Each member brings unique expertise to ensure the information we provide is accurate, up-to-date, and engaging.</p>
+                
+                <div class="players-grid" style="margin-top: 30px;">
+                    <div class="card player-card">
+                        <div class="player-img">
+                            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Michael Chen">
+                        </div>
+                        <h3>Michael Chen</h3>
+                        <p>Founder & CEO</p>
+                        <p><em>Former professional basketball player</em></p>
+                    </div>
+                    
+                    <div class="card player-card">
+                        <div class="player-img">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1061&q=80" alt="Sarah Johnson">
+                        </div>
+                        <h3>Sarah Johnson</h3>
+                        <p>Chief Content Officer</p>
+                        <p><em>Award-winning sports journalist</em></p>
+                    </div>
+                    
+                    <div class="card player-card">
+                        <div class="player-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="David Rodriguez">
+                        </div>
+                        <h3>David Rodriguez</h3>
+                        <p>Head of Technology</p>
+                        <p><em>Sports data analytics expert</em></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Our Values</h2>
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Accuracy</h3>
+                    <p>We verify all information from multiple reliable sources before publishing. Our fact-checking team ensures that every statistic, record, and piece of information is accurate and up-to-date.</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Comprehensiveness</h3>
+                    <p>We believe in providing complete information about each sport - from basic rules to advanced strategies, from historical facts to current statistics.</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Accessibility</h3>
+                    <p>Our content is designed to be accessible to everyone, from casual fans to serious enthusiasts. We present information in a clear, engaging manner that's easy to understand.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Passion</h3>
+                    <p>We're not just creating content - we're sharing our passion for sports. Our team lives and breathes sports, and that enthusiasm shines through in everything we create.</p>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Achievements & Recognition</h2>
+                <table>
+                    <tr>
+                        <th>Year</th>
+                        <th>Achievement</th>
+                    </tr>
+                    <tr>
+                        <td>2015</td>
+                        <td>Winner of "Best Sports Information Website" - Digital Sports Awards</td>
+                    </tr>
+                    <tr>
+                        <td>2018</td>
+                        <td>Reached 1 million monthly active users</td>
+                    </tr>
+                    <tr>
+                        <td>2020</td>
+                        <td>Launched mobile app with 500,000+ downloads</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>Recognized by Sports Illustrated as "Most Comprehensive Sports Resource"</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>Expanded coverage to include 50+ sports</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

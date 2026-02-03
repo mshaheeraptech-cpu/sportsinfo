@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown">
+                            <!-- Sports will be populated by JavaScript -->
+                        </div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with us for inquiries, feedback, or partnerships</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Get In Touch</h2>
+                <p>We'd love to hear from you! Whether you have a question about our content, want to report an issue, or are interested in partnering with us, please don't hesitate to reach out.</p>
+                
+                <div class="form-container">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" class="form-control" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text" id="contactSubject" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" class="form-control" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Contact Information</h2>
+                <div class="card" style="margin-bottom: 30px;">
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Address :</strong> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> <strong>Phone :</strong> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email :</strong> <a href="mailto:Sportsinfo@gmail.com"> Sportsinfo@gmail.com</a></p>
+                        <p><i class="fas fa-clock"></i> <strong>Business Hours :</strong> Mon-Fri: 9:00 AM - 6:00 PM EST</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Department Contacts</h3>
+                    <table>
+                        <tr>
+                            <th>Department</th>
+                            <th>Contact</th>
+                            <th>Email</th>
+                        </tr>
+                        <tr>
+                            <td>Editorial & Content</td>
+                            <td>Sarah Johnson</td>
+                            <td>editorial@sportsinfo.com</td>
+                        </tr>
+                        <tr>
+                            <td>Advertising & Partnerships</td>
+                            <td>Robert Williams</td>
+                            <td>partnerships@sportsinfo.com</td>
+                        </tr>
+                        <tr>
+                            <td>Technical Support</td>
+                            <td>David Rodriguez</td>
+                            <td>support@sportsinfo.com</td>
+                        </tr>
+                        <tr>
+                            <td>Media Inquiries</td>
+                            <td>Jennifer Lee</td>
+                            <td>media@sportsinfo.com</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>How can I contribute content to SportsInfo.com?</h3>
+                    <p>We welcome contributions from sports experts and enthusiasts. Please send your writing samples and credentials to editorial@sportsinfo.com. Our editorial team will review your submission and get back to you.</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>How do I report an error in your content?</h3>
+                    <p>We strive for accuracy in all our content. If you find an error, please email us at corrections@sportsinfo.com with the specific details (URL, incorrect information, and correct information). We appreciate your help in maintaining the quality of our content.</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>Can I use content from SportsInfo.com on my website?</h3>
+                    <p>All content on SportsInfo.com is copyrighted. For permission to reproduce or republish our content, please contact us at permissions@sportsinfo.com with details about how you intend to use the content.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>How can I advertise on SportsInfo.com?</h3>
+                    <p>For advertising opportunities, please contact our partnerships team at advertising@sportsinfo.com. We offer various advertising options including display ads, sponsored content, and newsletter sponsorships.</p>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Visit Our Office</h2>
+                <div class="card">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.4519816963943!2d67.087296974138!3d24.77997214847585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33ca8f9ec8e21%3A0x2da7e70f1ba8e690!2sDHA%20Sports%20Club%20(Moin%20Khan%20Academy)!5e0!3m2!1sen!2s!4v1769705991409!5m2!1sen!2s" width="1200" height="450" style="border: 0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <p>Our headquarters is located in the heart of Athletic City, easily accessible by public transportation. While we primarily operate online, we welcome scheduled visits from partners and media. Please contact us in advance to schedule an appointment.</p>
+                    <p><strong>Parking:</strong> Limited visitor parking is available in the building garage.</p>
+                    <p><strong>Public Transit:</strong> Take the Blue Line to Athletic Station, then walk 2 blocks north.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Contact form handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form values
+                    const name = document.getElementById('contactName').value;
+                    const email = document.getElementById('contactEmail').value;
+                    const subject = document.getElementById('contactSubject').value;
+                    const message = document.getElementById('contactMessage').value;
+                    
+                    // Validate
+                    if (!name || !email || !subject || !message) {
+                        alert('Please fill in all required fields.');
+                        return;
+                    }
+                    
+                    // In a real implementation, this would be sent to a server
+                    // For now, we'll just show a success message
+                    alert(`Thank you for contacting us, ${name}!\n\nWe have received your message and will get back to you within 24-48 hours.`);
+                    contactForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

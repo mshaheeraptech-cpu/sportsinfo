@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1190&q=80');">
+        <div class="container">
+            <h1>Basketball</h1>
+            <p>A team sport where two teams of five players compete to score points by shooting a ball through a hoop</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Basketball HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1891</div>
+                        <h3 class="timeline-title">Basketball Invented</h3>
+                        <p class="timeline-description">
+                            Dr. James Naismith invented basketball in Springfield, Massachusetts, as an indoor winter sport using a soccer ball and peach baskets.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1893</div>
+                        <h3 class="timeline-title">Women’s Basketball Introduced</h3>
+                        <p class="timeline-description">
+                            Basketball was introduced for women, quickly gaining popularity in schools and colleges.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1936</div>
+                        <h3 class="timeline-title">Basketball at the Olympics</h3>
+                        <p class="timeline-description">
+                            Basketball was included as an official Olympic sport at the Berlin Games, expanding its global reach.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1950</div>
+                        <h3 class="timeline-title">First Basketball World Cup</h3>
+                        <p class="timeline-description">
+                            The first FIBA Men’s Basketball World Cup was held, promoting international competition.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1996</div>
+                        <h3 class="timeline-title">WNBA Founded</h3>
+                        <p class="timeline-description">
+                            The Women’s National Basketball Association (WNBA) was launched, providing a professional platform for women players.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <h3 class="timeline-title">Global Expansion of Basketball</h3>
+                        <p class="timeline-description">
+                            Basketball’s popularity surged worldwide, with increased international players in the NBA.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">NBA Bubble Season</h3>
+                        <p class="timeline-description">
+                            The NBA completed its season in a controlled “bubble” environment due to the COVID-19 pandemic.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Positionless Basketball Era</h3>
+                        <p class="timeline-description">
+                            Modern basketball emphasized versatility, three-point shooting, and positionless play across all levels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <!-- Basic Information -->
+            <div class="info-section">
+                <h2>Basketball Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Players:</strong> 5 per team (plus substitutes)</p>
+                            <p><strong>Team Game:</strong> Yes</p>
+                            <p><strong>Court Dimensions:</strong> 94ft × 50ft (NBA), 91.9ft × 49.2ft (FIBA)</p>
+                            <p><strong>Game Duration:</strong> 48 minutes (NBA), 40 minutes (FIBA)</p>
+                            <p><strong>Equipment:</strong> Basketball, hoop, backboard</p>
+                            <p><strong>Invented:</strong> 1891 by James Naismith</p>
+                            <p><strong>Governing Body:</strong> FIBA (International), NBA (USA)</p>
+                            <p><strong>First Professional Game:</strong> 1896</p>
+                            <p><strong>Olympic Sport Since:</strong> 1936 (men), 1976 (women)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1190&q=80" alt="Basketball Game" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Strategy -->
+            <div class="info-section">
+                <h2>Game Strategy</h2>
+                <div class="card">
+                    <p>Basketball strategy involves offensive plays, defensive schemes, and player rotations designed to create scoring opportunities while preventing opponents from scoring. Modern basketball emphasizes spacing, ball movement, and three-point shooting.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Elements:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Offensive Sets:</strong> Structured plays like pick-and-roll, triangle offense, motion offense</li>
+                        <li><strong>Defensive Schemes:</strong> Man-to-man defense, zone defense (2-3, 3-2, 1-3-1), press defense</li>
+                        <li><strong>Fast Break:</strong> Quick transition from defense to offense before defense sets up</li>
+                        <li><strong>Half-court Offense:</strong> Set plays executed against set defense</li>
+                        <li><strong>Clock Management:</strong> Strategic use of timeouts and shot clock</li>
+                        <li><strong>Player Matchups:</strong> Exploiting favorable matchups on offense, hiding weaknesses on defense</li>
+                        <li><strong>Spacing:</strong> Creating room for drives and open shots</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Player Positions:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Point Guard (PG)</h4>
+                            <p>"Floor general", primary ball handler, playmaker, usually the team's best dribbler and passer</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Shooting Guard (SG)</h4>
+                            <p>Primary scorer, perimeter shooter, often the team's best outside shooter</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Small Forward (SF)</h4>
+                            <p>Versatile, scores from inside and outside, often the most athletic player</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Power Forward (PF)</h4>
+                            <p>Inside scorer, rebounder, defensive presence, "stretch four" in modern game</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Center (C)</h4>
+                            <p>Tallest player, rim protector, post scorer, primary rebounder</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Common Offensive Strategies:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Pick and Roll</h4>
+                            <p>A screen set by an offensive player followed by a roll to the basket</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Motion Offense</h4>
+                            <p>Constant player movement, passing, and screening to create open shots</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Triangle Offense</h4>
+                            <p>Forming triangles on the court to create spacing and passing lanes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Rules -->
+            <div class="info-section">
+                <h2>Rules of the Game</h2>
+                <div class="card">
+                    <h3>Basic Rules:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Score by shooting ball through opponent's hoop (2 or 3 points)</li>
+                        <li>Free throws are worth 1 point each</li>
+                        <li>Games divided into quarters (NBA: 12min, FIBA: 10min)</li>
+                        <li>Shot clock (24 seconds in NBA, 14 seconds after offensive rebound) limits possession time</li>
+                        <li>Players cannot run with the ball without dribbling (traveling)</li>
+                        <li>Defensive players cannot remain in the paint for more than 3 seconds</li>
+                        <li>Personal fouls limit player participation (5 in NBA, 5 in FIBA before fouling out)</li>
+                        <li>Teams enter bonus after 5 team fouls per quarter (NBA) or 4 per quarter (FIBA)</li>
+                        <li>Backcourt violation: 8 seconds to cross half-court line</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Violations:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Traveling</h4>
+                            <p>Moving without dribbling the ball properly</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Double Dribble</h4>
+                            <p>Dribbling with both hands or stopping and restarting dribble</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>3-Second Violation</h4>
+                            <p>Offensive player remains in paint for more than 3 seconds</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Shot Clock Violation</h4>
+                            <p>Failing to attempt a shot within allotted time</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Scoring Methods:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Field Goal</h4>
+                            <p>2 points inside arc, 3 points outside arc</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Free Throw</h4>
+                            <p>1 point from foul line after certain fouls</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>Three-Pointer</h4>
+                            <p>3 points for shots made beyond the arc (22ft in corners, 23.75ft elsewhere in NBA)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #006400;">
+                            <h4>And-One</h4>
+                            <p>Field goal made while being fouled, plus one free throw</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- History -->
+            <div class="info-section">
+                <h2>History & Important Facts</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Basketball was invented in December 1891 by Canadian physical education instructor James Naismith in Springfield, Massachusetts. He created the game to keep his students active during the winter months. The first game used a soccer ball and peach baskets as goals, with teams of nine players each.</p>
+                    
+                    <p>The first professional basketball game was played in 1896 in Trenton, New Jersey. The Basketball Association of America (BAA) was formed in 1946, which merged with the National Basketball League (NBL) in 1949 to form the National Basketball Association (NBA).</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>1891:</strong> James Naismith invents basketball in Springfield, Massachusetts</li>
+                        <li><strong>1896:</strong> First professional basketball game played</li>
+                        <li><strong>1936:</strong> Basketball becomes Olympic sport (Berlin Olympics)</li>
+                        <li><strong>1946:</strong> BAA (predecessor to NBA) founded</li>
+                        <li><strong>1949:</strong> BAA and NBL merge to form NBA</li>
+                        <li><strong>1950:</strong> First FIBA World Championship (now Basketball World Cup)</li>
+                        <li><strong>1954:</strong> 24-second shot clock introduced in NBA</li>
+                        <li><strong>1976:</strong> Women's basketball added to Olympics</li>
+                        <li><strong>1979:</strong> Three-point line introduced in NBA</li>
+                        <li><strong>1992:</strong> "Dream Team" dominates Barcelona Olympics</li>
+                        <li><strong>1996:</strong> WNBA founded</li>
+                        <li><strong>2019:</strong> FIBA Basketball World Cup expanded to 32 teams</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Interesting Facts:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Original Rules</h4>
+                            <p>The original 13 rules of basketball didn't include dribbling. Players could only pass the ball.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>First College Game</h4>
+                            <p>The first college basketball game was played on January 18, 1896, between the University of Chicago and the University of Iowa.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Peach Baskets</h4>
+                            <p>The first games used peach baskets with the bottoms intact, so someone had to retrieve the ball after each score.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- World Championships & Tournaments -->
+            <div class="info-section">
+                <h2>World Championships & Major Tournaments</h2>
+                <div class="card">
+                    <h3>FIBA Basketball World Cup</h3>
+                    <p>The FIBA Basketball World Cup is the international basketball championship organized by FIBA. The tournament was first held in 1950 and features national teams from around the world. The current format includes 32 teams competing every four years.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major International Tournaments:</h3>
+                    <table>
+                        <tr>
+                            <th>Tournament</th>
+                            <th>Frequency</th>
+                            <th>First Edition</th>
+                            <th>Most Successful Team</th>
+                            <th>Current Champion</th>
+                        </tr>
+                        <tr>
+                            <td>FIBA Basketball World Cup</td>
+                            <td>Every 4 years</td>
+                            <td>1950</td>
+                            <td>USA/Yugoslavia (5 titles each)</td>
+                            <td>Spain (2019)</td>
+                        </tr>
+                        <tr>
+                            <td>Olympic Basketball</td>
+                            <td>Every 4 years</td>
+                            <td>1936 (men), 1976 (women)</td>
+                            <td>USA (16 gold medals - men)</td>
+                            <td>USA (2020 - men), USA (2020 - women)</td>
+                        </tr>
+                        <tr>
+                            <td>EuroBasket</td>
+                            <td>Every 4 years</td>
+                            <td>1935</td>
+                            <td>USSR (14 titles)</td>
+                            <td>Spain (2022)</td>
+                        </tr>
+                        <tr>
+                            <td>FIBA AmeriCup</td>
+                            <td>Every 4 years</td>
+                            <td>1980</td>
+                            <td>USA (7 titles)</td>
+                            <td>USA (2022)</td>
+                        </tr>
+                        <tr>
+                            <td>FIBA Asia Cup</td>
+                            <td>Every 4 years</td>
+                            <td>1960</td>
+                            <td>China (16 titles)</td>
+                            <td>Australia (2022)</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Major Professional Leagues:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>NBA (National Basketball Association)</h4>
+                            <p>Premier men's professional basketball league worldwide with 30 teams (29 in USA, 1 in Canada)</p>
+                            <p><strong>Founded:</strong> 1946</p>
+                            <p><strong>Most Championships:</strong> Boston Celtics/Los Angeles Lakers (17 each)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>WNBA (Women's NBA)</h4>
+                            <p>Premier women's professional basketball league with 12 teams in the USA</p>
+                            <p><strong>Founded:</strong> 1996</p>
+                            <p><strong>Most Championships:</strong> Houston Comets/Minnesota Lynx (4 each)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>EuroLeague</h4>
+                            <p>Top-tier European professional basketball club competition with 18 teams</p>
+                            <p><strong>Founded:</strong> 1958</p>
+                            <p><strong>Most Titles:</strong> Real Madrid (10)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics & Records -->
+            <div class="info-section">
+                <h2>Statistics & Records</h2>
+                <div class="card">
+                    <h3>NBA All-Time Records:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Most Career Points</h4>
+                            <p><strong>LeBron James:</strong> 38,000+ points (and counting)</p>
+                            <p><strong>Kareem Abdul-Jabbar:</strong> 38,387 points</p>
+                            <p><strong>Karl Malone:</strong> 36,928 points</p>
+                            <p><strong>Kobe Bryant:</strong> 33,643 points</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Most Championships</h4>
+                            <p><strong>Bill Russell:</strong> 11 championships</p>
+                            <p><strong>Sam Jones:</strong> 10 championships</p>
+                            <p><strong>Tom Heinsohn/K.C. Jones/Satch Sanders/John Havlicek:</strong> 8 championships each</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Single Game Records</h4>
+                            <p><strong>Points:</strong> Wilt Chamberlain (100)</p>
+                            <p><strong>Assists:</strong> Scott Skiles (30)</p>
+                            <p><strong>Rebounds:</strong> Wilt Chamberlain (55)</p>
+                            <p><strong>Steals:</strong> Larry Kenon/Kendall Gill (11)</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Notable NBA Records:</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Record</th>
+                            <th>Player</th>
+                            <th>Achievement</th>
+                            <th>Year</th>
+                        </tr>
+                        <tr>
+                            <td>Most MVP Awards</td>
+                            <td>Kareem Abdul-Jabbar</td>
+                            <td>6 MVP Awards</td>
+                            <td>1971, 1972, 1974, 1976, 1977, 1980</td>
+                        </tr>
+                        <tr>
+                            <td>Highest Scoring Average</td>
+                            <td>Wilt Chamberlain</td>
+                            <td>50.4 points per game</td>
+                            <td>1961-62</td>
+                        </tr>
+                        <tr>
+                            <td>Most Assists</td>
+                            <td>John Stockton</td>
+                            <td>15,806 assists</td>
+                            <td>1984-2003</td>
+                        </tr>
+                        <tr>
+                            <td>Most Rebounds</td>
+                            <td>Wilt Chamberlain</td>
+                            <td>23,924 rebounds</td>
+                            <td>1959-1973</td>
+                        </tr>
+                        <tr>
+                            <td>Most Steals</td>
+                            <td>John Stockton</td>
+                            <td>3,265 steals</td>
+                            <td>1984-2003</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">International Records:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Olympic Scoring</h4>
+                            <p><strong>Most Points:</strong> Oscar Schmidt (1,093 points)</p>
+                            <p><strong>Single Game:</strong> Oscar Schmidt (55 points vs Spain, 1988)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>World Cup Records</h4>
+                            <p><strong>Most Appearances:</strong> Brazil (18 tournaments)</p>
+                            <p><strong>Most Points:</strong> Oscar Schmidt (906 points)</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Youngest/Oldest</h4>
+                            <p><strong>Youngest NBA Player:</strong> Andrew Bynum (18 years, 6 days)</p>
+                            <p><strong>Oldest NBA Player:</strong> Nat Hickey (45 years, 363 days)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Players -->
+            <div class="info-section" id="players">
+                <h2>Famous Basketball Players</h2>
+                <p>Click on any player to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid">
+                    <!-- Players will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Countries -->
+            <div class="info-section">
+                <h2>Countries That Play Basketball</h2>
+                <div class="card">
+                    <p>Basketball is played worldwide, with particularly strong traditions in the following countries:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #3C3B6E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Dominant force, NBA, 16 Olympic gold medals</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0038A8; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #F1BF00;">ESP</span>
+                            </div>
+                            <p><strong>Spain</strong><br>2006 World Champions, strong domestic league</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #009246; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">ITA</span>
+                            </div>
+                            <p><strong>Italy</strong><br>Strong European tradition, multiple EuroLeague titles</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C60C30; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">SRB</span>
+                            </div>
+                            <p><strong>Serbia</strong><br>European powerhouse, strong youth development</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0033A0; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #D52B1E;">CHN</span>
+                            </div>
+                            <p><strong>China</strong><br>Growing basketball nation, huge fan base</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #FF0000; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">ARG</span>
+                            </div>
+                            <p><strong>Argentina</strong><br>2004 Olympic gold, strong international presence</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0072CE; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">FRA</span>
+                            </div>
+                            <p><strong>France</strong><br>Strong European team, multiple NBA players</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #006847; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #F2A900;">AUS</span>
+                            </div>
+                            <p><strong>Australia</strong><br>Growing basketball nation, strong in Asia</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other basketball nations: Lithuania, Greece, Russia, Turkey, Brazil, Canada, Germany, Philippines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

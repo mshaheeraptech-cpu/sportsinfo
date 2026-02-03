@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historic Champions League Upset - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-header {
+            padding: 150px 0 80px;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-title {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+        
+        .article-category {
+            background: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            font-size: 1rem;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .article-author img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .article-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .article-body {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+        
+        .article-body h2, .article-body h3 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+        
+        .article-body p {
+            margin-bottom: 25px;
+        }
+        
+        .article-body blockquote {
+            border-left: 4px solid var(--secondary);
+            padding-left: 20px;
+            margin: 40px 0;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--accent);
+        }
+        
+        .highlight-video {
+            width: 100%;
+            height: 500px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 40px 0;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .video-icon {
+            font-size: 4rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .related-articles {
+            margin-top: 80px;
+            padding-top: 50px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .share-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .share-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .share-btn:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <div class="article-category">Football</div>
+            <h1 class="article-title">Historic Victory for Underdog Team in Champions League</h1>
+            <div class="article-meta">
+                <span class="article-date">April 15, 2023</span>
+                <div class="article-author">
+                    <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Author">
+                    <span>By Michael Thompson</span>
+                </div>
+                <span>8 min read</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="article-content">
+        <div class="container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToo-65B_3JK-Xcciesdopj9NEbxw02OlE_3g&s" alt="Champions League" class="article-image">
+            
+            <div class="article-body">
+                <p>In one of the most dramatic nights in Champions League history, underdog FC Miracle pulled off a stunning 3-2 victory over defending champions Real Madrid in the quarter-finals. The match, played at the Santiago Bernabéu Stadium, will be remembered as one of the greatest upsets in European football history.</p>
+                
+                <h2>The Match That Shocked Europe</h2>
+                
+                <p>From the opening whistle, FC Miracle showed they weren't just there to make up the numbers. The underdogs took a surprise lead in the 18th minute through midfielder Lucas Silva, who capitalized on a defensive error to slot home from close range. Real Madrid equalized just before halftime through Karim Benzema, but the visitors refused to be intimidated.</p>
+                
+                <blockquote>
+                    "This is the greatest moment in our club's history. We came here with belief, and we leave with a historic victory. This proves that in football, anything is possible." - Marco Silva, FC Miracle Coach
+                </blockquote>
+                
+                <p>The second half saw end-to-end action, with Real Madrid taking the lead in the 67th minute through Vinícius Júnior. Just as it seemed the champions would assert their dominance, FC Miracle equalized in the 82nd minute through substitute striker Marco Rossi. The stage was set for a dramatic finish.</p>
+                
+                <h3>The Winning Moment</h3>
+                
+                <p>In the 89th minute, 19-year-old rookie striker Alex Johnson, who had come on as a substitute just five minutes earlier, collected a through ball from Silva. With two defenders closing in and Thibaut Courtois rushing out, Johnson calmly chipped the ball over the goalkeeper and into the net. The Bernabéu fell silent as the FC Miracle players celebrated what would prove to be the winning goal.</p>
+                
+                <p>"I still can't believe it," Johnson said after the match. "To score the winning goal against Real Madrid in the Champions League is every young footballer's dream. This moment will stay with me forever."</p>
+                
+                <h2>Tactical Masterclass</h2>
+                
+                <p>FC Miracle's victory was no fluke. Coach Marco Silva implemented a perfect tactical plan that nullified Real Madrid's attacking threat while exploiting their defensive vulnerabilities. The 4-2-3-1 formation allowed FC Miracle to stay compact defensively while creating opportunities on the counter-attack.</p>
+                
+                <p>Key to the victory was the performance of defensive midfielder Carlos Mendes, who made 11 tackles and completed 92% of his passes. "We knew we had to be perfect defensively," Mendes said. "Real Madrid have world-class players, but we stuck to our plan and executed it perfectly."</p>
+                
+                <h3>What This Means for Both Clubs</h3>
+                
+                <p>For FC Miracle, this victory represents their first-ever appearance in the Champions League semi-finals. The club, which was only promoted to their country's top division three years ago, has defied all expectations to reach this stage. Their fairytale run has captured the imagination of football fans around the world.</p>
+                
+                <p>For Real Madrid, the defeat raises questions about their aging squad and defensive vulnerabilities. Manager Carlo Ancelotti acknowledged his team's shortcomings: "We didn't play our best football tonight. Congratulations to FC Miracle - they deserved their victory. We must learn from this and come back stronger."</p>
+                
+                <h2>The Road Ahead</h2>
+                
+                <p>FC Miracle will face Bayern Munich in the semi-finals, with the first leg scheduled for May 9 at the Allianz Arena. Despite being clear underdogs once again, Silva's team has shown they cannot be underestimated.</p>
+                
+                <p>"We'll enjoy this victory tonight," Silva said, "but tomorrow we start preparing for Bayern Munich. We've shown what we're capable of, and we'll approach the semi-finals with the same belief and determination."</p>
+                
+                <p>The other semi-final will see Manchester City take on Napoli, setting up what promises to be an intriguing conclusion to this season's Champions League.</p>
+                
+                <div class="share-buttons">
+                    <span>Share this article:</span>
+                    <a href="#" class="share-btn"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="share-btn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="share-btn"><i class="fas fa-link"></i></a>
+                </div>
+            </div>
+            
+            <!-- Related Articles -->
+            <div class="related-articles">
+                <h2>Related Articles</h2>
+                <div class="related-grid">
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Premier League Title Race Heats Up</h3>
+                        <p class="news-date">April 13, 2023</p>
+                        <p>With just 5 matches remaining, the Premier League title race is tighter than ever.</p>
+                        <a href="article-premier-league-race.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Champions League Semi-Final Draw</h3>
+                        <p class="news-date">April 14, 2023</p>
+                        <p>The draw for the Champions League semi-finals has been announced.</p>
+                        <a href="article-champions-league-draw.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        function playVideo() {
+            alert('In a real implementation, this would play the video highlights. For this demo, you would be redirected to a video player page.');
+            // window.location.href = 'video-highlights.html';
+        }
+    </script>
+</body>
+</html>

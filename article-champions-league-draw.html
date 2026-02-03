@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Champions League Semi-Final Draw - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-content {
+            padding: 80px 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .article-category {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+            border: 3px solid var(--secondary);
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+            color: var(--accent);
+        }
+        
+        .author-info p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 30px 0;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .article-image-caption {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            color: var(--accent);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .article-body h3 {
+            font-size: 1.4rem;
+            margin: 25px 0 15px;
+            color: var(--accent);
+        }
+        
+        .article-body p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .article-body ul, .article-body ol {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .article-body li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .quote-box {
+            background: rgba(0, 100, 0, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .quote-box p {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .quote-box cite {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .stats-box {
+            background: rgba(0, 100, 0, 0.1);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 10px;
+        }
+        
+        .stats-box h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+        
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0;
+        }
+        
+        .article-tag {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .article-tag:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-button {
+            display: flex;
+            align-items: center;
+            padding: 15px 25px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+            transition: var(--transition);
+            max-width: 300px;
+        }
+        
+        .nav-button:hover {
+            background: rgba(0, 100, 0, 0.3);
+            transform: translateY(-3px);
+        }
+        
+        .nav-button i {
+            font-size: 1.5rem;
+            margin: 0 15px;
+        }
+        
+        .nav-button.prev i {
+            order: -1;
+        }
+        
+        .nav-button.next i {
+            order: 1;
+        }
+        
+        .related-articles {
+            margin-top: 80px;
+        }
+        
+        .related-articles h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .article-image {
+                height: 250px;
+            }
+            
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-button {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <span class="article-category">Football</span>
+            <h1>Champions League Semi-Final Draw Sets Up Epic Clash</h1>
+            <p>Manchester City faces Bayern Munich in a thrilling semi-final encounter</p>
+        </div>
+    </section>
+
+    <section class="article-content">
+        <div class="container">
+            <div class="article-meta">
+                <div class="article-date">
+                    <i class="far fa-calendar"></i> April 13, 2023 &nbsp; | &nbsp;
+                    <i class="far fa-clock"></i> 5 min read &nbsp; | &nbsp;
+                    <i class="far fa-eye"></i> 12,847 views
+                </div>
+                <div class="article-share">
+                    <span>Share:</span>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="article-author">
+                <div class="author-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="James Wilson">
+                </div>
+                <div class="author-info">
+                    <h4>James Wilson</h4>
+                    <p>Senior Football Correspondent | 10+ years covering Premier League</p>
+                </div>
+            </div>
+            
+            <div class="article-image">
+                <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Premier League Match">
+            </div>
+            <p class="article-image-caption">Manchester City players celebrate a crucial goal in their recent victory (Photo: Premier League)</p>
+            
+            <div class="article-body">
+                <p>With just five matches remaining in the 2022-23 Premier League season, the title race has reached a fever pitch as Manchester City and Arsenal find themselves deadlocked at the top of the table with 78 points each. This marks the closest title race in Premier League history at this stage of the season.</p>
+                
+                <p>The dramatic twist came on Wednesday night when Arsenal surrendered a 2-0 lead to draw 2-2 against West Ham United, while Manchester City secured a hard-fought 1-0 victory over Brighton. The results have set up what promises to be the most exciting Premier League finale in years.</p>
+                
+                <div class="quote-box">
+                    <p>"This is what football is all about. Two exceptional teams pushing each other to the absolute limit. We haven't seen a title race this tight since 2012."</p>
+                    <cite>— Gary Neville, Sky Sports Pundit</cite>
+                </div>
+                
+                <h2>The Run-In: Remaining Fixtures</h2>
+                
+                <div class="stats-box">
+                    <h3>Arsenal's Remaining Matches</h3>
+                    <ul>
+                        <li>vs Southampton (Home) - April 21</li>
+                        <li>vs Manchester City (Away) - April 26</li>
+                        <li>vs Chelsea (Home) - May 2</li>
+                        <li>vs Newcastle (Away) - May 7</li>
+                        <li>vs Wolves (Home) - May 28</li>
+                    </ul>
+                </div>
+                
+                <div class="stats-box">
+                    <h3>Manchester City's Remaining Matches</h3>
+                    <ul>
+                        <li>vs Fulham (Away) - April 22</li>
+                        <li>vs Arsenal (Home) - April 26</li>
+                        <li>vs West Ham (Home) - May 3</li>
+                        <li>vs Leeds (Away) - May 14</li>
+                        <li>vs Brentford (Home) - May 28</li>
+                    </ul>
+                </div>
+                
+                <h2>The Crucial Head-to-Head</h2>
+                <p>The most anticipated fixture of the season will take place at the Etihad Stadium on April 26th, when Manchester City host Arsenal in what could effectively be a title decider. Arsenal won the reverse fixture 3-1 at the Emirates earlier in the season, but City have been nearly unbeatable at home this campaign.</p>
+                
+                <p>City manager Pep Guardiola acknowledged the pressure in his post-match comments: "We know what we have to do. Every game is a final now. Arsenal are an amazing team, but we focus on ourselves and our performance."</p>
+                
+                <h2>Statistical Analysis</h2>
+                <p>Looking at the numbers, Manchester City appear to have the slight edge. They have superior goal difference (+52 compared to Arsenal's +45) and have shown remarkable consistency in the final months of the season, winning their last 8 Premier League matches.</p>
+                
+                <p>However, Arsenal have demonstrated remarkable resilience this season after finishing fifth last year. Manager Mikel Arteta has transformed the squad, with young stars like Bukayo Saka and Martin Ødegaard delivering career-best performances.</p>
+                
+                <h2>Historical Context</h2>
+                <p>This tight race evokes memories of the 2011-12 season when Manchester City won the title on goal difference after Sergio Agüero's iconic last-minute winner against QPR. That season also saw the title decided on the final day, with City and Manchester United finishing level on points.</p>
+                
+                <p>The current situation is even more dramatic because the two teams still have to face each other. The head-to-head result could prove decisive if the teams finish level on points, as goal difference would only come into play if the match ends in a draw.</p>
+                
+                <h2>Expert Predictions</h2>
+                <p>Former Arsenal legend Thierry Henry believes the momentum is with City: "City have been here before. They know how to win titles. Arsenal are learning, and they're learning fast, but the pressure at this stage is something completely different."</p>
+                
+                <p>Meanwhile, former City midfielder Yaya Touré has backed his old club: "City have the experience, the squad depth, and the manager. When the pressure comes, they know how to handle it. But football is football - anything can happen."</p>
+                
+                <h2>What's at Stake</h2>
+                <p>For Manchester City, winning the title would complete a historic treble, as they're also in the semifinals of the Champions League and the final of the FA Cup. For Arsenal, ending their 19-year wait for a Premier League title would represent one of the greatest achievements in the club's history and complete a remarkable transformation under Arteta.</p>
+                
+                <p>The next month of football promises to be unforgettable, with every match potentially deciding the destination of the Premier League trophy. Fans around the world will be watching intently as these two footballing giants battle it out in what has already become a legendary title race.</p>
+            </div>
+            
+            <div class="article-tags">
+                <a href="#" class="article-tag">#PremierLeague</a>
+                <a href="#" class="article-tag">#ManchesterCity</a>
+                <a href="#" class="article-tag">#Arsenal</a>
+                <a href="#" class="article-tag">#TitleRace</a>
+                <a href="#" class="article-tag">#Football</a>
+                <a href="#" class="article-tag">#EPL</a>
+            </div>
+            
+            <div class="article-navigation">
+                <a href="news.html" class="nav-button prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Previous Article</span>
+                        <p style="margin-top: 5px;">Back to News</p>
+                    </div>
+                </a>
+                
+                <a href="article-ipl-2023.html" class="nav-button next">
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Next Article</span>
+                        <p style="margin-top: 5px;">IPL 2023: Record-breaking Season</p>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="related-articles">
+                <h2>Related Articles</h2>
+                <div class="news-container">
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Champions League Quarter Finals Announced</h3>
+                        <p class="news-date">April 10, 2023</p>
+                        <p>The draw for the UEFA Champions League quarter-finals has been announced, setting up some exciting matchups.</p>
+                        <a href="article-champions-league.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Manchester United's Resurgence Under Ten Hag</h3>
+                        <p class="news-date">April 8, 2023</p>
+                        <p>Erik ten Hag has transformed Manchester United in his first season, securing a top-four position.</p>
+                        <a href="article-man-united.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <div class="card news-card">
+                        <span class="news-category">Football</span>
+                        <h3>Liverpool's Midfield Rebuild Plans</h3>
+                        <p class="news-date">April 5, 2023</p>
+                        <p>Jurgen Klopp outlines Liverpool's plans to rebuild their midfield ahead of the summer transfer window.</p>
+                        <a href="article-liverpool.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

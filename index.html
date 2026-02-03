@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportsInfo.com - Your Ultimate Sports Destination</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Video Background Styles */
+        .video-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .video-background video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4);
+        }
+        
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+        
+        /* Video Controls */
+        .video-controls {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            z-index: 2;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .video-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(0, 100, 0, 0.8);
+            color: white;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .video-btn:hover {
+            background: rgba(0, 100, 0, 1);
+            transform: scale(1.1);
+        }
+        
+        /* Fallback for mobile autoplay restrictions */
+        .video-fallback {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000000;
+            z-index: -1;
+        }
+        
+        .video-fallback img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .video-controls {
+                bottom: 10px;
+                right: 10px;
+            }
+            
+            .video-btn {
+                width: 35px;
+                height: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-title">SportsInfo.com</h1>
+            <p class="preloader-subtitle">LOADING SPORTS DATABASE</p>
+            
+            <div class="sports-grid-loader">
+                <div class="sport-cell"><i class="fas fa-futbol"></i></div>
+                <div class="sport-cell"><i class="fas fa-basketball"></i></div>
+                <div class="sport-cell"><i class="fas fa-baseball-ball"></i></div>
+                <div class="sport-cell"><i class="fas fa-table-tennis-paddle-ball"></i></div>
+                <div class="sport-cell"><i class="fas fa-golf-ball-tee"></i></div>
+                <div class="sport-cell"><i class="fas fa-running"></i></div>
+                <div class="sport-cell"><i class="fas fa-swimmer"></i></div>
+                <div class="sport-cell"><i class="fas fa-bowling-ball"></i></div>
+                <div class="sport-cell"><i class="fas fa-hockey-puck"></i></div>
+                <div class="sport-cell"><i class="fas fa-volleyball-ball"></i></div>
+            </div>
+            
+            <div class="loading-percentage" id="loadingPercentage">0%</div>
+            
+            <div class="loading-indicator" id="loadingMessage">
+                Initializing sports categories...
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown">
+                            <!-- Sports will be populated by JavaScript -->
+                        </div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero">
+        <!-- Video Background -->
+        <div class="video-background" id="videoBackground">
+            <video id="heroVideo" autoplay muted loop playsinline>
+    <source src="https://www.pexels.com/download/video/6077718/" type="video/mp4">
+</video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <!-- Fallback background image for mobile or if video fails -->
+        <div class="video-fallback" id="videoFallback">
+            <img src="https://assets.goal.com/images/v3/bltee0df0e3023e951c/908c03edb3472af2dd58ae3fee29c9569c5aefb2.jpg?auto=webp&format=pjpg&width=3840&quality=60" alt="Sports Background">
+        </div>
+        
+        <div class="hero-content">
+            <h2>Your Ultimate Sports Destination</h2>
+            <p>Get comprehensive information about your favorite sports, players, tournaments, and more. Stay updated with the latest sports news, book tickets for upcoming matches, and connect with fellow sports enthusiasts.</p>
+            <a href="#sports" class="btn">Explore Sports</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose SportsInfo.com?</h2>
+                <p>Discover what makes us the premier destination for sports information worldwide</p>
+            </div>
+            
+            <div class="sports-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Comprehensive Database</h3>
+                    <p>Access detailed information on 50+ sports with historical data, player profiles, tournament histories, and up-to-date statistics from around the world.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Accurate & Reliable</h3>
+                    <p>Our team of sports experts verifies all information from multiple sources to ensure you get the most accurate and reliable sports data available.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Expert Contributors</h3>
+                    <p>Content created by former athletes, sports journalists, and statisticians who bring real-world experience and deep knowledge to every article.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Live Updates</h3>
+                    <p>Stay ahead with real-time scores, breaking news, and live updates from major tournaments and competitions around the globe.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Event Booking</h3>
+                    <p>Book tickets for major sports events directly through our platform with secure payment and instant confirmation.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Coverage</h3>
+                    <p>From local leagues to international tournaments, we cover sports events from every corner of the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section (Only 6 Featured Sports) -->
+<section id="sports">
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Sports</h2>
+            <p>Explore our most popular sports categories with detailed information</p>
+        </div>
+        
+        <div class="sports-grid" id="featuredSportsGrid">
+            <!-- Only 6 sports will be populated by JavaScript -->
+        </div>
+        
+        <div class="text-center" style="margin-top: 50px;">
+            <a href="all-sports.html" class="btn btn-large">View All Sports</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Statistics Section -->
+    <section id="statistics">
+        <div class="container">
+            <div class="section-title">
+                <h2>SportsInfo.com By The Numbers</h2>
+                <p>Join our growing community of sports enthusiasts</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-label">Daily Visitors</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Sports Covered</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label">Player Profiles</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number" data-count="200">0</div>
+                    <div class="stat-label">Tournaments Tracked</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Preview Section -->
+    <section id="news-preview">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Sports News</h2>
+                <p>Stay updated with the latest happenings in the world of sports</p>
+            </div>
+            
+            <div class="news-container">
+                <div class="card news-card">
+                    <span class="news-category">Football</span>
+                    <h3>Champions League Quarter Finals Announced</h3>
+                    <p class="news-date">April 10, 2023</p>
+                    <p>The draw for the UEFA Champions League quarter-finals has been announced, setting up some exciting matchups for the next round of Europe's premier club competition.</p>
+                    <a href="news-article.html?id=1" class="btn" style="margin-top: 15px;">Read More</a>
+                </div>
+                
+                <div class="card news-card">
+                    <span class="news-category">Tennis</span>
+                    <h3>Grand Slam Season Kicks Off with Australian Open</h3>
+                    <p class="news-date">January 15, 2023</p>
+                    <p>The first Grand Slam of the year is underway in Melbourne with top seeds advancing to the later rounds. Defending champions are looking strong in early matches.</p>
+                    <a href="news-article.html?id=2" class="btn" style="margin-top: 15px;">Read More</a>
+                </div>
+                
+                <div class="card news-card">
+                    <span class="news-category">Cricket</span>
+                    <h3>World Test Championship Final Scheduled</h3>
+                    <p class="news-date">March 22, 2023</p>
+                    <p>The ICC has announced the schedule for the World Test Championship final, which will be held at The Oval in London in June 2023.</p>
+                    <a href="news-article.html?id=3" class="btn" style="margin-top: 15px;">Read More</a>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="news.html" class="btn btn-large">View All News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Users Say</h2>
+                <p>Join thousands of satisfied sports enthusiasts who trust SportsInfo.com</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"SportsInfo.com has become my go-to resource for all things sports. The depth of information is incredible, and the user interface is so intuitive. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Michael">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>Sports Journalist</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a coach, I rely on accurate sports data. SportsInfo.com provides the most comprehensive and up-to-date information I've found anywhere online. It's an invaluable tool."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1061&q=80" alt="Sarah">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>Basketball Coach</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The ticket booking feature alone makes this website worth it. I've booked tickets for three major events through SportsInfo.com and each experience was seamless."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="David">
+                        <div>
+                            <h4>David Rodriguez</h4>
+                            <p>Sports Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // preloader functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const preloader = document.getElementById('preloader');
+            const loadingPercentage = document.getElementById('loadingPercentage');
+            const loadingMessage = document.getElementById('loadingMessage');
+            
+            const messages = [
+                "Initializing sports categories...",
+                "Loading football database...",
+                "Preparing basketball statistics...",
+                "Setting up tennis tournaments...",
+                "Configuring cricket records...",
+                "Finalizing user interface...",
+                "Almost ready..."
+            ];
+            
+            let progress = 0;
+            let messageIndex = 0;
+            
+            const progressInterval = setInterval(() => {
+                progress += Math.random() * 10;
+                if (progress > 100) progress = 100;
+                
+                loadingPercentage.textContent = Math.floor(progress) + '%';
+                
+                // Change message based on progress
+                if (progress >= 15 && messageIndex === 0) {
+                    loadingMessage.textContent = messages[1];
+                    messageIndex = 1;
+                } else if (progress >= 30 && messageIndex === 1) {
+                    loadingMessage.textContent = messages[2];
+                    messageIndex = 2;
+                } else if (progress >= 45 && messageIndex === 2) {
+                    loadingMessage.textContent = messages[3];
+                    messageIndex = 3;
+                } else if (progress >= 60 && messageIndex === 3) {
+                    loadingMessage.textContent = messages[4];
+                    messageIndex = 4;
+                } else if (progress >= 75 && messageIndex === 4) {
+                    loadingMessage.textContent = messages[5];
+                    messageIndex = 5;
+                } else if (progress >= 90 && messageIndex === 5) {
+                    loadingMessage.textContent = messages[6];
+                    messageIndex = 6;
+                }
+                
+                if (progress >= 100) {
+                    clearInterval(progressInterval);
+                    
+                    // Final update
+                    loadingPercentage.textContent = '100%';
+                    loadingMessage.textContent = 'Ready!';
+                    
+                    // Hide preloader
+                    setTimeout(() => {
+                        preloader.style.opacity = '0';
+                        setTimeout(() => {
+                            preloader.style.visibility = 'hidden';
+
+                            // Try to play video after preloader disappears
+                        const video = document.getElementById('heroVideo');
+                        if (video) {
+                            video.play().catch(e => {
+                                console.log("Video autoplay failed:", e);
+                                // Show fallback image if video fails
+                                document.getElementById('videoFallback').style.display = 'block';
+                            });
+                            }
+                        }, 500);
+                    }, 1000);
+                }
+            }, 100);
+
+            // Video controls functionality
+            const video = document.getElementById('heroVideo');
+            const playPauseBtn = document.getElementById('playPauseBtn');
+            const muteUnmuteBtn = document.getElementById('muteUnmuteBtn');
+            
+            if (video && playPauseBtn) {
+                playPauseBtn.addEventListener('click', function() {
+                    if (video.paused) {
+                        video.play();
+                        playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                    } else {
+                        video.pause();
+                        playPauseBtn.innerHTML = '<i class="fas fa-play"></i>';
+                    }
+                });
+                
+                // Update play/pause button based on video state
+                video.addEventListener('play', function() {
+                    playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                });
+                
+                video.addEventListener('pause', function() {
+                    playPauseBtn.innerHTML = '<i class="fas fa-play"></i>';
+                });
+            }
+            
+            if (video && muteUnmuteBtn) {
+                muteUnmuteBtn.addEventListener('click', function() {
+                    video.muted = !video.muted;
+                    muteUnmuteBtn.innerHTML = video.muted ? 
+                        '<i class="fas fa-volume-mute"></i>' : 
+                        '<i class="fas fa-volume-up"></i>';
+                });
+            }
+            
+            // Handle video loading errors
+            if (video) {
+                video.addEventListener('error', function() {
+                    console.log("Video failed to load");
+                    document.getElementById('videoFallback').style.display = 'block';
+                });
+                
+                // Check if video can autoplay (some browsers restrict this)
+                video.play().then(() => {
+                    console.log("Video autoplay successful");
+                }).catch(error => {
+                    console.log("Video autoplay failed, showing fallback:", error);
+                    document.getElementById('videoFallback').style.display = 'block';
+                    
+                    // Show play button overlay for mobile
+                    if (window.innerWidth <= 768) {
+                        const playOverlay = document.createElement('div');
+                        playOverlay.style.position = 'absolute';
+                        playOverlay.style.top = '0';
+                        playOverlay.style.left = '0';
+                        playOverlay.style.width = '100%';
+                        playOverlay.style.height = '100%';
+                        playOverlay.style.display = 'flex';
+                        playOverlay.style.alignItems = 'center';
+                        playOverlay.style.justifyContent = 'center';
+                        playOverlay.style.zIndex = '2';
+                        playOverlay.style.background = 'rgba(0,0,0,0.7)';
+                        playOverlay.innerHTML = `
+                            <button style="background: var(--secondary); color: white; border: none; padding: 15px 30px; border-radius: 5px; font-size: 1.2rem; cursor: pointer;">
+                                <i class="fas fa-play" style="margin-right: 10px;"></i> Play Video
+                            </button>
+                        `;
+                        
+                        playOverlay.querySelector('button').addEventListener('click', function() {
+                            video.play();
+                            playOverlay.style.display = 'none';
+                            document.getElementById('videoFallback').style.display = 'none';
+                        });
+                        
+                        document.querySelector('.video-background').appendChild(playOverlay);
+                    }
+                });
+            }
+            
+            // Initialize statistics counter
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.getAttribute('data-count'));
+                const increment = target / 100;
+                let current = 0;
+                
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        stat.textContent = Math.floor(current);
+                        setTimeout(updateCounter, 20);
+                    } else {
+                        stat.textContent = target;
+                    }
+                };
+                
+                // Start counter when element is in viewport
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            updateCounter();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                observer.observe(stat);
+            });
+        });
+
+        // Handle window resize for video fallback
+        window.addEventListener('resize', function() {
+            const video = document.getElementById('heroVideo');
+            const fallback = document.getElementById('videoFallback');
+            
+            // On mobile, always show fallback to save bandwidth
+            if (window.innerWidth <= 768 && video) {
+                video.pause();
+                fallback.style.display = 'block';
+            } else if (window.innerWidth > 768 && fallback.style.display === 'block') {
+                fallback.style.display = 'none';
+                video.play().catch(e => console.log("Video play failed on resize"));
+            }
+        });
+    </script>
+</body>
+</html>

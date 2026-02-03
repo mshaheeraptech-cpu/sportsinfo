@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports News - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));">
+        <div class="container">
+            <h1>Latest Sports News</h1>
+            <p>Stay updated with the latest happenings, highlights, and events from the world of sports</p>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <!-- News Filter -->
+            <div class="news-filter">
+                <button class="filter-btn active" data-category="all" onclick="filterNews('all')">All News</button>
+                <button class="filter-btn" data-category="football" onclick="filterNews('football')">Football</button>
+                <button class="filter-btn" data-category="cricket" onclick="filterNews('cricket')">Cricket</button>
+                <button class="filter-btn" data-category="tennis" onclick="filterNews('tennis')">Tennis</button>
+                <button class="filter-btn" data-category="basketball" onclick="filterNews('basketball')">Basketball</button>
+                <button class="filter-btn" data-category="golf" onclick="filterNews('golf')">Golf</button>
+                <button class="filter-btn" data-category="athletics" onclick="filterNews('athletics')">Athletics</button>
+            </div>
+            
+            <!-- Highlight Section -->
+            <div class="info-section">
+                <h2>Highlight of the Day</h2>
+                <div class="card news-highlight">
+                    <span class="news-category">Football</span>
+                    <h3>Historic Victory for Underdog Team in Champions League</h3>
+                    <p class="news-date">April 15, 2023</p>
+                    <p>In one of the biggest upsets in Champions League history, underdog FC Miracle defeated defending champions Real Madrid 3-2 in a thrilling quarter-final match. The winning goal came in the 89th minute from 19-year-old rookie striker Alex Johnson.</p>
+                    <p>The victory marks the first time FC Miracle has reached the semi-finals of the competition. Coach Marco Silva called it "the greatest moment in our club's history." Real Madrid's manager acknowledged the better team won on the day.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="article-champions-league-upset.html" class="btn">Watch Highlights</a>
+                        <a href="article-champions-league-upset.html" class="btn" style="background: transparent; border: 2px solid var(--secondary); margin-left: 10px;">Read Full Report</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Spotlight Section -->
+            <div class="info-section">
+                <h2>Player Spotlight</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Lionel Messi" style="width: 100%; border-radius: 10px;">
+                        </div>
+                        <div style="flex: 2; min-width: 300px;">
+                            <h3>Lionel Messi: The Journey Continues</h3>
+                            <p class="news-date">April 14, 2023</p>
+                            <p>At 35, Lionel Messi continues to redefine what's possible in football. After leading Argentina to World Cup glory in 2022, Messi has taken his club career to new heights with Paris Saint-Germain, scoring 25 goals in all competitions this season.</p>
+                            <p>In an exclusive interview with SportsInfo.com, Messi talked about his fitness regimen, leadership role with Argentina, and aspirations for the remainder of his career. "I still feel I have a lot to give to the sport," Messi said. "Winning the World Cup was a dream, but I'm not done yet."</p>
+                            <a href="article-messi-interview.html" class="btn">Read Full Interview</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Latest News Grid -->
+            <div class="info-section">
+                <h2>Latest News</h2>
+                <div class="news-container">
+                    <!-- Football News -->
+                    <div class="card news-card" data-category="football">
+                        <span class="news-category">Football</span>
+                        <h3>Premier League Title Race Heats Up</h3>
+                        <p class="news-date">April 13, 2023</p>
+                        <p>With just 5 matches remaining, the Premier League title race is tighter than ever. Manchester City and Arsenal are tied on points, setting up a dramatic finish to the season.</p>
+                        <a href="article-premier-league-race.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <!-- Cricket News -->
+                    <div class="card news-card" data-category="cricket">
+                        <span class="news-category">Cricket</span>
+                        <h3>IPL 2023: Record-breaking Season</h3>
+                        <p class="news-date">April 12, 2023</p>
+                        <p>The Indian Premier League 2023 season has seen record viewership and attendance figures. New rules and competitive matches have made this one of the most exciting IPL seasons yet.</p>
+                        <a href="article-ipl-record.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <!-- Tennis News -->
+                    <div class="card news-card" data-category="tennis">
+                        <span class="news-category">Tennis</span>
+                        <h3>Clay Court Season Begins</h3>
+                        <p class="news-date">April 11, 2023</p>
+                        <p>The tennis tour moves to Europe for the clay court season, culminating in the French Open. Defending champion Rafael Nadal returns from injury aiming for his 15th Roland Garros title.</p>
+                        <a href="article-clay-court-season.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <!-- Basketball News -->
+                    <div class="card news-card" data-category="basketball">
+                        <span class="news-category">Basketball</span>
+                        <h3>NBA Playoffs Preview</h3>
+                        <p class="news-date">April 10, 2023</p>
+                        <p>The NBA regular season concludes this week, with several teams still fighting for playoff positions. The defending champions are looking strong but face tough competition.</p>
+                        <a href="article-nba-playoffs.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <!-- Golf News -->
+                    <div class="card news-card" data-category="golf">
+                        <span class="news-category">Golf</span>
+                        <h3>The Masters 2023 Recap</h3>
+                        <p class="news-date">April 9, 2023</p>
+                        <p>The 2023 Masters Tournament concluded with a dramatic finish at Augusta National. A relatively unknown golfer secured the green jacket in a playoff victory.</p>
+                        <a href="article-masters-recap.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                    
+                    <!-- Athletics News -->
+                    <div class="card news-card" data-category="athletics">
+                        <span class="news-category">Athletics</span>
+                        <h3>World Athletics Championships Schedule</h3>
+                        <p class="news-date">April 8, 2023</p>
+                        <p>The schedule for the 2023 World Athletics Championships has been released. The event will feature over 2,000 athletes from 200 countries competing in Budapest.</p>
+                        <a href="article-athletics-championships.html" class="btn" style="margin-top: 15px;">Read More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Upcoming Events -->
+            <div class="info-section">
+                <h2>Upcoming Events</h2>
+                <table>
+                    <tr>
+                        <th>Date</th>
+                        <th>Event</th>
+                        <th>Sport</th>
+                        <th>Venue</th>
+                    </tr>
+                    <tr>
+                        <td>April 20, 2026</td>
+                        <td>UEFA Champions League Semi-Final</td>
+                        <td>Football</td>
+                        <td>Allianz Arena, Munich</td>
+                    </tr>
+                    <tr>
+                        <td>April 22, 2026</td>
+                        <td>Indian Premier League Final</td>
+                        <td>Cricket</td>
+                        <td>Wankhede Stadium, Mumbai</td>
+                    </tr>
+                    <tr>
+                        <td>April 25, 2026</td>
+                        <td>Monte-Carlo Masters Final</td>
+                        <td>Tennis</td>
+                        <td>Monte Carlo Country Club</td>
+                    </tr>
+                    <tr>
+                        <td>April 28, 2026</td>
+                        <td>NBA Playoffs Begin</td>
+                        <td>Basketball</td>
+                        <td>Various Venues, USA</td>
+                    </tr>
+                    <tr>
+                        <td>May 1, 2026</td>
+                        <td>Kentucky Derby</td>
+                        <td>Horse Racing</td>
+                        <td>Churchill Downs, Louisville</td>
+                    </tr>
+                    <tr>
+                        <td>May 5, 2026</td>
+                        <td>Formula 1 Miami Grand Prix</td>
+                        <td>Motor Racing</td>
+                        <td>Miami International Autodrome</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Detail Modal -->
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

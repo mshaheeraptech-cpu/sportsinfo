@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clay Court Season Begins - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS98RBMBzpf0IXQs52AJMQWkKl7NQacxzsPWg&s');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .article-content {
+            padding: 80px 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .article-category {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .article-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-author {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+            border: 3px solid var(--secondary);
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+            color: var(--accent);
+        }
+        
+        .author-info p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 30px 0;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .article-image-caption {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            color: var(--accent);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .article-body h3 {
+            font-size: 1.4rem;
+            margin: 25px 0 15px;
+            color: var(--accent);
+        }
+        
+        .article-body p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .article-body ul, .article-body ol {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .article-body li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .quote-box {
+            background: rgba(0, 100, 0, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .quote-box p {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .quote-box cite {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .stats-box {
+            background: rgba(0, 100, 0, 0.1);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 10px;
+        }
+        
+        .stats-box h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+        
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0;
+        }
+        
+        .article-tag {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .article-tag:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-button {
+            display: flex;
+            align-items: center;
+            padding: 15px 25px;
+            background: rgba(0, 100, 0, 0.1);
+            border-radius: 10px;
+            transition: var(--transition);
+            max-width: 300px;
+        }
+        
+        .nav-button:hover {
+            background: rgba(0, 100, 0, 0.3);
+            transform: translateY(-3px);
+        }
+        
+        .nav-button i {
+            font-size: 1.5rem;
+            margin: 0 15px;
+        }
+        
+        .nav-button.prev i {
+            order: -1;
+        }
+        
+        .nav-button.next i {
+            order: 1;
+        }
+        
+        .related-articles {
+            margin-top: 80px;
+        }
+        
+        .related-articles h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .article-image {
+                height: 250px;
+            }
+            
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-button {
+                max-width: 100%;
+            }
+        }
+        
+        .tournament-schedule {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .tournament-schedule th, .tournament-schedule td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .tournament-schedule th {
+            background-color: rgba(0, 100, 0, 0.3);
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .tournament-schedule tr:hover {
+            background-color: rgba(0, 100, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-header">
+        <div class="container">
+            <span class="article-category">Tennis</span>
+            <h1>Clay Court Season Kicks Off With Nadal's Return</h1>
+            <p>Defending champion Rafael Nadal aims for his 15th French Open title as tour moves to Europe</p>
+        </div>
+    </section>
+
+    <section class="article-content">
+        <div class="container">
+            <div class="article-meta">
+                <div class="article-date">
+                    <i class="far fa-calendar"></i> April 11, 2023 &nbsp; | &nbsp;
+                    <i class="far fa-clock"></i> 7 min read &nbsp; | &nbsp;
+                    <i class="far fa-eye"></i> 9,847 views
+                </div>
+                <div class="article-share">
+                    <span>Share:</span>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="margin-left: 10px;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="article-author">
+                <div class="author-avatar">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1061&q=80" alt="Maria Rodriguez">
+                </div>
+                <div class="author-info">
+                    <h4>Maria Rodriguez</h4>
+                    <p>Tennis Correspondent | Covering ATP & WTA tours for 8 years</p>
+                </div>
+            </div>
+            
+            <div class="article-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNyaXCfLOBLMuEH-x7NgYwi1Yv8SEsdxpdgQ&s" alt="Clay Court Tennis">
+            </div>
+            <p class="article-image-caption">Rafael Nadal practices on clay ahead of his return (Photo: ATP Tour)</p>
+            
+            <div class="article-body">
+                <p>The tennis world has shifted its focus to Europe as the clay court season officially begins, setting the stage for the second Grand Slam of the year - the French Open at Roland Garros. All eyes are on Rafael Nadal as the 14-time champion returns from injury, aiming for an unprecedented 15th title in Paris.</p>
+                
+                <p>The clay season, which runs from April through June, represents the most physically demanding period on the tennis calendar. The slow surface favors patient, defensive players and produces some of the longest rallies and most dramatic matches of the year. This year's season promises to be particularly compelling with several storylines developing.</p>
+                
+                <div class="quote-box">
+                    <p>"Clay court tennis is a different sport. It requires different skills, different fitness, and a different mentality. This is where champions are truly made."</p>
+                    <cite>— Mats Wilander, Former World No. 1 and 3-time French Open Champion</cite>
+                </div>
+                
+                <h2>Nadal's Historic Comeback</h2>
+                <p>Rafael Nadal's return to competition is the biggest story of the clay season. The 36-year-old Spaniard has been sidelined since the Australian Open with a hip injury, raising questions about whether he can extend his incredible record at Roland Garros, where he has lost just three matches in his entire career.</p>
+                
+                <p>Nadal will begin his clay campaign at the Monte-Carlo Masters, a tournament he has won 11 times. His coach, Carlos Moyá, recently stated: "Rafa is motivated like never before. He knows the challenge ahead, but he also knows what he's capable of on clay. The goal is clear: to be ready for Roland Garros."</p>
+                
+                <div class="stats-box">
+                    <h3>Rafael Nadal's Clay Court Dominance</h3>
+                    <ul>
+                        <li><strong>14</strong> - French Open titles (record)</li>
+                        <li><strong>91.3%</strong> - Win percentage on clay</li>
+                        <strong>63</strong> - Clay court titles (Open Era record)</li>
+                        <li><strong>81</strong> - Consecutive wins on clay (2005-07)</li>
+                        <li><strong>474-45</strong> - Career clay court record</li>
+                    </ul>
+                </div>
+                
+                <h2>The Challengers: Djokovic, Alcaraz, and Others</h2>
+                <p>While Nadal remains the king of clay, several players are poised to challenge his dominance. Novak Djokovic, who needs just one more French Open title to complete a triple Career Grand Slam, will be highly motivated. The Serbian has been in excellent form and has won the tournament twice before.</p>
+                
+                <p>The biggest threat might come from Carlos Alcaraz, the 19-year-old Spanish sensation who won his first Grand Slam at the US Open last year. Alcaraz has already proven himself on clay, winning two Masters 1000 titles on the surface last season. His explosive game and fearless attitude make him a genuine contender.</p>
+                
+                <p>Other players to watch include Stefanos Tsitsipas (2021 French Open finalist), Casper Ruud (2022 French Open finalist), and Andrey Rublev, who has shown consistent form on clay in recent seasons.</p>
+                
+                <h2>Clay Court Season Schedule</h2>
+                
+                <table class="tournament-schedule">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Tournament</th>
+                            <th>Location</th>
+                            <th>Surface</th>
+                            <th>Defending Champion</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Apr 9-16</td>
+                            <td>Monte-Carlo Masters</td>
+                            <td>Monte Carlo, Monaco</td>
+                            <td>Clay</td>
+                            <td>Stefanos Tsitsipas</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 17-23</td>
+                            <td>Barcelona Open</td>
+                            <td>Barcelona, Spain</td>
+                            <td>Clay</td>
+                            <td>Carlos Alcaraz</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 24-30</td>
+                            <td>Madrid Open</td>
+                            <td>Madrid, Spain</td>
+                            <td>Clay</td>
+                            <td>Carlos Alcaraz</td>
+                        </tr>
+                        <tr>
+                            <td>May 8-14</td>
+                            <td>Italian Open</td>
+                            <td>Rome, Italy</td>
+                            <td>Clay</td>
+                            <td>Novak Djokovic</td>
+                        </tr>
+                        <tr>
+                            <td>May 28-Jun 11</td>
+                            <td>French Open</td>
+                            <td>Paris, France</td>
+                            <td>Clay</td>
+                            <td>Rafael Nadal</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h2>Women's Clay Court Season: Wide Open Field</h2>
+                <p>The women's clay court season promises to be equally exciting, with Iga Świątek looking to defend her French Open title and reclaim the world No. 1 ranking. The Polish star has been dominant on clay, winning two of the last three French Opens.</p>
+                
+                <p>However, Świątek faces strong competition. Aryna Sabalenka has transformed her game and poses a serious threat with her powerful groundstrokes. Ons Jabeur, a natural clay court player, reached the final last year and will be hungry to go one step further. American teenager Coco Gauff continues to improve on clay and could make a deep run.</p>
+                
+                <p>The return of former champions Simona Halep and Barbora Krejčíková from injury adds further depth to an already competitive field.</p>
+                
+                <h2>Technical Aspects of Clay Court Tennis</h2>
+                <p>Clay court tennis requires specific technical adjustments that separate it from hard or grass court play:</p>
+                
+                <ul>
+                    <li><strong>Slide and Recovery:</strong> Players must master the art of sliding into shots and recovering quickly</li>
+                    <li><strong>Patience and Construction:</strong> Points are longer, requiring strategic point construction</li>
+                    <li><strong>High Bounce:</strong> The ball bounces higher, favoring players with heavy topspin</li>
+                    <li><strong>Fitness Demands:</strong> Longer rallies require superior physical conditioning</li>
+                    <li><strong>Adapted Footwork:</strong> Different movement patterns compared to other surfaces</li>
+                </ul>
+                
+                <h2>Historical Significance of Clay Season</h2>
+                <p>The clay court season has produced some of tennis's most memorable moments. From Nadal's unprecedented dominance at Roland Garros to epic battles between generations, the red dirt has witnessed history being made.</p>
+                
+                <p>Some of the greatest rivalries in tennis history have been defined on clay. The Nadal-Federer rivalry reached its peak at Roland Garros, while the Borg-McEnroe rivalry featured one of the sport's most famous matches in the 1980 French Open final.</p>
+                
+                <h2>What to Expect This Season</h2>
+                <p>This year's clay season carries extra significance as it may represent Nadal's final opportunity to add to his historic French Open tally. With Djokovic chasing history and Alcaraz representing the new generation, the stage is set for dramatic confrontations.</p>
+                
+                <p>The lead-up tournaments in Monte Carlo, Barcelona, Madrid, and Rome will provide crucial indications of form and fitness. Players will be fine-tuning their games and building match rhythm ahead of the French Open.</p>
+                
+                <p>For tennis purists, the clay season represents the ultimate test of skill, endurance, and mental fortitude. As the tour moves to Europe, expect dramatic matches, incredible rallies, and potentially history-making performances over the next two months.</p>
+            </div>
+            
+            <div class="article-tags">
+                <a href="#" class="article-tag">#Tennis</a>
+                <a href="#" class="article-tag">#ClayCourt</a>
+                <a href="#" class="article-tag">#FrenchOpen</a>
+                <a href="#" class="article-tag">#RafaelNadal</a>
+                <a href="#" class="article-tag">#RolandGarros</a>
+                <a href="#" class="article-tag">#ATPTour</a>
+            </div>
+            
+            <div class="article-navigation">
+                <a href="article-ipl-record.html" class="nav-button prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Previous Article</span>
+                        <p style="margin-top: 5px;">IPL 2023: Record-breaking Season</p>
+                    </div>
+                </a>
+                
+                <a href="article-nba-playoffs.html" class="nav-button next">
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-muted);">Next Article</span>
+                        <p style="margin-top: 5px;">NBA Playoffs Preview</p>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

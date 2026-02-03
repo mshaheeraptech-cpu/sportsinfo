@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billiards - SportsInfo.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-running logo-icon"></i>
+                <h1>SportsInfo.com</h1>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search for sports, players, news...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="autocomplete-results" id="autocompleteResults"></div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active">Sports <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content" id="sportsDropdown"></div>
+                    </li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="ticket.html">Tickets</a></li>
+                    <li><a href="guestbook.html">Guestbook</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sport-header" style="background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1686523090965-8d570b6cf68e?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="container">
+            <h1>Billiards</h1>
+            <p>A cue sport played by striking billiard balls with a cue stick on a cloth-covered table bounded by rubber cushions</p>
+        </div>
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title">Billiards HISTORY TIMELINE</h2>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">15th Century</div>
+                        <h3 class="timeline-title">Origins of Billiards</h3>
+                        <p class="timeline-description">
+                            Billiards originated in Europe as an outdoor lawn game similar to croquet before moving indoors onto tables.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1600s</div>
+                        <h3 class="timeline-title">Cue Stick Introduced</h3>
+                        <p class="timeline-description">
+                            The cue stick replaced the mace, allowing greater control and precision in striking the ball.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1807</div>
+                        <h3 class="timeline-title">Leather Cue Tip Invented</h3>
+                        <p class="timeline-description">
+                            François Mingaud invented the leather cue tip, enabling spin and advanced shot techniques.
+                        </p>
+                </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1845</div>
+                        <h3 class="timeline-title">Rubber Cushions Introduced</h3>
+                        <p class="timeline-description">
+                            Vulcanized rubber cushions replaced wooden rails, making ball rebounds more predictable.
+                        </p>
+                </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1900</div>
+                        <h3 class="timeline-title">Professional Billiards Era</h3>
+                        <p class="timeline-description">
+                            Professional competitions and exhibitions increased, popularizing billiards worldwide.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1950s</div>
+                        <h3 class="timeline-title">Televised Billiards</h3>
+                        <p class="timeline-description">
+                            Television coverage brought billiards and snooker to a mass audience.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Online Streaming of Billiards</h3>
+                        <p class="timeline-description">
+                            Digital platforms expanded global viewership and accessibility during the COVID-19 period.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Modern Professional Billiards</h3>
+                        <p class="timeline-description">
+                            Billiards continued to evolve with international tours, advanced training methods, and global participation.
+                        </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sport-content">
+        <div class="container">
+            <div class="info-section">
+                <h2>Billiards Overview</h2>
+                <div class="card">
+                    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <h3>Key Information</h3>
+                            <p><strong>Players:</strong> 1-2 (singles) or 2-4 (doubles)</p>
+                            <p><strong>Team Game:</strong> Can be individual or doubles</p>
+                            <p><strong>Table Size:</strong> Varies (7ft, 8ft, 9ft typical)</p>
+                            <p><strong>Equipment:</strong> Cue sticks, billiard balls, table, chalk</p>
+                            <p><strong>Variations:</strong> Pool, Snooker, Carom Billiards</p>
+                            <p><strong>First Played:</strong> 15th century Europe</p>
+                            <p><strong>Governing Body:</strong> WPA (World Pool-Billiard Association)</p>
+                        </div>
+                        <div style="flex: 1; min-width: 300px;">
+                            <img src="https://images.unsplash.com/photo-1666193183128-6ec58995f672?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Billiards Game" style="width: 100%; border-radius: 10px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Game Strategy</h2>
+                <div class="card">
+                    <p>Billiards strategy involves shot selection, position play, safety shots, and psychological tactics to outmaneuver opponents and control the table.</p>
+                    
+                    <h3 style="margin-top: 20px;">Key Strategic Elements:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>Position Play:</strong> Planning multiple shots ahead and leaving the cue ball in optimal position</li>
+                        <li><strong>Safety Play:</strong> Defensive shots that leave opponent with no clear shot</li>
+                        <li><strong>Bank/Kick Shots:</strong> Using cushions to make otherwise impossible shots</li>
+                        <li><strong>Break Strategy:</strong> Planning the opening break to maximize scoring opportunities</li>
+                        <li><strong>Pattern Play:</strong> Planning the order of shooting object balls for optimal position</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Types of Shots:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Straight Shot</h4>
+                            <p>Direct shot into pocket without cushions</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Bank Shot</h4>
+                            <p>Shooting ball off cushion into pocket</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Combination</h4>
+                            <p>Using one ball to strike another into pocket</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Carom</h4>
+                            <p>Striking object ball then cushion before pocket</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Rules of the Game</h2>
+                <div class="card">
+                    <h3>Basic Rules (8-Ball):</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>15 object balls (1-7 solids, 9-15 stripes, 8 ball black)</li>
+                        <li>Players are assigned either solids or stripes based on first legally pocketed ball</li>
+                        <li>Must call pocket for each shot (in professional play)</li>
+                        <li>Legal shot requires cue ball to contact object ball first</li>
+                        <li>Object ball or cue ball must contact cushion after contact</li>
+                        <li>Scratch (cue ball in pocket) results in ball-in-hand for opponent</li>
+                        <li>Win by legally pocketing the 8-ball after all your group balls</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Common Fouls:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Scratch</h4>
+                            <p>Cue ball pocketed or leaves table</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>No Rail</h4>
+                            <p>No ball contacts cushion after legal hit</p>
+                        </div>
+                        <div style="background: rgba(255,0,0,0.1); padding: 15px; border-radius: 5px; border-left: 4px solid #ff0000;">
+                            <h4>Wrong Ball First</h4>
+                            <p>Cue ball contacts wrong ball first</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>History & Facts</h2>
+                <div class="card">
+                    <h3>Historical Development:</h3>
+                    <p>Billiards evolved from lawn games similar to croquet played in 15th century Northern Europe. The game moved indoors to a wooden table with green cloth to simulate grass. The term "billiard" is derived from French, either from the word "billart" meaning "wooden stick" or "bille" meaning "ball".</p>
+                    
+                    <h3 style="margin-top: 20px;">Important Milestones:</h3>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li><strong>15th Century:</strong> Billiards developed from lawn games in Europe</li>
+                        <li><strong>1674:</strong> First known book of billiard rules published</li>
+                        <li><strong>1800s:</strong> Rubber cushions and slate beds introduced</li>
+                        <li><strong>1878:</strong> First world billiards champion crowned</li>
+                        <li><strong>1920s:</strong> Pool becomes popular in United States</li>
+                        <li><strong>1990:</strong> World Pool-Billiard Association (WPA) formed</li>
+                        <li><strong>1999:</strong> Billiards included in Asian Games</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 20px;">Interesting Facts:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Presidential Pastime</h4>
+                            <p>Many U.S. Presidents including Washington, Lincoln, and Grant were avid billiards players. The White House had a billiard room from 1801 to 1902.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Scientific Sport</h4>
+                            <p>Billiards involves complex physics including conservation of momentum, friction, spin, and collision dynamics. Mathematicians have studied billiard ball collisions for centuries.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>World Records</h4>
+                            <p>The longest continuous pool session lasted 170 hours 7 minutes. The fastest break of 147 in snooker was achieved in 5 minutes 20 seconds.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Major Tournaments & Championships</h2>
+                <div class="card">
+                    <h3>World Championships:</h3>
+                    <p>The premier international billiards tournaments attract the world's best players and offer substantial prize money across various disciplines.</p>
+                    
+                    <h3 style="margin-top: 20px;">Major International Tournaments:</h3>
+                    <table>
+                        <tr>
+                            <th>Tournament</th>
+                            <th>Discipline</th>
+                            <th>First Edition</th>
+                            <th>Prize Money</th>
+                            <th>Most Titles</th>
+                        </tr>
+                        <tr>
+                            <td>World Pool Championship</td>
+                            <td>9-Ball</td>
+                            <td>1990</td>
+                            <td>$300,000</td>
+                            <td>Earl Strickland (USA) - 3</td>
+                        </tr>
+                        <tr>
+                            <td>World Snooker Championship</td>
+                            <td>Snooker</td>
+                            <td>1927</td>
+                            <td>£500,000</td>
+                            <td>Joe Davis (ENG) - 15</td>
+                        </tr>
+                        <tr>
+                            <td>World Cup of Pool</td>
+                            <td>9-Ball Teams</td>
+                            <td>2006</td>
+                            <td>$250,000</td>
+                            <td>Philippines - 4</td>
+                        </tr>
+                        <tr>
+                            <td>Mosconi Cup</td>
+                            <td>9-Ball Teams</td>
+                            <td>1994</td>
+                            <td>$250,000</td>
+                            <td>USA - 11</td>
+                        </tr>
+                        <tr>
+                            <td>US Open Pool Championship</td>
+                            <td>9-Ball</td>
+                            <td>1976</td>
+                            <td>$300,000</td>
+                            <td>Earl Strickland (USA) - 5</td>
+                        </tr>
+                    </table>
+                    
+                    <h3 style="margin-top: 20px;">Major Tournament Formats:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>9-Ball</h4>
+                            <p>Most popular professional format. Players must shoot balls in numerical order, winner is who pockets the 9-ball legally.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>8-Ball</h4>
+                            <p>Most common recreational format worldwide. Players assigned solids or stripes, must pocket all then the 8-ball.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.2); padding: 15px; border-radius: 5px;">
+                            <h4>Snooker</h4>
+                            <p>British-origin game with 21 object balls. Requires alternating between red and colored balls with complex scoring.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Statistics & Records</h2>
+                <div class="card">
+                    <h3>All-Time Records:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>Fastest 147 Break (Snooker)</h4>
+                            <p><strong>Ronnie O'Sullivan (England):</strong> 5 minutes 20 seconds (1997)</p>
+                            <p><strong>Fastest Century:</strong> 3 minutes 34 seconds by same</p>
+                            <p><strong>Most 147s:</strong> Ronnie O'Sullivan - 15+</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Most World Championships</h4>
+                            <p><strong>Snooker:</strong> Joe Davis - 15 consecutive (1927-1946)</p>
+                            <p><strong>9-Ball:</strong> Earl Strickland - 3 titles</p>
+                            <p><strong>Straight Pool:</strong> Willie Mosconi - 15 titles</p>
+                        </div>
+                        
+                        <div>
+                            <h4>Longest Winning Streaks</h4>
+                            <p><strong>Most Consecutive Wins:</strong> Willie Mosconi - 526 straight pool balls</p>
+                            <p><strong>Tournament Wins:</strong> Efren Reyes - multiple years dominance</p>
+                            <p><strong>Youngest Champion:</strong> 17 years old</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 20px;">Notable Individual Records:</h3>
+                    <table style="margin-top: 10px;">
+                        <tr>
+                            <th>Record</th>
+                            <th>Player</th>
+                            <th>Achievement</th>
+                            <th>Year</th>
+                        </tr>
+                        <tr>
+                            <td>Highest Snooker Break</td>
+                            <td>Jamie Cope</td>
+                            <td>155 points (maximum possible 147 + 8 penalty)</td>
+                            <td>2005</td>
+                        </tr>
+                        <tr>
+                            <td>Most Pool Balls Sunk</td>
+                            <td>Mike Massey</td>
+                            <td>625 consecutive balls (straight pool)</td>
+                            <td>2004</td>
+                        </tr>
+                        <tr>
+                            <td>Longest Pot</td>
+                            <td>Multiple</td>
+                            <td>28 feet (measured distance)</td>
+                            <td>Various</td>
+                        </tr>
+                        <tr>
+                            <td>Fastest Game Completion</td>
+                            <td>Keith McCready</td>
+                            <td>9-ball match in 2 minutes 46 seconds</td>
+                            <td>1985</td>
+                        </tr>
+                        <tr>
+                            <td>Highest Prize Money</td>
+                            <td>Judd Trump</td>
+                            <td>£1,109,900 in single season (snooker)</td>
+                            <td>2019</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="info-section" id="players">
+                <h2>Famous Billiards Players</h2>
+                <p>Click on any player to view detailed information about their career and achievements.</p>
+                
+                <div class="players-grid" id="playersGrid">
+                    <!-- Players will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>History of Billiards</h2>
+                <div class="card">
+                    <h3>Evolution Through Centuries:</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 10px;">
+                            <h4>15th-16th Century</h4>
+                            <p><strong>Origin:</strong> Evolved from outdoor lawn games in Northern Europe</p>
+                            <p><strong>Early Tables:</strong> Simple wooden tables without pockets</p>
+                            <p><strong>Royal Game:</strong> Played by French and English royalty</p>
+                        </div>
+                        
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 10px;">
+                            <h4>17th-18th Century</h4>
+                            <p><strong>Standardization:</strong> First rulebooks published</p>
+                            <p><strong>Improvements:</strong> Leather cue tips, chalk, better cushions</p>
+                            <p><strong>Popularity:</strong> Spread to America with colonists</p>
+                        </div>
+                        
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 10px;">
+                            <h4>19th Century</h4>
+                            <p><strong>Industrial Revolution:</strong> Mass production of tables</p>
+                            <p><strong>Innovations:</strong> Slate beds, rubber cushions, standardized sizes</p>
+                            <p><strong>Professionalization:</strong> First world championships held</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 10px;">
+                            <h4>20th Century</h4>
+                            <p><strong>Golden Age:</strong> Willie Mosconi, Minnesota Fats era</p>
+                            <p><strong>Television:</strong> Broadcast of major tournaments</p>
+                            <p><strong>Globalization:</strong> Spread to Asia, international competitions</p>
+                        </div>
+                        
+                        <div style="background: rgba(0,100,0,0.1); padding: 20px; border-radius: 10px;">
+                            <h4>21st Century</h4>
+                            <p><strong>Professional Circuits:</strong> WPA, WPBA established</p>
+                            <p><strong>Prize Money:</strong> Significant increase in tournament purses</p>
+                            <p><strong>Technology:</strong> Electronic scoring, high-definition broadcasts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h2>Countries That Play Billiards</h2>
+                <div class="card">
+                    <p>Billiards is played worldwide, with particularly strong traditions in the following countries that have produced world champions and developed unique styles:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #3C3B6E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">USA</span>
+                            </div>
+                            <p><strong>United States</strong><br>Birthplace of modern pool</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #C8102E; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">UK</span>
+                            </div>
+                            <p><strong>United Kingdom</strong><br>Home of snooker</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #DE2910; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FFDE00;">CHN</span>
+                            </div>
+                            <p><strong>China</strong><br>Rapidly growing billiards nation</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #0038A8; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: #FCD116;">PH</span>
+                            </div>
+                            <p><strong>Philippines</strong><br>Pool powerhouse</p>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div style="width: 80px; height: 80px; background: #ED2939; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center;">
+                                <span style="font-weight: bold; color: white;">TW</span>
+                            </div>
+                            <p><strong>Taiwan</strong><br>Multiple world champions</p>
+                        </div>
+                    </div>
+                    
+                    <p style="margin-top: 20px;">Other significant billiards nations: Germany, Japan, Spain, Canada, Australia, Netherlands, Thailand, and India.</p>
+                    
+                    <h3 style="margin-top: 30px;">Regional Variations:</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 15px;">
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>American Pool</h4>
+                            <p>Focus on 8-ball and 9-ball with larger pockets and heavier balls. Emphasizes power and position play.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>British Snooker</h4>
+                            <p>Complex game with smaller pockets, lighter balls, and intricate scoring system. Requires precision and strategic thinking.</p>
+                        </div>
+                        <div style="background: rgba(0,100,0,0.1); padding: 15px; border-radius: 5px;">
+                            <h4>Asian Style</h4>
+                            <p>Combines elements of both with emphasis on technical skill and mental discipline. Produces exceptionally accurate players.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="all-sports.html">All Sports</a></li>
+                        <li><a href="news.html">Sports News</a></li>
+                        <li><a href="ticket.html">Book Tickets</a></li>
+                        <li><a href="guestbook.html">Guestbook</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Sports</h3>
+                    <ul class="footer-links">
+                        <li><a href="football.html">Football</a></li>
+                        <li><a href="cricket.html">Cricket</a></li>
+                        <li><a href="tennis.html">Tennis</a></li>
+                        <li><a href="basketball.html">Basketball</a></li>
+                        <li><a href="golf.html">Golf</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Khayaban-e-Shaheen, D.H.A. Phase 8 Zone B Phase 8 Defence Housing Authority, Karachi, 75500</p>
+                        <p><i class="fas fa-phone"></i> (021) 35250506</p>
+                        <p><i class="fas fa-envelope"></i> Sportsinfo@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest sports updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn">Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SportsInfo.com. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> for sports enthusiasts worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="playerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div id="modalContent">
+                <!-- Player details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="sports-data.js"></script>
+    <script src="script.js"></script>
